@@ -1,0 +1,57 @@
+{"qid": "Q425432", "title": "Laurent expansion theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states the classical Laurent expansion of holomorphic functions on an annulus."}
+{"qid": "Q1056283", "title": "May's theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates unrelated to May's theorem on majority rule."}
+{"qid": "Q1423818", "title": "Euler's theorem in geometry", "verdict": "absent", "best": null, "status": null, "note": "No Euler line / OI^2=R(R-2r) statement; hits are Euler characteristics/traces."}
+{"qid": "Q5656673", "title": "Hardy–Littlewood tauberian theorem", "verdict": "absent", "best": null, "status": null, "note": "Maximal theorems and Goldbach only; no Hardy-Littlewood Tauberian theorem."}
+{"qid": "Q7333126", "title": "Riemann–Roch theorem for surfaces", "verdict": "absent", "best": null, "status": null, "note": "Only curve Riemann-Roch submodule lemmas; no surface Riemann-Roch."}
+{"qid": "Q282331", "title": "Addition theorem", "verdict": "unclear", "best": null, "status": null, "note": "Title too generic (addition theorem); no matching statement among candidates."}
+{"qid": "Q1505529", "title": "Runge's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only bump-function lemmas; no Runge approximation theorem."}
+{"qid": "Q2222575", "title": "Shell theorem", "verdict": "absent", "best": null, "status": null, "note": "Shell-named lemmas unrelated to Newton's shell theorem."}
+{"qid": "Q4454925", "title": "Edge-of-the-wedge theorem", "verdict": "absent", "best": null, "status": null, "note": "No edge-of-the-wedge theorem; candidates share the word wedge only."}
+{"qid": "Q6086104", "title": "Isomorphism extension theorem", "verdict": "absent", "best": null, "status": null, "note": "No isomorphism extension theorem among candidates."}
+{"qid": "Q6935403", "title": "Mumford vanishing theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates are abelian-variety/Mumford truncation results, not Mumford vanishing."}
+{"qid": "Q7619060", "title": "The duality theorem", "verdict": "unclear", "best": null, "status": null, "note": "Title too generic; candidates are assorted duality lemmas, none identifiably the named theorem."}
+{"qid": "Q283690", "title": "Arrival theorem", "verdict": "absent", "best": null, "status": null, "note": "Poisson arrival lemmas; no queueing arrival theorem (PASTA/Sevcik-Mitrani)."}
+{"qid": "Q1305766", "title": "Poincaré–Hopf theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates unrelated modular-curve lemmas; no Poincare-Hopf."}
+{"qid": "Q2309682", "title": "Sphere theorem", "verdict": "absent", "best": null, "status": null, "note": "Sphere-named lemmas only; no sphere theorem (Berger-Klingenberg)."}
+{"qid": "Q3757563", "title": "Intercept theorem", "verdict": "absent", "best": null, "status": null, "note": "Only 'intercept' word matches; no Thales intercept theorem."}
+{"qid": "Q4956438", "title": "Branching theorem", "verdict": "absent", "best": null, "status": null, "note": "No branching theorem; candidates are unrelated branching-named lemmas."}
+{"qid": "Q5709377", "title": "Helmholtz theorem (classical mechanics)", "verdict": "absent", "best": null, "status": null, "note": "Helmholtz equation lemmas, not Helmholtz decomposition/mechanics theorem."}
+{"qid": "Q7824894", "title": "Topkis's theorem", "verdict": "present", "best": "Supermodularity.Monotonicity.argmax_increasing_of_joint_supermodularity", "status": "Proved", "note": "Topkis monotonicity theorem for parameterized optimization over lattices, stated explicitly."}
+{"qid": "Q190026", "title": "Ford's theorem", "verdict": "absent", "best": null, "status": null, "note": "Ford circles/Bellman-Ford hits only; no Ford's theorem."}
+{"qid": "Q1632301", "title": "Sturm's theorem", "verdict": "absent", "best": null, "status": null, "note": "Sturm bound for modular forms is a different result; no real-root counting theorem."}
+{"qid": "Q2378270", "title": "Thue's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Thue theorem on Diophantine approximation/equations; only Siegel lemma and Thue-Morse."}
+{"qid": "Q3443426", "title": "Bondy's theorem", "verdict": "absent", "best": null, "status": null, "note": "Bondy-Simonovits lemmas, not Bondy's theorem (pancyclicity/Bondy-Chvatal)."}
+{"qid": "Q4634017", "title": "2π theorem", "verdict": "absent", "best": null, "status": null, "note": "Only incidental 2pi formulas; no 2pi theorem."}
+{"qid": "Q6276298", "title": "Jordan's theorem (multiply transitive groups)", "verdict": "absent", "best": null, "status": null, "note": "Smooth Jordan domain results only; no multiply transitive group theorem."}
+{"qid": "Q7359997", "title": "Rokhlin's theorem", "verdict": "partial", "best": "HomologySpheresBoundBalls.hsbb_rokhlin_poincare", "status": "Open", "note": "Only corollary: Poincare sphere bounds no homology ball; signature-divisible-by-16 theorem itself missing."}
+{"qid": "Q10369454", "title": "Noether's second theorem", "verdict": "absent", "best": null, "status": null, "note": "Noether normalisation lemmas only; no Noether's second theorem."}
+{"qid": "100:13", "title": "Polyhedron Formula", "verdict": "absent", "best": null, "status": null, "note": "Polyhedral lemmas; no Euler polyhedron formula V-E+F=2."}
+{"qid": "Q528987", "title": "Von Neumann bicommutant theorem", "verdict": "absent", "best": null, "status": null, "note": "Clarkson inequalities only; no bicommutant theorem."}
+{"qid": "Q995926", "title": "Perpendicular axis theorem", "verdict": "absent", "best": null, "status": null, "note": "No perpendicular axis theorem."}
+{"qid": "Q2008549", "title": "Hilbert's theorem (differential geometry)", "verdict": "absent", "best": null, "status": null, "note": "Hilbert-Samuel hits only; no Hilbert's theorem on complete surfaces of constant negative curvature."}
+{"qid": "Q2981012", "title": "Monge's theorem", "verdict": "absent", "best": null, "status": null, "note": "Monge-Ampere lemmas; no Monge's circle theorem."}
+{"qid": "Q4272645", "title": "Final value theorem", "verdict": "absent", "best": null, "status": null, "note": "No Laplace-transform final value theorem among candidates."}
+{"qid": "Q5047043", "title": "Cartan's theorems A and B", "verdict": "absent", "best": null, "status": null, "note": "No Cartan theorems A/B for coherent sheaves."}
+{"qid": "Q6516611", "title": "Lee–Yang theorem", "verdict": "absent", "best": null, "status": null, "note": "Lee-Yang spectral-gap/Potts results; no Lee-Yang circle theorem statement."}
+{"qid": "Q7782348", "title": "Theorem of three moments", "verdict": "absent", "best": null, "status": null, "note": "Moment lemmas unrelated to Clapeyron three-moment theorem."}
+{"qid": "100:21", "title": "Green’s Theorem", "verdict": "absent", "best": null, "status": null, "note": "Green function/character lemmas; no Green's theorem in the plane."}
+{"qid": "Q388525", "title": "Bell's theorem", "verdict": "absent", "best": null, "status": null, "note": "Bell states/numbers only; no Bell inequality theorem."}
+{"qid": "Q1182249", "title": "Deduction theorem", "verdict": "absent", "best": null, "status": null, "note": "No logic deduction theorem; Deduction.lemmaL is a Landau L-function lemma."}
+{"qid": "Q2588432", "title": "Wold's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Cramer-Wold CLT form; no Wold decomposition theorem."}
+{"qid": "Q3534036", "title": "Pompeiu's theorem", "verdict": "absent", "best": null, "status": null, "note": "Sweeping-process lemmas; no Pompeiu's theorem."}
+{"qid": "Q4866385", "title": "Base change theorems", "verdict": "absent", "best": null, "status": null, "note": "Generic base-change lemmas; no cohomology and base change theorem."}
+{"qid": "Q5638112", "title": "Hadwiger's theorem", "verdict": "absent", "best": null, "status": null, "note": "Graph-minor Hadwiger hits; not Hadwiger's characterisation of convex-body valuations."}
+{"qid": "Q7255475", "title": "Pseudorandom generator theorem", "verdict": "partial", "best": "HILL.PRG.prg_implies_owf", "status": "Proved", "note": "Only PRG implies OWF direction; HILL's OWF implies PRG (main theorem) not Proved-stated."}
+{"qid": "Q20278711", "title": "Cramer's theorem (algebraic curves)", "verdict": "absent", "best": null, "status": null, "note": "Matrix Cramer's rule only; no Cramer's theorem on curves through points."}
+{"qid": "Q1315949", "title": "Mittag-Leffler's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Mittag-Leffler condition for inverse systems; no pole-prescription theorem in complex analysis."}
+{"qid": "Q2500406", "title": "Liénard's theorem", "verdict": "absent", "best": null, "status": null, "note": "Quintic Lienard result is a different theorem; no Lienard limit-cycle uniqueness theorem."}
+{"qid": "Q4866385X", "title": "Proper base change theorem", "verdict": "partial", "best": "AlgebraicGeometry.Scheme.isIso_etale_restrictionBaseChangeOver_of_isProper", "status": "Proved", "note": "Only degree-zero statement: pushforward commutes with base change for proper maps; derived higher-cohomology version missing."}
+{"qid": "Q5988409", "title": "Identity theorem for Riemann surfaces", "verdict": "absent", "best": null, "status": null, "note": "No identity theorem for holomorphic maps between Riemann surfaces."}
+{"qid": "Q7269076", "title": "No-deleting theorem", "verdict": "absent", "best": null, "status": null, "note": "No quantum no-deleting theorem."}
+{"qid": "Q7841060", "title": "Trichotomy theorem", "verdict": "absent", "best": null, "status": null, "note": "Unrelated trichotomy lemmas; the named trichotomy theorem is not identifiable."}
+{"qid": "Q867839", "title": "Rosser's theorem", "verdict": "absent", "best": null, "status": null, "note": "Church-Rosser and Rosser-Schoenfeld bounds only; not Rosser's theorem on p_n > n log n."}
+{"qid": "Q1149522", "title": "Lami's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Lami's theorem on three concurrent forces."}
+{"qid": "Q3154003", "title": "Le Cam's theorem", "verdict": "absent", "best": null, "status": null, "note": "Two-point lower bounds only; no Le Cam Poisson approximation theorem."}
+{"qid": "Q4944923X", "title": "Borel–Weil theorem", "verdict": "absent", "best": null, "status": null, "note": "Weil integral formula hits only; no Borel-Weil theorem."}
+{"qid": "Q5610188", "title": "Gromov's compactness theorem (geometry)", "verdict": "absent", "best": null, "status": null, "note": "Only a Brownian map convergence theorem; no Gromov precompactness theorem."}
+{"qid": "Q6760432", "title": "Marginal value theorem", "verdict": "absent", "best": null, "status": null, "note": "Economic marginal-value lemmas; no Charnov marginal value theorem."}

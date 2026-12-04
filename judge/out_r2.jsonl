@@ -1,0 +1,57 @@
+{"qid":"Q632546X","title":"Sylvester's theorem","verdict":"partial","best":"GlobalTheory.SylvesterInertia.hasSignature_fst_unique","status":"Proved","note":"Only uniqueness of signature part of inertia law; ambiguous eponym, full law not stated."}
+{"qid":"Q1095330","title":"Apéry's theorem","verdict":"absent","best":null,"status":null,"note":"Apery namespace lemmas are about a bound proof, not irrationality of zeta(3)."}
+{"qid":"Q1630588","title":"Hurwitz's theorem (number theory)","verdict":"absent","best":null,"status":null,"note":"Candidates concern Hurwitz quaternion integers, not Diophantine approximation bound."}
+{"qid":"Q6935007","title":"Multiplicity-one theorem","verdict":"absent","best":null,"status":null,"note":"Only unrelated or very specific multiplicity-one lemmas; no standard multiplicity one theorem."}
+{"qid":"Q98831","title":"Multiplication theorem","verdict":"unclear","best":null,"status":null,"note":"Ambiguous name; candidates unrelated."}
+{"qid":"Q380576","title":"Measurable Riemann mapping theorem","verdict":"absent","best":null,"status":null,"note":"Candidates only share words with Riemann."}
+{"qid":"Q1694565","title":"Vinogradov's theorem","verdict":"absent","best":null,"status":null,"note":"No ternary Goldbach statement; only Bombieri-Vinogradov ingredients and unrelated lemmas."}
+{"qid":"Q2449984X","title":"Pivot theorem","verdict":"absent","best":null,"status":null,"note":"No Miquel-type pivot theorem; candidates are matrix pivots."}
+{"qid":"Q4884789","title":"Beltrami's theorem","verdict":"absent","best":null,"status":null,"note":"No constant-curvature projective-map statement among candidates."}
+{"qid":"Q6379715","title":"Kawasaki's theorem","verdict":"absent","best":null,"status":null,"note":"KawasakiSOS is about a different Kawasaki dynamics, not origami flat-foldability."}
+{"qid":"Q7127466","title":"Paley's theorem","verdict":"absent","best":null,"status":null,"note":"Candidates are Paley graph facts, not Paley's theorem."}
+{"qid":"Q7941491","title":"Von Neumann's theorem","verdict":"unclear","best":"vonNeumann_inequality","status":"Proved","note":"Eponym ambiguous; von Neumann inequality is present but may not be the intended theorem."}
+{"qid":"Q830513","title":"Residue theorem","verdict":"absent","best":null,"status":null,"note":"Candidates only involve residue fields/classes, not complex residue theorem."}
+{"qid":"Q1786419","title":"Kramers' theorem","verdict":"absent","best":null,"status":null,"note":"No Kramers degeneracy theorem; Kramers-Kronig/Wannier candidates differ."}
+{"qid":"Q2638931","title":"Convolution theorem","verdict":"absent","best":null,"status":null,"note":"Density convolution results only; no Fourier transform of convolution is product."}
+{"qid": "Q4179283", "title": "Positive energy theorem", "verdict": "absent", "best": null, "status": null, "note": "Unrelated positive-energy lemmas."}
+{"qid": "Q5136698", "title": "Cluster decomposition theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates are unrelated clustering lemmas."}
+{"qid": "Q6535568", "title": "Levi's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Levi decomposition theorem; only Levi-subgroup lemmas."}
+{"qid": "Q7853325", "title": "Tunnell's theorem", "verdict": "absent", "best": null, "status": null, "note": "Tunnell map computations only; no congruent number criterion."}
+{"qid": "Q646523", "title": "Pick's theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates only share word 'pick'."}
+{"qid": "Q1752516", "title": "Riemann series theorem", "verdict": "absent", "best": null, "status": null, "note": "No rearrangement theorem among candidates."}
+{"qid": "Q2478371", "title": "Envelope theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates are convex-geometry envelopes, not the economics theorem."}
+{"qid": "Q3527067", "title": "F. and M. Riesz theorem", "verdict": "absent", "best": null, "status": null, "note": "Only M. Riesz projection boundedness; not the F. and M. Riesz measure theorem."}
+{"qid": "Q5042898", "title": "Carlson's theorem", "verdict": "absent", "best": null, "status": null, "note": "Carlson candidates are Dirichlet-transform lemmas, not growth/uniqueness theorem."}
+{"qid": "Q6867878", "title": "Minlos's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Minlos theorem candidates."}
+{"qid": "Q7782346", "title": "Theorem of the cube", "verdict": "absent", "best": null, "status": null, "note": "Candidates concern unit cubes, not abelian-variety theorem."}
+{"qid": "Q17001601", "title": "2-factor theorem", "verdict": "absent", "best": null, "status": null, "note": "No Petersen/2-factor existence theorem; only snark-related lemma."}
+{"qid": "Q207244", "title": "Sela's theorem", "verdict": "absent", "best": null, "status": null, "note": "Unrelated candidates."}
+{"qid": "Q848810", "title": "Kronecker's theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates unrelated; no Kronecker approximation theorem."}
+{"qid": "Q1179446", "title": "De Rham's theorem", "verdict": "absent", "best": null, "status": null, "note": "No de Rham cohomology isomorphism theorem for manifolds."}
+{"qid": "Q2226698", "title": "Kantorovich theorem", "verdict": "absent", "best": null, "status": null, "note": "Optimal-transport propositions in specific papers; no Kantorovich duality or Newton-Kantorovich theorem."}
+{"qid": "Q3527019", "title": "Birch's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only class number formula; unrelated."}
+{"qid": "Q4454973", "title": "Lindelöf's theorem", "verdict": "absent", "best": null, "status": null, "note": "Convexity bound statements, not a named Lindelöf theorem."}
+{"qid": "Q5141331", "title": "Cohen structure theorem", "verdict": "absent", "best": null, "status": null, "note": "Witt vector lifting lemmas only; no structure theorem for complete local rings."}
+{"qid": "Q6796056", "title": "Maxwell's theorem", "verdict": "absent", "best": null, "status": null, "note": "Physics Einstein-Maxwell computations; no matching theorem."}
+{"qid": "Q7978735", "title": "Weber's theorem (Algebraic curves)", "verdict": "absent", "best": null, "status": null, "note": "Candidates concern Weber functions and theta identities."}
+{"qid": "100:92", "title": "Pick’s Theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates only share word 'pick'; no lattice polygon area formula."}
+{"qid": "Q583147", "title": "Sard's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Sard statement among candidates."}
+{"qid": "Q2109761", "title": "Uniformization theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates are torus/Tate uniformization lemmas, not Riemann surface uniformization."}
+{"qid": "Q3526998", "title": "Excision theorem", "verdict": "absent", "best": null, "status": null, "note": "Only etale excision lemmas; not homology excision theorem."}
+{"qid": "Q3893473", "title": "Tameness theorem", "verdict": "absent", "best": null, "status": null, "note": "No Marden tameness statement."}
+{"qid": "Q4944908", "title": "Borel fixed-point theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates unrelated; Jacquet-Borel lemma not the fixed point theorem."}
+{"qid": "Q5876058", "title": "Hodge index theorem", "verdict": "absent", "best": null, "status": null, "note": "Only p-adic Hodge lemmas; no Hodge index statement."}
+{"qid": "Q7455422", "title": "Swan's theorem", "verdict": "unclear", "best": null, "status": null, "note": "Ambiguous eponym (Serre-Swan vs Swan conductor); candidates are conductor lemmas."}
+{"qid": "Q194919", "title": "Inverse eigenvalues theorem", "verdict": "absent", "best": null, "status": null, "note": "No statement that eigenvalues of inverse are reciprocals."}
+{"qid": "Q1420905", "title": "Hilbert's theorem 90", "verdict": "present", "best": "FamousTheorems.hilbert_theorem_90", "status": "Proved", "note": "Full multiplicative form for finite extensions."}
+{"qid": "Q3527004", "title": "BEST theorem", "verdict": "absent", "best": null, "status": null, "note": "Candidates only share word 'best'."}
+{"qid": "Q5157054", "title": "Compression theorem", "verdict": "absent", "best": null, "status": null, "note": "No Blum/Rogers compression theorem."}
+{"qid": "Q6407842", "title": "Killing–Hopf theorem", "verdict": "absent", "best": null, "status": null, "note": "Wiener-Hopf candidate unrelated."}
+{"qid": "Q7496252", "title": "Shift theorem", "verdict": "unclear", "best": null, "status": null, "note": "Ambiguous name (Fourier shift?); candidates unrelated shift lemmas."}
+{"qid": "Q631561", "title": "Closed range theorem", "verdict": "absent", "best": null, "status": null, "note": "No range of T closed iff range of adjoint closed."}
+{"qid": "Q922367", "title": "Master theorem (analysis of algorithms)", "verdict": "absent", "best": null, "status": null, "note": "Candidates only share word 'master'."}
+{"qid": "Q1361031", "title": "Frobenius theorem (real division algebras)", "verdict": "absent", "best": null, "status": null, "note": "Candidates concern Frobenius endomorphism."}
+{"qid": "Q3526969", "title": "AF+BG theorem", "verdict": "absent", "best": null, "status": null, "note": "Single unrelated candidate."}
+{"qid": "Q5005965", "title": "C-theorem", "verdict": "unclear", "best": null, "status": null, "note": "Physics c-theorem of QFT; no mathematical statement among candidates."}
+{"qid": "Q6015420", "title": "Increment theorem", "verdict": "absent", "best": null, "status": null, "note": "Unrelated increment lemmas."}
+{"qid": "Q6927135", "title": "Moving equilibrium theorem", "verdict": "absent", "best": null, "status": null, "note": "Economics/game candidates unrelated."}

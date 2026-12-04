@@ -1,0 +1,127 @@
+{"qid": "100:5", "title": "Prime Number Theorem", "verdict": "present", "best": "prime_number_theorem_gap", "status": "Proved", "note": "pi(x) ~ x/log x; duplicate record also Open"}
+{"qid": "100:29", "title": "Feuerbach’s Theorem", "verdict": "absent", "best": null, "status": null, "note": "Only nine-point circle existence; tangency to incircle/excircles not stated"}
+{"qid": "100:53", "title": "Pi is Transcendental", "verdict": "present", "best": "DiazModulus.pi_transcendental", "status": "Proved", "note": "Direct statement"}
+{"qid": "Q33481", "title": "Arrow's impossibility theorem", "verdict": "absent", "best": null, "status": null, "note": "Only unrelated impossibility results"}
+{"qid": "Q179692", "title": "Independence of the axiom of choice", "verdict": "partial", "best": "ContinuumHypothesis.goedel_consistency_AC_GCH", "status": "Proved", "note": "Only Con(ZF)=>Con(ZFC+GCH); independence (Cohen, non-provability of AC) missing"}
+{"qid": "Q200787", "title": "Gödel's incompleteness theorem", "verdict": "partial", "best": "PalomarZF207.godel2_from_hbl", "status": "Proved", "note": "Second theorem from HBL conditions only; first incompleteness theorem not stated"}
+{"qid": "Q225973", "title": "Ore's theorem", "verdict": "present", "best": "Hamiltonicity.ore", "status": "Proved", "note": "Standard Hamiltonian degree-sum statement"}
+{"qid": "Q255996", "title": "Equipartition theorem", "verdict": "partial", "best": "BoltzmannConstant.equipartition_per_degree_of_freedom", "status": "Proved", "note": "Only algebraic isotropy consequence for velocity; not statistical-mechanics theorem"}
+{"qid": "Q280116", "title": "Odd number theorem", "verdict": "absent", "best": null, "status": null, "note": "Sum of first n odd numbers is n^2 not found; hits are odd perfect numbers"}
+{"qid": "Q356895", "title": "Adiabatic theorem", "verdict": "present", "best": "QAlgorithms.Childs.adiabatic_theorem", "status": "Proved", "note": "Quantitative adiabatic theorem, finite-dimensional"}
+{"qid": "Q379048", "title": "Riemann–Roch theorem", "verdict": "partial", "best": "Propositions.riemann_roch", "status": "Proved", "note": "Graph (Baker–Norine) version only; no curve/function-field Riemann–Roch"}
+{"qid": "Q425432", "title": "Laurent expansion theorem", "verdict": "absent", "best": null, "status": null, "note": "No Laurent expansion of holomorphic functions on annulus"}
+{"qid": "Q512897", "title": "Brooks's theorem", "verdict": "present", "best": "BrooksTheorem.brooks", "status": "Proved", "note": "Standard statement"}
+{"qid": "Q552367", "title": "Berge's theorem", "verdict": "present", "best": "BergeMatching.isMaximum_iff_not_exists_augmenting", "status": "Proved", "note": "Maximum matching iff no augmenting path"}
+{"qid": "Q588218", "title": "Koebe 1/4 theorem", "verdict": "present", "best": "OAI.StrictInverseFirstPower.koebe_quarter", "status": "Proved", "note": "Koebe one-quarter theorem"}
+{"qid": "Q632546X", "title": "Sylvester's theorem", "verdict": "unclear", "best": null, "status": null, "note": "Ambiguous eponym; several different Sylvester results among hits, none identifiable as the intended one"}
+{"qid": "Q656176", "title": "Schauder fixed-point theorem", "verdict": "present", "best": "Schauder.exists_fixedPoint_of_isCompact_closure_image", "status": "Proved", "note": "Continuous self-map of closed convex set with precompact image"}
+{"qid": "Q685437", "title": "Titchmarsh theorem", "verdict": "absent", "best": null, "status": null, "note": "No Titchmarsh convolution theorem; hits are Brun–Titchmarsh or RH-conditional results"}
+{"qid": "Q737892", "title": "Bendixson–Dulac theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Poincaré–Bendixson and Cantor–Bendixson; no Dulac criterion"}
+{"qid": "Q766722", "title": "Liouville's theorem", "verdict": "present", "best": "liouville_const_of_tendsto_cocompact", "status": "Proved", "note": "Entire function with limit at infinity is constant; harmonic version also present"}
+{"qid": "Q828284", "title": "Parallel axis theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are axis-parallel lemmas from MIP*=RE, unrelated"}
+{"qid": "Q844612", "title": "Brun's theorem", "verdict": "present", "best": "brun_theorem", "status": "Proved", "note": "Twin prime reciprocals converge"}
+{"qid": "Q852973", "title": "Euler's polyhedron theorem", "verdict": "partial", "best": "WilliamsonShmoys.connected_planar_euler_characteristic", "status": "Proved", "note": "Planar-graph V-E+F=2 form only; no convex polyhedron statement"}
+{"qid": "Q872088", "title": "Boolean prime ideal theorem", "verdict": "present", "best": "FamousTheorems.prime_ideal_theorem_distributive_lattice", "status": "Proved", "note": "Prime ideal theorem for distributive lattices, generalises Boolean case; ultrafilter lemma also present"}
+{"qid": "Q906809", "title": "Hellmann–Feynman theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Feynman–Kac results"}
+{"qid": "Q925224", "title": "Sonnenschein–Mantel–Debreu Theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Arrow–Debreu existence and unrelated lemmas"}
+{"qid": "Q948664", "title": "Kneser's addition theorem (combinatorics)", "verdict": "present", "best": "Finset.mul_kneser", "status": "Proved", "note": "Kneser's theorem for finite subsets of abelian groups"}
+{"qid": "Q976033", "title": "Gelfond–Schneider theorem", "verdict": "present", "best": "Schanuel.gelfond_schneider", "status": "Proved", "note": "Logarithmic form, equivalent to alpha^beta transcendental"}
+{"qid": "Q1048589", "title": "Hohenberg–Kohn theorems", "verdict": "present", "best": "DFT.hohenberg_kohn", "status": "Proved", "note": "Both HK theorems stated"}
+{"qid": "Q1056283", "title": "May's theorem", "verdict": "absent", "best": null, "status": null, "note": "No majority-rule characterisation; hits are 'may assume' lemmas"}
+{"qid": "Q1095330", "title": "Apéry's theorem", "verdict": "absent", "best": null, "status": null, "note": "No zeta(3) irrationality; Apery.* items concern a zeta(5) pipeline"}
+{"qid": "Q1132952", "title": "Euler's theorem on homogeneous functions", "verdict": "partial", "best": "FamousTheorems.euler_homogeneous_function_theorem", "status": "Proved", "note": "Polynomial (MvPolynomial) version only; not differentiable homogeneous functions"}
+{"qid": "Q1140200", "title": "PCP theorem", "verdict": "absent", "best": null, "status": null, "note": "Only unrelated OpenAI k-median lemmas"}
+{"qid": "Q1152521", "title": "Mohr–Mascheroni theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Euler–Mascheroni constant"}
+{"qid": "Q1188504", "title": "Pitman–Koopman–Darmois theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Koopman operators, unrelated"}
+{"qid": "Q1249069", "title": "Richardson's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Richardson extrapolation / Littlewood–Richardson; no undecidability result"}
+{"qid": "Q1317367", "title": "Japanese theorem for concyclic polygons", "verdict": "absent", "best": null, "status": null, "note": "No inscribed-polygon incircle radii sum"}
+{"qid": "Q1361393", "title": "Luzin's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates; Lusin separation/Souslin results are different theorems"}
+{"qid": "Q1423818", "title": "Euler's theorem in geometry", "verdict": "absent", "best": null, "status": null, "note": "No OI^2 = R^2 - 2Rr; hits are Euler characteristics"}
+{"qid": "Q1455794", "title": "Freudenthal suspension theorem", "verdict": "absent", "best": null, "status": null, "note": "No homotopy group stabilisation statement"}
+{"qid": "Q1564541", "title": "Perron–Frobenius theorem", "verdict": "partial", "best": "SaturatedNet.Uniqueness.proposition_2_i_ii", "status": "Proved", "note": "Only existence of nonnegative eigenvector for spectral radius; no irreducible/positive uniqueness, simplicity"}
+{"qid": "Q1630588", "title": "Hurwitz's theorem (number theory)", "verdict": "absent", "best": null, "status": null, "note": "No Diophantine approximation 1/(sqrt5 q^2) statement"}
+{"qid": "Q1687147", "title": "Sprague–Grundy theorem", "verdict": "partial", "best": "ArcKayles192.PSPACE.lemma_4", "status": "Proved", "note": "Only lemmas about Grundy values of disjoint sums inside Arc Kayles; no general impartial-game theorem"}
+{"qid": "Q1739994", "title": "Brauer–Suzuki theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Suzuki's Reinhardt theorem, unrelated"}
+{"qid": "Q1785872", "title": "Berry–Esseen theorem", "verdict": "present", "best": "BerryEsseenFeller.berry_esseen", "status": "Proved", "note": "Uniform CLT bound with 3rho/(sigma^3 sqrt n) for iid"}
+{"qid": "Q1896455", "title": "Varignon's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q1974087", "title": "Riemann's theorem on removable singularities", "verdict": "present", "best": "VectorValuedHolomorphy.exists_differentiableOn_extension", "status": "Proved", "note": "Vector-valued generalisation covering complex case"}
+{"qid": "Q2046647", "title": "Karhunen–Loève theorem", "verdict": "absent", "best": null, "status": null, "note": "No KL expansion of stochastic processes"}
+{"qid": "Q2197859", "title": "Nicomachus's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q2226650", "title": "Eberlein–Šmulian theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Krein–Šmulian-type separation lemmas, different theorem"}
+{"qid": "Q2226803", "title": "Tennenbaum's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q2277040", "title": "Shannon's expansion theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Shannon entropy/leakage; no Boolean-function cofactor expansion"}
+{"qid": "Q2360531", "title": "Jordan–Schur theorem", "verdict": "absent", "best": null, "status": null, "note": "No finite linear groups have abelian normal subgroup of bounded index"}
+{"qid": "Q2449984", "title": "Miquel's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only an unrelated quantum entanglement statement"}
+{"qid": "Q2518048", "title": "Kodaira vanishing theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits only share the name Kodaira; no cohomology vanishing"}
+{"qid": "Q2621667", "title": "Nagata–Smirnov metrization theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Urysohn metrization and Stone paracompactness"}
+{"qid": "Q2800071", "title": "Perfect graph theorem", "verdict": "present", "best": "PerfectGraphTheorem.isPerfect_compl_iff", "status": "Proved", "note": "Lovász: graph perfect iff complement perfect; strong version also present"}
+{"qid": "Q2993319", "title": "Mirsky–Newman theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Mirsky's poset theorem, not disjoint covering systems"}
+{"qid": "Q3180727", "title": "Perlis theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q3526976", "title": "Ax–Kochen theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Łoś and Ax lemma; no Ax–Kochen Henselian statement"}
+{"qid": "Q3527009", "title": "Baker's theorem", "verdict": "present", "best": "Schanuel.baker_linear_forms_in_logarithms", "status": "Proved", "note": "Linear forms in logarithms"}
+{"qid": "Q3527054", "title": "De Bruijn–Erdős theorem (graph theory)", "verdict": "present", "best": "deBruijn_erdos", "status": "Proved", "note": "Graph k-colourable if all finite subgraphs are"}
+{"qid": "Q3527093", "title": "Hilbert–Speiser theorem", "verdict": "absent", "best": null, "status": null, "note": "Only general Speiser/Galois descent; no normal integral basis for tamely ramified abelian fields"}
+{"qid": "Q3527155", "title": "Robertson–Seymour theorem", "verdict": "present", "best": "TenChallenges.challenge_06_r1", "status": "Open", "note": "Graph Minor Theorem as wqo statement; stated Open; excluded-grid theorem also present"}
+{"qid": "Q3527226", "title": "Linear speedup theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits unrelated speedups; no Turing machine linear speedup"}
+{"qid": "Q3699212", "title": "Saint-Venant's theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are linear algebra textbook results"}
+{"qid": "Q3983972", "title": "Simplicial approximation theorem", "verdict": "partial", "best": "WaitFreeTasks.Characterization.simplicialization", "status": "Open", "note": "Only PL-map lemma in a distributed-computing paper; general theorem not stated"}
+{"qid": "Q4054114", "title": "ATS theorem", "verdict": "unclear", "best": null, "status": null, "note": "Acronym ambiguous; hits are matches on 'atS' identifiers"}
+{"qid": "Q4454919", "title": "Aumann's agreement theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Aumann 1974 correlated equilibrium, not agreement theorem"}
+{"qid": "Q4455003", "title": "Pomeranchuk's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q4455037", "title": "Hardy's theorem", "verdict": "present", "best": "HilbertPolya.hardy_critical_line", "status": "Open", "note": "Hardy 1914: infinitely many zeros on critical line; eponym ambiguous"}
+{"qid": "Q4677985", "title": "Acyclic models theorem", "verdict": "absent", "best": null, "status": null, "note": "Only a very specific etale Steenrod instance; no general theorem"}
+{"qid": "Q4736422", "title": "Denjoy–Luzin theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q4801169", "title": "Artin approximation theorem", "verdict": "partial", "best": "AdicCompletion.exists_etale_aeval_eq_zero_of_aeval_eq_zero", "status": "Proved", "note": "Only order-one case at rational point over perfect field; full theorem (all orders, general fields) missing"}
+{"qid": "Q4838119", "title": "Babuška–Lax–Milgram theorem", "verdict": "partial", "best": "FamousTheorems.lax_milgram", "status": "Proved", "note": "Only coercive Lax–Milgram; Babuška inf-sup generalisation missing"}
+{"qid": "Q4880958", "title": "Behnke–Stein theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Stein factorization / Efron–Stein, unrelated"}
+{"qid": "Q4927458", "title": "Blondel's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates match"}
+{"qid": "Q4948983", "title": "Bott periodicity theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits only share the word Bott or periodicity"}
+{"qid": "Q4971339", "title": "British flag theorem", "verdict": "absent", "best": null, "status": null, "note": "Unrelated actuarial lemmas"}
+{"qid": "Q5026435", "title": "Cameron–Martin theorem", "verdict": "present", "best": "HairerSPDE.cameron_martin", "status": "Proved", "note": "Translation quasi-invariance iff h in Cameron–Martin space"}
+{"qid": "Q5047052", "title": "Cartan–Kähler theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits only Kähler-named items"}
+{"qid": "Q5132839", "title": "Clifford's circle theorems", "verdict": "absent", "best": null, "status": null, "note": "Hits are Clifford algebras/groups, not circle chain theorems"}
+{"qid": "Q5163116", "title": "Conservativity theorem", "verdict": "absent", "best": null, "status": null, "note": "Ambiguous; hits are Markov conservativity or matching logic lemmas, none a conservativity theorem"}
+{"qid": "Q5221089", "title": "Danskin's theorem", "verdict": "partial", "best": "DCPenalty.Penalty.eq_1_16", "status": "Proved", "note": "Finite max of smooth functions only; compact-index Danskin missing (Clarke max-function version is related)"}
+{"qid": "Q5282247", "title": "Disintegration theorem", "verdict": "present", "best": "FamousTheorems.disintegration_theorem_6b", "status": "Proved", "note": "Existence of conditional kernels"}
+{"qid": "Q5362000", "title": "Elitzur's theorem", "verdict": "absent", "best": null, "status": null, "note": "Physics theorem; hit unrelated"}
+{"qid": "Q5443003", "title": "Fenchel's duality theorem", "verdict": "partial", "best": "DiscreteConvex.ConjugacyDualityB.fenchel_duality_theorem", "status": "Open", "note": "Only discrete M/L-convex version; classical Fenchel duality in R^n missing"}
+{"qid": "Q5473576", "title": "Foster's theorem", "verdict": "present", "best": "QueueingFundamentals.Foundations.foster_criterion", "status": "Proved", "note": "Foster's criterion for positive recurrence; eponym ambiguous"}
+{"qid": "Q5506929", "title": "Fuchs's theorem", "verdict": "present", "best": "TeschlODE.Frobenius.fuchs", "status": "Proved", "note": "Fuchs: Frobenius fundamental system at regular singular point; eponym ambiguous"}
+{"qid": "Q5576268", "title": "Goddard–Thorn theorem", "verdict": "absent", "best": null, "status": null, "note": "Only string-bit discretisation lemmas, unrelated"}
+{"qid": "Q5610190", "title": "Gromov's compactness theorem (topology)", "verdict": "absent", "best": null, "status": null, "note": "No Gromov precompactness for metric spaces; hits are Gromov width/other Gromov results"}
+{"qid": "Q5656673", "title": "Hardy–Littlewood tauberian theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Hardy–Littlewood prime conjectures, maximal theorem; no Tauberian theorem"}
+{"qid": "Q5697927", "title": "Gross–Zagier theorem", "verdict": "partial", "best": "ZInQ.Literature.grossZagier", "status": "Open", "note": "Only corollary: analytic rank one implies a rational point of infinite order; no height formula"}
+{"qid": "Q6059532", "title": "Aronszajn–Smith theorem", "verdict": "present", "best": "InvariantSubspaceProblem.aronszajn_smith", "status": "Proved", "note": "Compact operators have closed invariant subspaces"}
+{"qid": "Q6379606", "title": "Kawamata–Viehweg vanishing theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits only share the word vanishing"}
+{"qid": "Q6421981", "title": "Kneser's theorem", "verdict": "present", "best": "Finset.mul_kneser", "status": "Proved", "note": "Kneser addition theorem; Lovász–Kneser also present; eponym ambiguous"}
+{"qid": "Q6481192", "title": "Lambek–Moser theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits only match Moser"}
+{"qid": "Q6528751", "title": "Leray–Hirsch theorem", "verdict": "partial", "best": "UpperTheory.leray_hirsch_of_two_element_cover", "status": "Proved", "note": "Bespoke abstract cohomology lemmas in a private framework; no standard fibre bundle statement"}
+{"qid": "Q6722024", "title": "MacMahon Master theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are MacMahon's colouring puzzle, not the master theorem"}
+{"qid": "Q6771536", "title": "Markus−Yamabe theorem", "verdict": "absent", "best": null, "status": null, "note": "Unrelated hits"}
+{"qid": "Q6860180", "title": "Milman–Pettis theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits only Krein–Milman and Pettis integrals"}
+{"qid": "Q6935007", "title": "Multiplicity-one theorem", "verdict": "unclear", "best": null, "status": null, "note": "Many unrelated multiplicity-one results (automorphic, commutant); eponym too generic to decide"}
+{"qid": "Q7042801", "title": "No-trade theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are trade/market lemmas, not Milgrom–Stokey"}
+{"qid": "Q7106480", "title": "Oseledec theorem", "verdict": "absent", "best": null, "status": null, "note": "Only a Lyapunov expansion-rate statement, not the multiplicative ergodic theorem"}
+{"qid": "Q7160983", "title": "Peixoto's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q7269437", "title": "Denjoy–Carleman theorem", "verdict": "absent", "best": null, "status": null, "note": "Only an unrelated zero-set result and Carleman linearization lemmas"}
+{"qid": "Q7307252", "title": "Reflection theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are geometric reflections; no Scholz/Leopoldt reflection theorem"}
+{"qid": "Q7333126", "title": "Riemann–Roch theorem for surfaces", "verdict": "absent", "best": null, "status": null, "note": "Only graph Riemann–Roch and curve lemmas; nothing for surfaces"}
+{"qid": "Q7432872", "title": "Schreier refinement theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Schreier index/Artin–Schreier, not subnormal series refinement"}
+{"qid": "Q7512855", "title": "Hirzebruch signature theorem", "verdict": "absent", "best": null, "status": null, "note": "Only quadratic-form signature lemmas and a disproved HRR statement"}
+{"qid": "Q7572588", "title": "Space hierarchy theorem", "verdict": "partial", "best": "AvoidPlast.Supplement.theorem_3_13", "status": "Open", "note": "Only polynomial-space version SPACE[n^c] vs SPACE[n^C] (all-inputs form); general space-constructible hierarchy missing"}
+{"qid": "Q7617407", "title": "Stinespring factorization theorem", "verdict": "present", "best": "QuantumChannel.cp_iff_stinespring", "status": "Proved", "note": "CP iff Stinespring form, finite-dimensional channels only"}
+{"qid": "Q7664013", "title": "Sz.-Nagy's dilation theorem", "verdict": "present", "best": "exists_unitary_power_dilation", "status": "Proved", "note": "Every contraction has unitary power dilation"}
+{"qid": "Q7818977", "title": "Tomita's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Tomita–Takesaki modular theory statement"}
+{"qid": "Q7847268", "title": "Trudinger's theorem", "verdict": "absent", "best": null, "status": null, "note": "Unrelated hits"}
+{"qid": "Q7936914", "title": "Vitali–Hahn–Saks theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Vitali sets or unrelated"}
+{"qid": "Q7999144", "title": "Wiener–Ikehara theorem", "verdict": "present", "best": "TauCeti.LSeries.wienerIkehara", "status": "Proved", "note": "Tauberian theorem; smooth/interval variants also present"}
+{"qid": "Q8066795", "title": "Zariski's main theorem", "verdict": "present", "best": "FamousTheorems.zariski_main_theorem", "status": "Proved", "note": "Zariski's main theorem; birational form also present"}
+{"qid": "Q11722674", "title": "Takens's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q15895894", "title": "Finsler–Hadwiger theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are Finsler's matrix lemma, a different theorem"}
+{"qid": "Q17018210", "title": "Golod–Shafarevich theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits are other Shafarevich results (Tate–Shafarevich, Néron–Ogg–Shafarevich)"}
+{"qid": "Q17098075", "title": "Jurkat–Richert theorem", "verdict": "absent", "best": null, "status": null, "note": "No sieve theorem; hits are Richert zeta bound and semiprime lemmas"}
+{"qid": "Q18205730", "title": "Byers–Yang theorem", "verdict": "absent", "best": null, "status": null, "note": "Hits share only 'Yang'"}
+{"qid": "Q25304227", "title": "Arakelyan's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q48998319", "title": "Frobenius reciprocity theorem", "verdict": "present", "best": "FamousTheorems.frobenius_reciprocity", "status": "Proved", "note": "Frobenius reciprocity for induced representations"}
+{"qid": "Q97359729", "title": "Stahl's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidates"}
+{"qid": "Q111982312", "title": "Friedberg–Muchnik theorem", "verdict": "present", "best": "Computability.friedberg_muchnik", "status": "Proved", "note": "Two Turing-incomparable c.e. sets"}

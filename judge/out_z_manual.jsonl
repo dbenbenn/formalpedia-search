@@ -1,0 +1,1 @@
+{"qid": "Q1095330", "title": "Apéry's theorem", "verdict": "partial", "best": "FCP.Zeta.irrational_zeta_odd", "status": "Open", "note": "Manual check: only inside the Open statement that zeta(2n+1) is irrational for all n >= 1 (n=1 is Apery); no standalone zeta(3)."}

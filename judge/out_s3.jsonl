@@ -1,0 +1,164 @@
+{"qid": "Q425432", "title": "Laurent expansion theorem", "verdict": "partial", "best": "Arxiv2111_09089.laurent_series_on_annulus", "status": "Open", "note": "Laurent series on a specific annulus around unit circle only; not general annulus theorem."}
+{"qid": "Q906809", "title": "Hellmann–Feynman theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate relevant."}
+{"qid": "Q1140200", "title": "PCP theorem", "verdict": "absent", "best": null, "status": null, "note": "Only PCP variants for sublinear time/other settings, not the PCP theorem NP=PCP(log n,1)."}
+{"qid": "Q1317367", "title": "Japanese theorem for concyclic polygons", "verdict": "absent", "best": null, "status": null, "note": "Only peg problems; no incircle-radius-sum invariance."}
+{"qid": "Q1630588", "title": "Hurwitz's theorem (number theory)", "verdict": "absent", "best": null, "status": null, "note": "No Diophantine approximation statement among candidates."}
+{"qid": "Q2197859", "title": "Nicomachus's theorem", "verdict": "absent", "best": null, "status": null, "note": "No sum of cubes statement."}
+{"qid": "Q2360531", "title": "Jordan–Schur theorem", "verdict": "absent", "best": null, "status": null, "note": "Jordan form/Schur lemma candidates are different results."}
+{"qid": "Q2993319", "title": "Mirsky–Newman theorem", "verdict": "absent", "best": null, "status": null, "note": "No distinct covering systems statement."}
+{"qid": "Q3527226", "title": "Linear speedup theorem", "verdict": "absent", "best": null, "status": null, "note": "No complexity speedup statement."}
+{"qid": "Q4677985", "title": "Acyclic models theorem", "verdict": "absent", "best": null, "status": null, "note": "Only unrelated acyclicity lemmas."}
+{"qid": "Q4948983", "title": "Bott periodicity theorem", "verdict": "absent", "best": null, "status": null, "note": "No K-theory/homotopy periodicity candidate."}
+{"qid": "Q5163116", "title": "Conservativity theorem", "verdict": "absent", "best": null, "status": null, "note": "Not the logic conservativity theorem; Levy conservativeness is unrelated."}
+{"qid": "Q5656673", "title": "Hardy–Littlewood tauberian theorem", "verdict": "absent", "best": null, "status": null, "note": "No Tauberian statement."}
+{"qid": "Q6771536", "title": "Markus−Yamabe theorem", "verdict": "absent", "best": null, "status": null, "note": "No global asymptotic stability / Jacobian statement."}
+{"qid": "Q7106480", "title": "Oseledec theorem", "verdict": "absent", "best": null, "status": null, "note": "No multiplicative ergodic theorem candidate."}
+{"qid": "Q7333126", "title": "Riemann–Roch theorem for surfaces", "verdict": "absent", "best": null, "status": null, "note": "Only curves/function fields; no surface version."}
+{"qid": "Q7847268", "title": "Trudinger's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Trudinger-Moser exponential integrability."}
+{"qid": "Q17018210", "title": "Golod–Shafarevich theorem", "verdict": "absent", "best": null, "status": null, "note": "No infinite class field tower/p-group inequality."}
+{"qid": "Q97359729", "title": "Stahl's theorem", "verdict": "absent", "best": null, "status": null, "note": "No BMV/Stahl trace statement."}
+{"qid": "Q357192", "title": "Holland's schema theorem", "verdict": "absent", "best": null, "status": null, "note": "No genetic algorithm schema statement."}
+{"qid": "Q637418", "title": "Napoleon's theorem", "verdict": "absent", "best": null, "status": null, "note": "Other triangle geometry only; no equilateral-triangle-of-centres statement."}
+{"qid": "Q977912", "title": "Stolper–Samuelson theorem", "verdict": "absent", "best": null, "status": null, "note": "No trade-theory statement."}
+{"qid": "Q1566372", "title": "Haag's theorem", "verdict": "absent", "best": null, "status": null, "note": "No QFT interaction picture statement."}
+{"qid": "Q1786292", "title": "Schur's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Schur partition/Ramsey statement; only Schur lemma-like items."}
+{"qid": "Q2287393", "title": "Caristi fixed-point theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Banach, Brouwer, Kakutani etc.; no Caristi."}
+{"qid": "Q3526982", "title": "Erdős–Anning theorem", "verdict": "absent", "best": null, "status": null, "note": "No integer-distance point set statement."}
+{"qid": "Q4171386", "title": "Soul theorem", "verdict": "absent", "best": null, "status": null, "note": "No Cheeger-Gromoll soul statement."}
+{"qid": "Q4700718", "title": "Akhiezer's theorem", "verdict": "absent", "best": null, "status": null, "note": "No relevant statement."}
+{"qid": "Q4884789", "title": "Beltrami's theorem", "verdict": "absent", "best": null, "status": null, "note": "Riemann mapping only; no constant-curvature/Beltrami result."}
+{"qid": "Q5037752", "title": "Carathéodory's existence theorem", "verdict": "absent", "best": null, "status": null, "note": "Convex hull and measure Carathéodory only; not ODE existence."}
+{"qid": "Q5242704", "title": "Dawson–Gärtner theorem", "verdict": "absent", "best": null, "status": null, "note": "No large deviations projective limit statement."}
+{"qid": "Q5579030", "title": "Goldberg–Sachs theorem", "verdict": "absent", "best": null, "status": null, "note": "No relevant GR statement."}
+{"qid": "Q6379715", "title": "Kawasaki's theorem", "verdict": "absent", "best": null, "status": null, "note": "No flat-foldability statement."}
+{"qid": "Q6733278", "title": "Maharam's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Mahler candidates; no measure algebra classification."}
+{"qid": "Q7269559", "title": "Sylvester pentahedral theorem", "verdict": "absent", "best": null, "status": null, "note": "Only 27 lines on cubic surface; not pentahedral form."}
+{"qid": "Q7574438", "title": "Specht's theorem", "verdict": "absent", "best": null, "status": null, "note": "Specht modules only; no unitary equivalence trace criterion."}
+{"qid": "Q18206032", "title": "Closed subgroup theorem", "verdict": "absent", "best": null, "status": null, "note": "Only unrelated closed-subgroup lemmas; no Cartan theorem for Lie groups."}
+{"qid": "100:32", "title": "The Four Color Problem", "verdict": "absent", "best": null, "status": null, "note": "Only chromatic number of the plane; no planar-graph four colour theorem."}
+{"qid": "Q599876", "title": "Cochran's theorem", "verdict": "absent", "best": null, "status": null, "note": "No quadratic forms chi-square statement."}
+{"qid": "Q830513", "title": "Residue theorem", "verdict": "partial", "best": "Complex.circleIntegral_eq_sum_residue_of_simplePole", "status": "Proved", "note": "Only simple poles on circle/rectangle/star loops; not general residue theorem."}
+{"qid": "Q985009", "title": "Helmholtz's theorems", "verdict": "absent", "best": null, "status": null, "note": "Only Helmholtz equation lemmas; no vector field decomposition."}
+{"qid": "Q1196538", "title": "Descartes's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Descartes circle theorem."}
+{"qid": "Q1786419", "title": "Kramers' theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Cramér candidates; no time-reversal degeneracy."}
+{"qid": "Q2226855", "title": "Sharkovskii's theorem", "verdict": "present", "best": "Devaney.sarkovskii_of_precedes", "status": "Proved", "note": "Full Sarkovskii theorem for continuous maps of the real line."}
+{"qid": "Q2638931", "title": "Convolution theorem", "verdict": "partial", "best": "EquivarianceConvolution.convolution_theorem", "status": "Proved", "note": "Finite groups / Boolean cube / measures on R versions; no general Fourier convolution on R^n."}
+{"qid": "Q3527100", "title": "Kruskal's tree theorem", "verdict": "absent", "best": null, "status": null, "note": "Only unrelated tree statements; no well-quasi-ordering of trees."}
+{"qid": "Q4455016", "title": "Reeb sphere theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Reeb vector/Poincare items; no Reeb sphere theorem."}
+{"qid": "Q4801563", "title": "Artstein's theorem", "verdict": "absent", "best": null, "status": null, "note": "No relevant candidate."}
+{"qid": "Q5091194", "title": "Cheng's eigenvalue comparison theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Dirichlet eigenvalue monotonicity; no Riemannian comparison."}
+{"qid": "Q5508180", "title": "Full employment theorem", "verdict": "absent", "best": null, "status": null, "note": "Only economics items; not a statement."}
+{"qid": "Q6119825", "title": "Jacobson–Bourbaki theorem", "verdict": "absent", "best": null, "status": null, "note": "Jacobson density only; not Jacobson-Bourbaki."}
+{"qid": "Q6535568", "title": "Levi's theorem", "verdict": "absent", "best": null, "status": null, "note": "LeviDecomposition candidate concerns a different (parabolic) Levi statement; no Levi Lie algebra decomposition."}
+{"qid": "Q7309601", "title": "Whitney–Graustein Theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Whitney embedding; no regular homotopy classification by winding number."}
+{"qid": "Q7782345", "title": "Bertini's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Bertini for specific quartics/families; no general Bertini smoothness theorem."}
+{"qid": "Q15080987", "title": "Lie's third theorem", "verdict": "absent", "best": null, "status": null, "note": "No existence of Lie group for Lie algebra."}
+{"qid": "Q25345219", "title": "Decomposition theorem of Beilinson, Bernstein and Deligne", "verdict": "absent", "best": null, "status": null, "note": "No candidate."}
+{"qid": "100:84", "title": "Morley’s Theorem", "verdict": "absent", "best": null, "status": null, "note": "Only other triangle theorems; no Morley trisector theorem."}
+{"qid": "Q528955", "title": "Kochen–Specker theorem", "verdict": "absent", "best": null, "status": null, "note": "No contextuality statement."}
+{"qid": "Q857089", "title": "de Branges's theorem", "verdict": "absent", "best": null, "status": null, "note": "No Bieberbach conjecture statement."}
+{"qid": "Q1064471", "title": "Earnshaw's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Thomson problem items; no instability of electrostatic equilibrium."}
+{"qid": "Q1370316", "title": "Casey's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q1752516", "title": "Riemann series theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q2226606", "title": "Beckman–Quarles theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q2378270", "title": "Thue's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q3443426", "title": "Bondy's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q3527110", "title": "Lax–Wendroff theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4455023", "title": "Sazonov's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4815879", "title": "Atiyah–Segal completion theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4991415", "title": "Chowla–Mordell theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5385324", "title": "Erdős–Nagy theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5586067", "title": "Gordon–Newell theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6276298", "title": "Jordan's theorem (multiply transitive groups)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6535741", "title": "Levitzky's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6967039", "title": "Nash–Moser theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7272898", "title": "Quotient of subspace theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7782346", "title": "Theorem of the cube", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q10369454", "title": "Noether's second theorem", "verdict": "partial", "best": "NoetherIVP.dependency_relations", "status": "Proved", "note": "Only first-order case (sigma=1) of Noether's Theorem II dependencies among Lagrange expressions."}
+{"qid": "Q26877569", "title": "Furry's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "100:87", "title": "Desargues’s Theorem", "verdict": "absent", "best": null, "status": null, "note": "Only parallel postulate/Ceva items; no Desargues."}
+{"qid": "Q287347", "title": "Gradient theorem", "verdict": "present", "best": "VectorCalculus.lineIntegral_grad", "status": "Proved", "note": "Line integral of gradient of C^1 field along C^1 curve in R^n equals endpoint difference."}
+{"qid": "Q784049", "title": "Blaschke selection theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q899853", "title": "H-theorem", "verdict": "partial", "best": "BoltzmannBGK.bgk_H_theorem", "status": "Proved", "note": "Only BGK collision model (and quantum/microcanonical variants), not Boltzmann equation H-theorem."}
+{"qid": "Q1125462", "title": "Dinostratus' theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q1307676", "title": "Künneth theorem", "verdict": "partial", "best": "QAlgorithms.Papers.Independent.Independent1.P06.tensor_homology_kunneth", "status": "Proved", "note": "Only finite based F2 chain complexes (plus injective Künneth map for bounded cochain complexes over a field)."}
+{"qid": "Q1752988", "title": "Kutta–Joukowski theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q2226698", "title": "Kantorovich theorem", "verdict": "absent", "best": null, "status": null, "note": "Only optimal-transport Kantorovich items; no Newton–Kantorovich or duality theorem."}
+{"qid": "Q2558669", "title": "Artin–Zorn theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Zorn's lemma; not Artin-Zorn on alternative division rings."}
+{"qid": "Q3527019", "title": "Birch's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q3889376", "title": "Carmichael's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Carmichael totient conjecture items; no primitive divisor theorem for Fibonacci."}
+{"qid": "Q4865980", "title": "Barwise compactness theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4998912", "title": "Burke's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5180651", "title": "Craig's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5612871", "title": "Grötzsch's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6402928", "title": "Lagrange reversion theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6796056", "title": "Maxwell's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7245073", "title": "Principal axis theorem", "verdict": "absent", "best": null, "status": null, "note": "No spectral theorem for real symmetric matrices among candidates."}
+{"qid": "Q7437564", "title": "Scott core theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7978735", "title": "Weber's theorem (Algebraic curves)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q17002391", "title": "Arrow-Lind theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Arrow impossibility/Arrow-Debreu; not Arrow-Lind risk theorem."}
+{"qid": "Q28194853", "title": "Lovelock's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "100:92", "title": "Pick’s Theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q321237", "title": "Green's theorem", "verdict": "partial", "best": "Rudin.ch10_stokes", "status": "Proved", "note": "General Stokes for k-chains and box divergence theorem; no plane Green's theorem stated."}
+{"qid": "Q583147", "title": "Sard's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q837506", "title": "Theorem on friends and strangers", "verdict": "absent", "best": null, "status": null, "note": "No R(3,3)=6 statement among candidates."}
+{"qid": "Q1129636", "title": "Lehmann–Scheffé theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q1396592", "title": "Franel–Landau theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q1756194", "title": "Shannon–Hartley theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q2109761", "title": "Uniformization theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q2495664", "title": "Universal coefficient theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q3527034", "title": "Cauchy's theorem (geometry)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q3893473", "title": "Tameness theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4826848", "title": "Autonomous convergence theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5001327", "title": "Busemann's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5252320", "title": "Lickorish twist theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5597098", "title": "Graph structure theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6516731", "title": "Lefschetz hyperplane theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7031618", "title": "Nielsen realization problem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7318284", "title": "Reversed compound agent theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7795825", "title": "Thompson transitivity theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q15844093", "title": "Van Schooten's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q107547910", "title": "Malgrange–Zerner theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q208756", "title": "Castelnuovo theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q586051", "title": "Haag–Łopuszański–Sohnius theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q837551", "title": "Frobenius theorem (differential topology)", "verdict": "partial", "best": "OAI.UniversalCoverSplitting.holomorphic_frobenius_theorem", "status": "Proved", "note": "Only holomorphic Frobenius for a field of projections, not the real smooth distribution integrability theorem."}
+{"qid": "Q1076274", "title": "Choquet–Bishop–de Leeuw theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q1315949", "title": "Mittag-Leffler's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Mittag-Leffler function items; no meromorphic prescribed-poles theorem."}
+{"qid": "Q1668861", "title": "Picard theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Picard–Lindelöf ODE existence; no little/great Picard theorem."}
+{"qid": "Q2120067", "title": "Diller–Dress theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q2500406", "title": "Liénard's theorem", "verdict": "absent", "best": null, "status": null, "note": "Only a specific quintic Liénard system; no Liénard limit-cycle theorem."}
+{"qid": "Q3088644", "title": "Goldstine theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q3527129", "title": "Müntz–Szász theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4734002", "title": "Gromov–Ruh theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4944923", "title": "Borel–Bott–Weil theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5157054", "title": "Compression theorem", "verdict": "absent", "best": null, "status": null, "note": "Only compression-scheme/entropy results; not Blum compression theorem."}
+{"qid": "Q5455495", "title": "Fitting's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5643485", "title": "Halpern–Läuchli theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6456122", "title": "L-balance theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6925496", "title": "Mountain pass theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Palais-Smale minimisation; no mountain pass theorem."}
+{"qid": "Q7269076", "title": "No-deleting theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7606897", "title": "Steinitz theorem", "verdict": "absent", "best": null, "status": null, "note": "Only Steinitz rearrangement lemma and Grunbaum items; not Steinitz's polyhedra characterization."}
+{"qid": "Q7911648", "title": "Valiant–Vazirani theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q17008559", "title": "Davenport–Schmidt theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q31838822", "title": "Kirchberger's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "100:50", "title": "The Number of Platonic Solids", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q651593", "title": "Norton's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q841893", "title": "Desargues's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q1054106", "title": "Cox's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q1188048", "title": "Barbier's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q1621180", "title": "Orlicz–Pettis theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q2028341", "title": "Ado's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q2607007", "title": "Hinge theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q3526969", "title": "AF+BG theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q3527132", "title": "Nagell–Lutz theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4454996", "title": "Novikov's compact leaf theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4788680", "title": "Area theorem (conformal mapping)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q4944923X", "title": "Borel–Weil theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5282059", "title": "Harish–Chandra theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q5610188", "title": "Gromov's compactness theorem (geometry)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6414200", "title": "Kinoshita–Lee–Nauenberg theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q6760432", "title": "Marginal value theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7296106", "title": "Rauch comparison theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q7661308", "title": "Symmetric hypergraph theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q11704319", "title": "Chern–Gauss–Bonnet theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}
+{"qid": "Q25303622", "title": "Browder–Minty theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it; hits only share words."}

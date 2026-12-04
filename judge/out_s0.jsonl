@@ -1,0 +1,165 @@
+{"qid": "100:29", "title": "Feuerbach’s Theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q685437", "title": "Titchmarsh theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q925224", "title": "Sonnenschein–Mantel–Debreu Theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1152521", "title": "Mohr–Mascheroni theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1361393", "title": "Luzin's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1739994", "title": "Brauer–Suzuki theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2226650", "title": "Eberlein–Šmulian theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2449984", "title": "Miquel's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3180727", "title": "Perlis theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3699212", "title": "Saint-Venant's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4736422", "title": "Denjoy–Luzin theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4971339", "title": "British flag theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5362000", "title": "Elitzur's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6379606", "title": "Kawamata–Viehweg vanishing theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6860180", "title": "Milman–Pettis theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7160983", "title": "Peixoto's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7432872", "title": "Schreier refinement theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7936914", "title": "Vitali–Hahn–Saks theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q17098075", "title": "Jurkat–Richert theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q184410", "title": "Four color theorem", "verdict": "partial", "best": "DiestelGraphTheory.five_colour_theorem", "status": "Proved", "note": "Only five colour theorem, not four."}
+{"qid": "Q380576", "title": "Measurable Riemann mapping theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q845088", "title": "Pappus's centroid theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1141747", "title": "Carnot's theorem (inradius, circumradius)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1631749", "title": "Lester's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1995468", "title": "Hölder's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2449984X", "title": "Pivot theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3527011", "title": "Beck's theorem (geometry)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4454925", "title": "Edge-of-the-wedge theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4746948", "title": "Amitsur–Levitzki theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4937691", "title": "Bogoliubov–Parasyuk theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5049717", "title": "Castelnuovo–de Franchis theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5295351", "title": "Donaldson's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5610718", "title": "Grothendieck's connectedness theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6425088", "title": "Kodaira embedding theorem", "verdict": "partial", "best": "OAI.MaximalSeshadri.Geometry.LineBundle.projective_embedding", "status": "Open", "note": "Algebraic ample => closed embedding into P^N; not Kodaira positive-curvature form on complex manifolds."}
+{"qid": "Q6867853", "title": "Minkowski's second theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7308146", "title": "Regev's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7999797", "title": "Beer's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q25304301", "title": "Bregman–Minc inequality", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q117553", "title": "Modigliani–Miller theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q657469X", "title": "Lefschetz–Hopf theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q856158", "title": "Midy's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1050037", "title": "Coase theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1305766", "title": "Poincaré–Hopf theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1996305", "title": "Burnside's theorem", "verdict": "partial", "best": "LefebvreVariations.cfsg_burnside_two_primes", "status": "Open", "note": "Only simple groups of order p^a q^b are cyclic of prime order; solvability not stated directly."}
+{"qid": "Q2309682", "title": "Sphere theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3424029", "title": "Chasles's theorem (disambiguation)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3527171", "title": "Synge's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4455046", "title": "Monodromy theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4853767", "title": "Banach–Stone theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5136698", "title": "Cluster decomposition theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5580171", "title": "Goldie's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6387087", "title": "Kempf–Ness theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6957141", "title": "Nachbin's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7352955", "title": "Robinson's joint consistency theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7853325", "title": "Tunnell's theorem", "verdict": "partial", "best": "Congruent_Number_Tunnell_Odd_Converse", "status": "Open", "note": "Only converse direction (BSD-conditional) for odd n; even case separate Open statement; forward direction not stated."}
+{"qid": "Q16978447", "title": "Grauert–Riemenschneider vanishing theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q56291669", "title": "Alspach's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q119450", "title": "Brianchon's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q646523", "title": "Pick's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q899002", "title": "Pascal's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1121027", "title": "Krylov–Bogolyubov theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1425308", "title": "Brahmagupta theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1789863", "title": "Routh's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2226695", "title": "Hurwitz's automorphisms theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2478371", "title": "Envelope theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3526993", "title": "Takagi existence theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3527247", "title": "Six circles theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4634017", "title": "2π theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4857506", "title": "Bapat–Beg theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5042898", "title": "Carlson's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5445311", "title": "Ferrero–Washington theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5612159", "title": "Grunwald–Wang theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6400676", "title": "Kharitonov's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6735549", "title": "Maier's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7047379", "title": "Noether's theorem on rationality for surfaces", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7310041", "title": "Reider's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7825061", "title": "Toponogov's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q15813392", "title": "Barban–Davenport–Halberstam theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q60681777", "title": "Constant chord theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q190391X", "title": "Lyapunov's central limit theorem", "verdict": "partial", "best": "FamousTheorems.tendstoInDistribution_clt", "status": "Proved", "note": "Only iid CLT; Lyapunov condition for non-identical independent summands not stated."}
+{"qid": "Q487132", "title": "Infinite monkey theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q834211", "title": "Wallace–Bolyai–Gerwien theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q929547", "title": "Myers theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1146791", "title": "Fermat polygonal number theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1347094", "title": "Alternate Interior Angles Theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1809539", "title": "Pizza theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2226962", "title": "Weierstrass–Casorati theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2733672", "title": "Price's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3527071", "title": "Fáry–Milnor theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3984052", "title": "Equidistribution theorem", "verdict": "partial", "best": "KroneckerWeyl.tendsto_average_torusFlow", "status": "Proved", "note": "Continuous-time Kronecker-Weyl flow on torus; Weyl sequence equidistribution of n*alpha not stated."}
+{"qid": "Q4894565", "title": "Bernstein's theorem (approximation theory)", "verdict": "partial", "best": "ModernConvex.LPDuality.bernshtein_theorem", "status": "Proved", "note": "Only Bernstein inequality ||f'|| <= n||f|| for trig polynomials; not approximation-rate/smoothness characterisation."}
+{"qid": "Q5047043", "title": "Cartan's theorems A and B", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5251122", "title": "Time hierarchy theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5675112", "title": "Hartogs–Rosenthal theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6516611", "title": "Lee–Yang theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7020025", "title": "Newton's theorem about ovals", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7283856", "title": "Raikov's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7625164", "title": "Structure theorem for Gaussian measures", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q8062800", "title": "Z* theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q17081508", "title": "Bing metrization theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q61163749", "title": "Theorem of the gnomon", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q154210", "title": "CPCTC", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q376166", "title": "Cut-elimination theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q649977", "title": "Shirshov–Cohn theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q900831", "title": "Fluctuation theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1182249", "title": "Deduction theorem", "verdict": "partial", "best": "FamousTheorems.himp_eq_top_iff", "status": "Proved", "note": "Heyting-algebra form (a => b = top iff a <= b), titled deduction theorem; not syntactic proof-system statement."}
+{"qid": "Q1434158", "title": "Fluctuation dissipation theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1841237", "title": "Fubini's theorem on differentiation", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2226624", "title": "Bruck–Chowla–Ryser theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2588432", "title": "Wold's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3527079", "title": "Freiman's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4454976", "title": "Liouville's theorem (conformal mappings)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4866385", "title": "Base change theorems", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5047046", "title": "Brauer–Cartan–Hua theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5315060", "title": "Dunford–Schwartz theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5638112", "title": "Hadwiger's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6701653", "title": "Lukacs's proportion-sum independence theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7100033A", "title": "Orbit theorem (Nagano–Sussmann)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7430892", "title": "Schaefer's dichotomy theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7980241", "title": "Weinberg–Witten theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q17003552", "title": "Alexandrov's uniqueness theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q12524", "title": "Schwenk's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q268132", "title": "Gauss–Wantzel theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q733081", "title": "Impossibility of angle trisection", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q851166", "title": "Pappus's hexagon theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1149185", "title": "Goodstein's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1434805", "title": "Max Noether's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1724049", "title": "Wolstenholme's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2226640", "title": "Cramér’s decomposition theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2600653", "title": "Taylor–Proudman theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3527004", "title": "BEST theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3613173", "title": "Tits alternative", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4783822", "title": "Arithmetic Riemann–Roch theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4958230", "title": "Brauer–Siegel theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5188510", "title": "Crossbar theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5505098", "title": "Frobenius determinant theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5697916B", "title": "Waldhausen's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6516736", "title": "Lefschetz theorem on (1,1)-classes", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7031621", "title": "Nielsen fixed-point theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7295875", "title": "Ratner's theorems", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7644264", "title": "Supersymmetry nonrenormalization theorems", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7996766", "title": "Whitney extension theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q17089994X", "title": "Tikhonov fixed-point theorem", "verdict": "partial", "best": "FanGlicksberg.kakutani_fan_glicksberg", "status": "Proved", "note": "Set-valued generalisation on locally convex spaces implies Tikhonov (single-valued case); Tikhonov statement itself not given."}
+{"qid": "Q96375449", "title": "Conway circle theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q339495", "title": "Symphonic theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q681406", "title": "Euler's rotation theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q852183", "title": "Viviani's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1077741", "title": "Hairy ball theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1361031", "title": "Frobenius theorem (real division algebras)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q1683356", "title": "Japanese theorem for concyclic quadrilaterals", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2226644", "title": "Easton's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q2799491", "title": "Ringel–Youngs theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3527008", "title": "Balian–Low theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q3661294", "title": "Kelvin's circulation theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4455033", "title": "Fatou's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4832965", "title": "Aztec diamond theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q4958233", "title": "Brauer–Suzuki–Wall theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5438320", "title": "Faustman–Ohlin theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q5697916A", "title": "Reidemeister–Singer Theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6471668", "title": "Lafforgue's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q6859648", "title": "Milliken–Taylor theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7323144", "title": "Rice–Shapiro theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q7809920", "title": "Titchmarsh convolution theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q15872491", "title": "Newton's theorem (quadrilateral)", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}
+{"qid": "Q48996535", "title": "Solèr's theorem", "verdict": "absent", "best": null, "status": null, "note": "No candidate states it."}

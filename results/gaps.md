@@ -1,0 +1,1034 @@
+# Named classical results vs Mathlib and prove2.me
+
+Source lists: Mathlib `docs/100.yaml` and `docs/1000.yaml` at the p2m Mathlib (0df444a); entries with no Mathlib declaration: 1011. Judged: 1011. Candidates from the local Formalpedia index.
+
+| verdict | count |
+|---|---|
+| absent | 609 |
+| partial | 149 |
+| present | 240 |
+| unclear | 13 |
+
+
+## Absent from both (candidates for adding) (609)
+
+- **15 and 290 theorems** (Q780763). Candidates only share numbers.
+- **2π theorem** (Q4634017). No candidate states it.
+- **AF+BG theorem** (Q3526969). No candidate states it; hits only share words.
+- **Abel's binomial theorem** (Q268031). Only Newton/ordinary binomial theorems.
+- **Abhyankar–Moh theorem** (Q4667501). 
+- **Acyclic models theorem** (Q4677985). Only unrelated acyclicity lemmas.
+- **Ado's theorem** (Q2028341). No candidate states it; hits only share words.
+- **Akhiezer's theorem** (Q4700718). No relevant statement.
+- **Albert–Brauer–Hasse–Noether theorem** (Q4712316). 
+- **Alchian–Allen theorem** (Q4713046). 
+- **Alexandrov's uniqueness theorem** (Q17003552). No candidate states it.
+- **Alperin–Brauer–Gorenstein theorem** (Q4734844). Candidates unrelated.
+- **Alspach's theorem** (Q56291669). No candidate states it.
+- **Alternate Interior Angles Theorem** (Q1347094). No candidate states it.
+- **Amitsur–Levitzki theorem** (Q4746948). No candidate states it.
+- **Analyst's traveling salesman theorem** (Q4751110). Only combinatorial TSP results; no Jones beta-number theorem.
+- **Analytic Fredholm theorem** (Q4751118). Only Fredholm operator index results, not analytic Fredholm meromorphic resolvent theorem.
+- **Andreotti–Frankel theorem** (Q4756099). Candidates unrelated.
+- **Ankeny–Artin–Chowla theorem** (Q2993026). Candidates unrelated.
+- **Anne's theorem** (Q15859323). Candidates unrelated.
+- **Arakelyan's theorem** (Q25304227). Candidates are Arakelov geometry, unrelated.
+- **Area theorem (conformal mapping)** (Q4788680). No candidate states it; hits only share words.
+- **Arithmetic Riemann–Roch theorem** (Q4783822). No candidate states it.
+- **Arrival theorem** (Q283690). 
+- **Arrow-Lind theorem** (Q17002391). Only Arrow impossibility/Arrow-Debreu; not Arrow-Lind risk theorem.
+- **Artin–Schreier theorem** (Q2068227). finite-field Artin-Schreier only, not real-closed-field theorem
+- **Artin–Verdier duality theorem** (Q4801183). 
+- **Artin–Zorn theorem** (Q2558669). Only Zorn's lemma; not Artin-Zorn on alternative division rings.
+- **Artstein's theorem** (Q4801563). No relevant candidate.
+- **Atiyah–Bott fixed-point theorem** (Q755986). 
+- **Atiyah–Segal completion theorem** (Q4815879). No candidate states it; hits only share words.
+- **Atiyah–Singer index theorem** (Q755991). 
+- **Aumann's agreement theorem** (Q4454919). Aumann1987 is correlated equilibrium, not agreement theorem
+- **Autonomous convergence theorem** (Q4826848). No candidate states it; hits only share words.
+- **Auxiliary polynomial theorem** (Q4827308). 
+- **Ax–Kochen theorem** (Q3526976). 
+- **Aztec diamond theorem** (Q4832965). No candidate states it.
+- **BEST theorem** (Q3527004). No candidate states it.
+- **Baily–Borel theorem** (Q4848497). Candidates only share word Borel.
+- **Balian–Low theorem** (Q3527008). No candidate states it.
+- **Banach–Mazur theorem** (Q2226610). Mazur–Ulam and Banach–Steinhaus are different theorems.
+- **Banach–Stone theorem** (Q4853767). No candidate states it.
+- **Bapat–Beg theorem** (Q4857506). No candidate states it.
+- **Baranyai's theorem** (Q790236). Candidates unrelated.
+- **Barban–Davenport–Halberstam theorem** (Q15813392). No candidate states it.
+- **Barbier's theorem** (Q1188048). No candidate states it; hits only share words.
+- **Barwise compactness theorem** (Q4865980). No candidate states it; hits only share words.
+- **Base change theorems** (Q4866385). No candidate states it.
+- **Basu's theorem** (Q791258). Candidates unrelated.
+- **Bauer–Fike theorem** (Q2226602). Candidates unrelated.
+- **Beauville–Laszlo theorem** (Q4877965). 
+- **Beck's theorem (geometry)** (Q3527011). No candidate states it.
+- **Beckman–Quarles theorem** (Q2226606). No candidate states it; hits only share words.
+- **Beer's theorem** (Q7999797). No candidate states it.
+- **Behnke–Stein theorem** (Q4880958). 
+- **Beltrami's theorem** (Q4884789). Riemann mapping only; no constant-curvature/Beltrami result.
+- **Bendixson–Dulac theorem** (Q737892). no Dulac criterion statement
+- **Berger–Kazdan comparison theorem** (Q4891633). 
+- **Bernstein's theorem on monotone functions** (Q3527015). Only generic monotonicity lemmas; no Bernstein theorem on absolutely monotone functions.
+- **Bertini's theorem** (Q7782345). Only Bertini for specific quartics/families; no general Bertini smoothness theorem.
+- **Bertrand–Diquet–Puiseux theorem** (Q931404). Candidates unrelated; likely Puiseux/curvature eponym, not stated.
+- **Betti's theorem** (Q794269). Betti numbers items only, not reciprocal work theorem.
+- **Beurling–Lax theorem** (Q3527017). 
+- **Bing metrization theorem** (Q17081508). No candidate states it.
+- **Bing's recognition theorem** (Q4914101). 
+- **Birch's theorem** (Q3527019). No candidate states it; hits only share words.
+- **Birkhoff–Grothendieck theorem** (Q4916483). Ax–Grothendieck is a different theorem.
+- **Bishop–Cannings theorem** (Q4918128). Candidates unrelated.
+- **Blaschke selection theorem** (Q784049). No candidate states it; hits only share words.
+- **Bloch's theorem (complex variables)** (Q266291). Only Liouville and unrelated results.
+- **Blum's speedup theorem** (Q1751105). Only multiplication complexity results.
+- **Bochner's tube theorem** (Q107535899). 
+- **Bogoliubov–Parasyuk theorem** (Q4937691). No candidate states it.
+- **Bohr–van Leeuwen theorem** (Q890875). Candidates unrelated.
+- **Bombieri–Friedlander–Iwaniec theorem** (Q5503689). 
+- **Bondy's theorem** (Q3443426). No candidate states it; hits only share words.
+- **Bonnet theorem** (Q4942215). Candidates unrelated (Schoenflies, Poincaré).
+- **Borel determinacy theorem** (Q4944906). 
+- **Borel fixed-point theorem** (Q4944908). Only Brouwer/Schauder/Banach-type fixed point theorems, not solvable algebraic group version.
+- **Borel–Bott–Weil theorem** (Q4944923). No candidate states it; hits only share words.
+- **Borel–Weil theorem** (Q4944923X). No candidate states it; hits only share words.
+- **Bott periodicity theorem** (Q4948983). No K-theory/homotopy periodicity candidate.
+- **Bounded inverse theorem** (Q4949984). 
+- **Brahmagupta theorem** (Q1425308). No candidate states it.
+- **Branching theorem** (Q4956438). 
+- **Brauer's three main theorems** (Q4958221). Only Brauer group/Brauer–Nesbitt names; no main theorems on blocks.
+- **Brauer–Cartan–Hua theorem** (Q5047046). No candidate states it.
+- **Brauer–Siegel theorem** (Q4958230). No candidate states it.
+- **Brauer–Suzuki theorem** (Q1739994). No candidate states it.
+- **Brauer–Suzuki–Wall theorem** (Q4958233). No candidate states it.
+- **Bregman–Minc inequality** (Q25304301). No candidate states it.
+- **Brianchon's theorem** (Q119450). No candidate states it.
+- **British flag theorem** (Q4971339). No candidate states it.
+- **Browder–Minty theorem** (Q25303622). No candidate states it; hits only share words.
+- **Brown's representability theorem** (Q4975963). Candidates unrelated.
+- **Bruck–Chowla–Ryser theorem** (Q2226624). No candidate states it.
+- **Burke's theorem** (Q4998912). No candidate states it; hits only share words.
+- **Busemann's theorem** (Q5001327). No candidate states it; hits only share words.
+- **Butterfly theorem** (Q377047). 
+- **Byers–Yang theorem** (Q18205730). 
+- **Büchi-Elgot-Trakhtenbrot theorem** (Q107709489). 
+- **CAP theorem** (Q856032). 
+- **CPCTC** (Q154210). No candidate states it.
+- **Cameron–Erdős theorem** (Q2993308). 
+- **Carathéodory's existence theorem** (Q5037752). Convex hull and measure Carathéodory only; not ODE existence.
+- **Carathéodory–Jacobi–Lie theorem** (Q523832). 
+- **Caristi fixed-point theorem** (Q2287393). Only Banach, Brouwer, Kakutani etc.; no Caristi.
+- **Carleson–Jacobs theorem** (Q5041175). Candidates unrelated.
+- **Carlson's theorem** (Q5042898). No candidate states it.
+- **Carmichael's theorem** (Q3889376). Only Carmichael totient conjecture items; no primitive divisor theorem for Fibonacci.
+- **Carnot's theorem (inradius, circumradius)** (Q1141747). No candidate states it.
+- **Cartan's theorems A and B** (Q5047043). No candidate states it.
+- **Cartan–Hadamard theorem** (Q5047048). 
+- **Cartan–Kuranishi prolongation theorem** (Q5047051). 
+- **Cartan–Kähler theorem** (Q5047052). 
+- **Casey's theorem** (Q1370316). No candidate states it; hits only share words.
+- **Castelnuovo theorem** (Q208756). No candidate states it; hits only share words.
+- **Castelnuovo–de Franchis theorem** (Q5049717). No candidate states it.
+- **Castigliano's first and second theorems** (Q858978). Candidates unrelated.
+- **Cauchy's theorem (geometry)** (Q3527034). No candidate states it; hits only share words.
+- **Cauchy–Kowalevski theorem** (Q1614464). Candidates unrelated.
+- **Cayley–Bacharach theorem** (Q4455043). Only Cayley–Salmon 27 lines.
+- **Chasles's theorem (disambiguation)** (Q3424029). No candidate states it.
+- **Cheng's eigenvalue comparison theorem** (Q5091194). Only Dirichlet eigenvalue monotonicity; no Riemannian comparison.
+- **Chern–Gauss–Bonnet theorem** (Q11704319). No candidate states it; hits only share words.
+- **Chevalley–Shephard–Todd theorem** (Q5094305). 
+- **Chomsky–Schützenberger enumeration theorem** (Q19323571). Only unrelated counting lemmas.
+- **Chomsky–Schützenberger representation theorem** (Q3527040). 
+- **Choquet–Bishop–de Leeuw theorem** (Q1076274). No candidate states it; hits only share words.
+- **Chow's theorem** (Q4724004A). 
+- **Chowla–Mordell theorem** (Q4991415). No candidate states it; hits only share words.
+- **Clapeyron's theorem** (Q5125859). Thermodynamics statements only; no elastic Clapeyron theorem.
+- **Clifford's circle theorems** (Q5132839). Only inscribed angle/Thales; no Clifford chain.
+- **Closed range theorem** (Q631561). Only closed-range lemmas for Fredholm operators; no T and adjoint equivalence.
+- **Closed subgroup theorem** (Q18206032). Only unrelated closed-subgroup lemmas; no Cartan theorem for Lie groups.
+- **Cluster decomposition theorem** (Q5136698). No candidate states it.
+- **Coase theorem** (Q1050037). No candidate states it.
+- **Cochran's theorem** (Q599876). No quadratic forms chi-square statement.
+- **Codd's theorem** (Q5139948). 
+- **Cohen structure theorem** (Q5141331). Candidates unrelated.
+- **Cohn's irreducibility criterion** (Q2269888). Only Eisenstein and other criteria.
+- **Commutation theorem** (Q5155090). 
+- **Compression theorem** (Q5157054). Only compression-scheme/entropy results; not Blum compression theorem.
+- **Conservativity theorem** (Q5163116). Not the logic conservativity theorem; Levy conservativeness is unrelated.
+- **Constant chord theorem** (Q60681777). No candidate states it.
+- **Constant rank theorem** (Q931001X). 
+- **Conway circle theorem** (Q96375449). No candidate states it.
+- **Corona theorem** (Q5172143). 
+- **Cox's theorem** (Q1054106). No candidate states it; hits only share words.
+- **Craig's interpolation theorem** (Q1052021). Only numeric/function interpolation, no logic interpolation.
+- **Craig's theorem** (Q5180651). No candidate states it; hits only share words.
+- **Cramer's theorem (algebraic curves)** (Q20278711). Candidates unrelated.
+- **Cramér’s decomposition theorem** (Q2226640). No candidate states it.
+- **Crossbar theorem** (Q5188510). No candidate states it.
+- **Cut-elimination theorem** (Q376166). No candidate states it.
+- **Dandelin's theorem** (Q676413). 
+- **Davenport–Schmidt theorem** (Q17008559). No candidate states it; hits only share words.
+- **Dawson–Gärtner theorem** (Q5242704). No large deviations projective limit statement.
+- **De Franchis theorem** (Q5244361). Candidates unrelated.
+- **De Gua's theorem** (Q1202608). Candidates are elementary triangle congruence results.
+- **De Rham's theorem** (Q1179446). 
+- **Decomposition theorem of Beilinson, Bernstein and Deligne** (Q25345219). No candidate.
+- **Denjoy–Carleman theorem** (Q7269437). 
+- **Denjoy–Luzin theorem** (Q4736422). No candidate states it.
+- **Desargues's theorem** (Q841893). No candidate states it; hits only share words.
+- **Desargues’s Theorem** (100:87). Only parallel postulate/Ceva items; no Desargues.
+- **Descartes's theorem** (Q1196538). No Descartes circle theorem.
+- **Descartes's theorem on total angular defect** (Q2533936). No polyhedral angular defect statement.
+- **Diller–Dress theorem** (Q2120067). No candidate states it; hits only share words.
+- **Dinostratus' theorem** (Q1125462). No candidate states it; hits only share words.
+- **Donaldson's theorem** (Q5295351). No candidate states it.
+- **Duggan–Schwartz theorem** (Q3984011). Social choice theorem; candidates about Schwartz functions.
+- **Dunford–Pettis theorem** (Q1530275). 
+- **Dunford–Schwartz theorem** (Q5315060). No candidate states it.
+- **Earnshaw's theorem** (Q1064471). Only Thomson problem items; no instability of electrostatic equilibrium.
+- **Easton's theorem** (Q2226644). No candidate states it.
+- **Eberlein–Šmulian theorem** (Q2226650). No candidate states it.
+- **Edge-of-the-wedge theorem** (Q4454925). No candidate states it.
+- **Ehresmann's theorem** (Q867141). 
+- **Elitzur's theorem** (Q5362000). No candidate states it.
+- **Envelope theorem** (Q2478371). No candidate states it.
+- **Equal incircles theorem** (Q5384150). 
+- **Erdős–Anning theorem** (Q3526982). No integer-distance point set statement.
+- **Erdős–Dushnik–Miller theorem** (Q96377355). 
+- **Erdős–Nagy theorem** (Q5385324). No candidate states it; hits only share words.
+- **Euler's quadrilateral theorem** (Q18630480). Candidates unrelated.
+- **Euler's rotation theorem** (Q681406). No candidate states it.
+- **Euler's theorem in geometry** (Q1423818). 
+- **Exchange theorem** (Q2338929). Only matroid/M-convex exchange axioms, no Steinitz exchange statement.
+- **F. and M. Riesz theorem** (Q3527067). Riesz representation/projection results are different theorems.
+- **FWL theorem** (Q1059151). 
+- **Farrell–Markushevich theorem** (Q5436274). Candidates unrelated.
+- **Fatou's theorem** (Q4455033). No candidate states it.
+- **Faustman–Ohlin theorem** (Q5438320). No candidate states it.
+- **Feferman–Vaught theorem** (Q110921617). Candidates unrelated.
+- **Fenchel's theorem** (Q5443004). Candidates are Fenchel duality (convex analysis); total-curvature theorem for closed curves absent.
+- **Fermat polygonal number theorem** (Q1146791). No candidate states it.
+- **Ferrero–Washington theorem** (Q5445311). No candidate states it.
+- **Feuerbach’s Theorem** (100:29). No candidate states it.
+- **Fieller's theorem** (Q5447238). 
+- **Final value theorem** (Q4272645). 
+- **Finsler–Hadwiger theorem** (Q15895894). Hadwiger conjecture and others unrelated to squares on triangle sides.
+- **Fisher separation theorem** (Q488541). Candidates unrelated.
+- **Fitting's theorem** (Q5455495). No candidate states it; hits only share words.
+- **Five circles theorem** (Q5456213). 
+- **Fluctuation dissipation theorem** (Q1434158). No candidate states it.
+- **Fluctuation theorem** (Q900831). No candidate states it.
+- **Ford's theorem** (Q190026). 
+- **Franel–Landau theorem** (Q1396592). No candidate states it; hits only share words.
+- **Freidlin–Wentzell theorem** (Q5501344). No large deviations for small-noise diffusions.
+- **Freiman's theorem** (Q3527079). No candidate states it.
+- **Freudenthal suspension theorem** (Q1455794). No suspension homomorphism connectivity statement.
+- **Frobenius determinant theorem** (Q5505098). No candidate states it.
+- **Frobenius theorem (real division algebras)** (Q1361031). No candidate states it.
+- **Froda's theorem** (Q5505114). Candidates unrelated.
+- **Frucht's theorem** (Q1424481). 
+- **Fubini's theorem on differentiation** (Q1841237). No candidate states it.
+- **Full employment theorem** (Q5508180). Only economics items; not a statement.
+- **Fulton–Hansen connectedness theorem** (Q5508482). Candidates unrelated.
+- **Furry's theorem** (Q26877569). No candidate states it; hits only share words.
+- **Fáry–Milnor theorem** (Q3527071). No candidate states it.
+- **Gamas's Theorem** (Q112659261). Candidates unrelated.
+- **Gauss–Bonnet theorem** (Q742833). Only Theorema Egregium and Gauss formula.
+- **Gauss–Wantzel theorem** (Q268132). No candidate states it.
+- **Gell-Mann and Low theorem** (Q5530454). Candidates unrelated electroweak items.
+- **Geometric mean theorem** (Q2226868). 
+- **Geroch's splitting theorem** (Q5552370). 
+- **Goddard–Thorn theorem** (Q5576268). 
+- **Godunov's theorem** (Q17017973). 
+- **Goldberg–Sachs theorem** (Q5579030). No relevant GR statement.
+- **Goldie's theorem** (Q5580171). No candidate states it.
+- **Goldstine theorem** (Q3088644). No candidate states it; hits only share words.
+- **Golod–Shafarevich theorem** (Q17018210). No infinite class field tower/p-group inequality.
+- **Gomory's theorem** (Q2916568). 
+- **Goodstein's theorem** (Q1149185). No candidate states it.
+- **Gordon–Newell theorem** (Q5586067). No candidate states it; hits only share words.
+- **Graph structure theorem** (Q5597098). No candidate states it; hits only share words.
+- **Grauert–Riemenschneider vanishing theorem** (Q16978447). No candidate states it.
+- **Grinberg's theorem** (Q5609384). Candidates are Grothendieck constants, unrelated.
+- **Gromov's compactness theorem (geometry)** (Q5610188). No candidate states it; hits only share words.
+- **Gromov's compactness theorem (topology)** (Q5610190). Only Montel-type compactness; no Gromov compactness.
+- **Gromov's theorem on groups of polynomial growth** (Q3527091). Only Milnor–Wolf, Grigorchuk growth; not polynomial growth implies virtually nilpotent.
+- **Gromov–Ruh theorem** (Q4734002). No candidate states it; hits only share words.
+- **Grothendieck's connectedness theorem** (Q5610718). No candidate states it.
+- **Grunsky's theorem** (Q5612131). 
+- **Grunwald–Wang theorem** (Q5612159). No candidate states it.
+- **Grötzsch's theorem** (Q5612871). No candidate states it; hits only share words.
+- **H-cobordism theorem** (Q1946642). 
+- **Haag's theorem** (Q1566372). No QFT interaction picture statement.
+- **Haag–Łopuszański–Sohnius theorem** (Q586051). No candidate states it; hits only share words.
+- **Haboush's theorem** (Q3527088). Candidates unrelated.
+- **Hadwiger's theorem** (Q5638112). No candidate states it.
+- **Hairy ball theorem** (Q1077741). No candidate states it.
+- **Halpern–Läuchli theorem** (Q5643485). No candidate states it; hits only share words.
+- **Hardy–Littlewood tauberian theorem** (Q5656673). No Tauberian statement.
+- **Harish–Chandra theorem** (Q5282059). No candidate states it; hits only share words.
+- **Harnack's curve theorem** (Q5659675). 
+- **Hartogs–Rosenthal theorem** (Q5675112). No candidate states it.
+- **Heckscher–Ohlin theorem** (Q1143540). Only Ricardian comparative advantage results.
+- **Hellmann–Feynman theorem** (Q906809). No candidate relevant.
+- **Helly–Bray theorem** (Q5709171). 
+- **Helmholtz theorem (classical mechanics)** (Q5709377). Only Helmholtz equation, Hamilton equations; no Helmholtz decomposition.
+- **Helmholtz's theorems** (Q985009). Only Helmholtz equation lemmas; no vector field decomposition.
+- **Hilbert's theorem (differential geometry)** (Q2008549). 
+- **Hilbert–Schmidt theorem** (Q2022775). Only Hilbert–Schmidt operator facts; no compact self-adjoint spectral theorem.
+- **Hilbert–Speiser theorem** (Q3527093). Not found; Hilbert 1888 and Nullstellensatz unrelated.
+- **Hinge theorem** (Q2607007). No candidate states it; hits only share words.
+- **Hironaka theorem** (Q10942247). No resolution of singularities statement.
+- **Hirzebruch signature theorem** (Q7512855). 
+- **Hjelmslev's theorem** (Q1720410). Candidates unrelated.
+- **Hobby–Rice theorem** (Q5874979). 
+- **Hodge index theorem** (Q5876058). 
+- **Holditch's theorem** (Q1888583). Candidates unrelated.
+- **Holland's schema theorem** (Q357192). No genetic algorithm schema statement.
+- **Hurwitz's automorphisms theorem** (Q2226695). No candidate states it.
+- **Hurwitz's theorem (number theory)** (Q1630588). No Diophantine approximation statement among candidates.
+- **Hölder's theorem** (Q1995468). No candidate states it.
+- **Immerman–Szelepcsényi theorem** (Q744440). 
+- **Impossibility of angle trisection** (Q733081). No candidate states it.
+- **Increment theorem** (Q6015420). 
+- **Infinite monkey theorem** (Q487132). No candidate states it.
+- **Initial value theorem** (Q4272300). 
+- **Intercept theorem** (Q3757563). 
+- **Intersection theorem** (Q17101806). 
+- **Inverse eigenvalues theorem** (Q194919). Only operator-specific lemma, not general inverse-eigenvalue statement.
+- **Isomorphism extension theorem** (Q6086104). No isomorphism extension theorem among candidates.
+- **Jacobson–Bourbaki theorem** (Q6119825). Jacobson density only; not Jacobson-Bourbaki.
+- **Jacobson–Morozov theorem** (Q104841721). 
+- **Japanese theorem for concyclic polygons** (Q1317367). Only peg problems; no incircle-radius-sum invariance.
+- **Japanese theorem for concyclic quadrilaterals** (Q1683356). No candidate states it.
+- **Jordan's theorem (multiply transitive groups)** (Q6276298). No candidate states it; hits only share words.
+- **Jordan–Schur theorem** (Q2360531). Jordan form/Schur lemma candidates are different results.
+- **Joubert's theorem** (Q104871594). 
+- **Jurkat–Richert theorem** (Q17098075). No candidate states it.
+- **Kachurovskii's theorem** (Q6344729). Candidates unrelated.
+- **Kanamori–McAloon theorem** (Q6360586). Candidates unrelated.
+- **Kantorovich theorem** (Q2226698). Only optimal-transport Kantorovich items; no Newton–Kantorovich or duality theorem.
+- **Kaplansky density theorem** (Q1209546). 
+- **Kaplansky's theorem on quadratic forms** (Q17098379). Not found among candidates.
+- **Karhunen–Loève theorem** (Q2046647). Only Fourier/RKHS items, no KL expansion.
+- **Katz–Lang finiteness theorem** (Q6378596). Candidates unrelated.
+- **Kawamata–Viehweg vanishing theorem** (Q6379606). No candidate states it.
+- **Kawasaki's theorem** (Q6379715). No flat-foldability statement.
+- **Kelvin's circulation theorem** (Q3661294). No candidate states it.
+- **Kempf–Ness theorem** (Q6387087). No candidate states it.
+- **Kharitonov's theorem** (Q6400676). No candidate states it.
+- **Khinchin's theorem on Diophantine approximations** (Q1227061). Only Dirichlet approximation; Khinchin metric theorem absent.
+- **Killing–Hopf theorem** (Q6407842). Only contact/Hopf binding items.
+- **Kinoshita–Lee–Nauenberg theorem** (Q6414200). No candidate states it; hits only share words.
+- **Kirchberger's theorem** (Q31838822). No candidate states it; hits only share words.
+- **Kochen–Specker theorem** (Q528955). No contextuality statement.
+- **Kodaira vanishing theorem** (Q2518048). 
+- **Kolmogorov–Arnold representation theorem** (Q25099402). Candidates unrelated.
+- **Kolmogorov–Arnold–Moser theorem** (Q587081). 
+- **Kramers' theorem** (Q1786419). Only Cramér candidates; no time-reversal degeneracy.
+- **Krener's theorem** (Q6436753). 
+- **Krull–Schmidt theorem** (Q2226709). 
+- **Kruskal's tree theorem** (Q3527100). Only unrelated tree statements; no well-quasi-ordering of trees.
+- **Krylov–Bogolyubov theorem** (Q1121027). No candidate states it.
+- **Kuiper's theorem** (Q6442276). 
+- **Kutta–Joukowski theorem** (Q1752988). No candidate states it; hits only share words.
+- **L-balance theorem** (Q6456122). No candidate states it; hits only share words.
+- **Lafforgue's theorem** (Q6471668). No candidate states it.
+- **Lagrange inversion theorem** (Q544292). Only formal inverse function theorem; no Lagrange inversion coefficient formula.
+- **Lagrange reversion theorem** (Q6402928). No candidate states it; hits only share words.
+- **Lambek–Moser theorem** (Q6481192). 
+- **Lami's theorem** (Q1149522). Candidates are elementary triangle results.
+- **Lamé’s theorem** (Q230848). 
+- **Landau prime ideal theorem** (Q6484331). 
+- **Lauricella's theorem** (Q6501470). Candidates unrelated.
+- **Lax–Richtmyer theorem** (Q256303). No finite-difference consistency/stability convergence theorem.
+- **Lax–Wendroff theorem** (Q3527110). No candidate states it; hits only share words.
+- **Le Cam's theorem** (Q3154003). No Poisson approximation statement.
+- **Lee Hwa Chung theorem** (Q6513990). Candidates unrelated.
+- **Lee–Yang theorem** (Q6516611). No candidate states it.
+- **Lefschetz hyperplane theorem** (Q6516731). No candidate states it; hits only share words.
+- **Lefschetz theorem on (1,1)-classes** (Q6516736). No candidate states it.
+- **Lefschetz–Hopf theorem** (Q657469X). No candidate states it.
+- **Lehmann–Scheffé theorem** (Q1129636). No candidate states it; hits only share words.
+- **Leray's theorem** (Q6528747). 
+- **Lerner symmetry theorem** (Q6528849). Candidates unrelated symmetric-operator lemmas.
+- **Lester's theorem** (Q1631749). No candidate states it.
+- **Levi's theorem** (Q6535568). LeviDecomposition candidate concerns a different (parabolic) Levi statement; no Levi Lie algebra decomposition.
+- **Levitzky's theorem** (Q6535741). No candidate states it; hits only share words.
+- **Lickorish twist theorem** (Q5252320). No candidate states it; hits only share words.
+- **Lickorish–Wallace theorem** (Q17125544). Candidates unrelated.
+- **Lie's third theorem** (Q15080987). No existence of Lie group for Lie algebra.
+- **Lie–Kolchin theorem** (Q3527113). 
+- **Lie–Palais theorem** (Q6544508). 
+- **Lindelöf's theorem** (Q4454973). No Lindelöf statement among candidates.
+- **Lindström's theorem** (Q2379128). No Lindström characterization of first-order logic.
+- **Linear speedup theorem** (Q3527226). No complexity speedup statement.
+- **Liouville's theorem (conformal mappings)** (Q4454976). No candidate states it.
+- **Liénard's theorem** (Q2500406). Only a specific quintic Liénard system; no Liénard limit-cycle theorem.
+- **Lochs's theorem** (Q1576235). Candidates unrelated.
+- **Looman–Menchoff theorem** (Q2309760). Candidates unrelated.
+- **Lovelock's theorem** (Q28194853). No candidate states it; hits only share words.
+- **Lukacs's proportion-sum independence theorem** (Q6701653). No candidate states it.
+- **Luzin's theorem** (Q1361393). No candidate states it.
+- **Lyapunov&ndash;Malkin theorem** (Q6707093). 
+- **Lévy's modulus of continuity theorem** (Q6711207). Candidates unrelated.
+- **MacMahon Master theorem** (Q6722024). No master theorem; Pochhammer/multinomial items unrelated.
+- **Maharam's theorem** (Q6733278). Only Mahler candidates; no measure algebra classification.
+- **Maier's theorem** (Q6735549). No candidate states it.
+- **Malgrange preparation theorem** (Q6743217). Only analytic/complete-local-ring Weierstrass preparation, not smooth Malgrange version.
+- **Malgrange–Ehrenpreis theorem** (Q2226750). 
+- **Malgrange–Zerner theorem** (Q107547910). No candidate states it; hits only share words.
+- **Marden's theorem** (Q1568612). 
+- **Marginal value theorem** (Q6760432). No candidate states it; hits only share words.
+- **Markus−Yamabe theorem** (Q6771536). No global asymptotic stability / Jacobian statement.
+- **Max Noether's theorem** (Q1434805). No candidate states it.
+- **Maximum power theorem** (Q17103352). 
+- **Maxwell's theorem** (Q6796056). No candidate states it; hits only share words.
+- **May's theorem** (Q1056283). 
+- **Mazur's control theorem** (Q6799039). 
+- **Measurable Riemann mapping theorem** (Q380576). No candidate states it.
+- **Menelaus's theorem** (Q193882). 
+- **Mermin–Wagner theorem** (Q1547975). 
+- **Meusnier's theorem** (Q4454989). Candidates unrelated.
+- **Midy's theorem** (Q856158). No candidate states it.
+- **Milliken's tree theorem** (Q6859627). Tree packing and others unrelated.
+- **Milliken–Taylor theorem** (Q6859648). No candidate states it.
+- **Milman–Pettis theorem** (Q6860180). No candidate states it.
+- **Minkowski's second theorem** (Q6867853). No candidate states it.
+- **Minlos's theorem** (Q6867878). Candidates unrelated.
+- **Miquel's theorem** (Q2449984). No candidate states it.
+- **Mirsky–Newman theorem** (Q2993319). No distinct covering systems statement.
+- **Mittag-Leffler's theorem** (Q1315949). Only Mittag-Leffler function items; no meromorphic prescribed-poles theorem.
+- **Modigliani–Miller theorem** (Q117553). No candidate states it.
+- **Mohr–Mascheroni theorem** (Q1152521). No candidate states it.
+- **Monge's theorem** (Q2981012). 
+- **Monodromy theorem** (Q4455046). No candidate states it.
+- **Monsky's theorem** (Q3527125). 
+- **Morley's categoricity theorem** (Q15830473). No categoricity transfer statement.
+- **Morley's trisector theorem** (Q913447). 
+- **Morley’s Theorem** (100:84). Only other triangle theorems; no Morley trisector theorem.
+- **Morton's theorem** (Q6914794). Candidates unrelated.
+- **Mostow rigidity theorem** (Q3984063). 
+- **Mountain pass theorem** (Q6925496). Only Palais-Smale minimisation; no mountain pass theorem.
+- **Moving equilibrium theorem** (Q6927135). 
+- **Multiplicity-one theorem** (Q6935007). 
+- **Mumford vanishing theorem** (Q6935403). 
+- **Myers theorem** (Q929547). No candidate states it.
+- **Müntz–Szász theorem** (Q3527129). No candidate states it; hits only share words.
+- **Nachbin's theorem** (Q6957141). No candidate states it.
+- **Nagata–Smirnov metrization theorem** (Q2621667). No locally finite base metrization criterion.
+- **Nagell–Lutz theorem** (Q3527132). No candidate states it; hits only share words.
+- **Napoleon's theorem** (Q637418). Other triangle geometry only; no equilateral-triangle-of-centres statement.
+- **Nash embedding theorem** (Q1306092). Only Whitney embedding statements; no isometric embedding theorem.
+- **Nash–Moser theorem** (Q6967039). No candidate states it; hits only share words.
+- **Netto's theorem** (Q112740521). Candidates only share word net.
+- **Newlander–Nirenberg theorem** (Q2995691). Only Cauchy-Riemann regularity lemmas; no integrability theorem.
+- **Newton's theorem (quadrilateral)** (Q15872491). No candidate states it.
+- **Newton's theorem about ovals** (Q7020025). No candidate states it.
+- **Nicomachus's theorem** (Q2197859). No sum of cubes statement.
+- **Nielsen fixed-point theorem** (Q7031621). No candidate states it.
+- **Nielsen realization problem** (Q7031618). No candidate states it; hits only share words.
+- **Nielsen–Ninomiya theorem** (Q17104863). 
+- **No-deleting theorem** (Q7269076). No candidate states it; hits only share words.
+- **No-trade theorem** (Q7042801). Only trading-game price-of-anarchy results.
+- **Noether's theorem on rationality for surfaces** (Q7047379). No candidate states it.
+- **Norton's theorem** (Q651593). No candidate states it; hits only share words.
+- **Novikov's compact leaf theorem** (Q4454996). No candidate states it; hits only share words.
+- **Odd number theorem** (Q280116). Only unrelated odd-parity lemmas.
+- **Optical equivalence theorem** (Q7098850). 
+- **Orbit theorem (Nagano–Sussmann)** (Q7100033A). No candidate states it.
+- **Orlicz–Pettis theorem** (Q1621180). No candidate states it; hits only share words.
+- **Ornstein theorem** (Q7103669). Candidates unrelated.
+- **Oseledec theorem** (Q7106480). No multiplicative ergodic theorem candidate.
+- **Ostrowski–Hadamard gap theorem** (Q4454910). Candidates unrelated.
+- **PCP theorem** (Q1140200). Only PCP variants for sublinear time/other settings, not the PCP theorem NP=PCP(log n,1).
+- **Pandya theorem** (Q7130794). 
+- **Pappus's area theorem** (Q3527044). 
+- **Pappus's centroid theorem** (Q845088). No candidate states it.
+- **Pappus's hexagon theorem** (Q851166). No candidate states it.
+- **Parallel axis theorem** (Q828284). No moment-of-inertia shift theorem; virial lemma unrelated.
+- **Paris–Harrington theorem** (Q7137494). 
+- **Parovicenko's theorem** (Q7139570). Candidates unrelated.
+- **Parthasarathy's theorem** (Q7140218). 
+- **Pascal's theorem** (Q899002). No candidate states it.
+- **Pascal’s Hexagon Theorem** (100:28). No Pascal hexagon/conic statement among candidates or fts.
+- **Peeling theorem** (Q7160302). Only algorithmic peeling lemmas.
+- **Peixoto's theorem** (Q7160983). No candidate states it.
+- **Perlis theorem** (Q3180727). No candidate states it.
+- **Perpendicular axis theorem** (Q995926). No moment-of-inertia perpendicular axis statement.
+- **Picard theorem** (Q1668861). Only Picard–Lindelöf ODE existence; no little/great Picard theorem.
+- **Pick's theorem** (Q646523). No candidate states it.
+- **Pick’s Theorem** (100:92). No candidate states it; hits only share words.
+- **Pitman&ndash;Koopman&ndash;Darmois theorem** (Q1188504). 
+- **Pitot theorem** (Q2310718). 
+- **Pivot theorem** (Q2449984X). No candidate states it.
+- **Pizza theorem** (Q1809539). No candidate states it.
+- **Poincaré–Birkhoff–Witt theorem** (Q2270905). 
+- **Poincaré–Hopf theorem** (Q1305766). No candidate states it.
+- **Pompeiu's theorem** (Q3534036). Candidates unrelated.
+- **Poncelet's closure theorem** (Q1785610). 
+- **Poncelet–Steiner theorem** (Q1186134). 
+- **Positive energy theorem** (Q4179283). No Schoen–Yau/Witten positive mass statement.
+- **Preimage theorem** (Q7239984). Only set-theoretic preimage lemmas, not regular value theorem.
+- **Price's theorem** (Q2733672). No candidate states it.
+- **Principal axis theorem** (Q7245073). No spectral theorem for real symmetric matrices among candidates.
+- **Quillen–Suslin theorem** (Q7272004). No projective modules over polynomial rings statement.
+- **Quotient of subspace theorem** (Q7272898). No candidate states it; hits only share words.
+- **Raikov's theorem** (Q7283856). No candidate states it.
+- **Ramanujam vanishing theorem** (Q7288988). Candidates unrelated.
+- **Rao–Blackwell theorem** (Q579515). Candidates unrelated.
+- **Rashevsky–Chow theorem** (Q7100033B). 
+- **Rationality theorem** (Q1139524). 
+- **Ratner's theorems** (Q7295875). No candidate states it.
+- **Rauch comparison theorem** (Q7296106). No candidate states it; hits only share words.
+- **Reeb sphere theorem** (Q4455016). Only Reeb vector/Poincare items; no Reeb sphere theorem.
+- **Reeh–Schlieder theorem** (Q1555342). Candidates unrelated.
+- **Reflection theorem** (Q7307252). Only unrelated reflection lemmas; Day's reflection theorem is category theory.
+- **Regev's theorem** (Q7308146). No candidate states it.
+- **Reidemeister–Singer Theorem** (Q5697916A). No candidate states it.
+- **Reider's theorem** (Q7310041). No candidate states it.
+- **Remmert–Stein theorem** (Q7312009). 
+- **Reuschle's theorem** (Q2013213). Candidates unrelated.
+- **Reversed compound agent theorem** (Q7318284). No candidate states it; hits only share words.
+- **Reynolds transport theorem** (Q953062). No Reynolds transport statement.
+- **Rice–Shapiro theorem** (Q7323144). No candidate states it.
+- **Richardson's theorem** (Q1249069). Candidates unrelated.
+- **Riemann series theorem** (Q1752516). No candidate states it; hits only share words.
+- **Riemann singularity theorem** (Q17104025). 
+- **Riemann–Roch theorem for surfaces** (Q7333126). Only curves/function fields; no surface version.
+- **Ringel–Youngs theorem** (Q2799491). No candidate states it.
+- **Robinson's joint consistency theorem** (Q7352955). No candidate states it.
+- **Rosser's theorem** (Q867839). 
+- **Rouché–Capelli theorem** (Q2071632). Candidates unrelated to rank criterion for solvability.
+- **Routh's theorem** (Q1789863). No candidate states it.
+- **Routh–Hurwitz theorem** (Q4455015). 
+- **Rybczynski theorem** (Q1348736). Candidates unrelated.
+- **Ryll-Nardzewski fixed-point theorem** (Q1422083). 
+- **Rédei's theorem** (Q1177508). 
+- **Saccheri–Legendre theorem** (Q7396621). No angle-sum at most pi in neutral geometry.
+- **Sahlqvist correspondence theorem** (Q3077634). 
+- **Saint-Venant's theorem** (Q3699212). No candidate states it.
+- **Sard's theorem** (Q583147). No candidate states it; hits only share words. [formalized elsewhere: https://github.com/urkud/SardMoreira]
+- **Savitch's theorem** (Q954210). No NSPACE(f) in DSPACE(f^2) statement.
+- **Sazonov's theorem** (Q4455023). No candidate states it; hits only share words.
+- **Schaefer's dichotomy theorem** (Q7430892). No candidate states it.
+- **Schilder's theorem** (Q7431298). 
+- **Schnyder's theorem** (Q7431925). 
+- **Schreier refinement theorem** (Q7432872). No candidate states it.
+- **Schröder–Bernstein theorems for operator algebras** (Q7432918). 
+- **Schur's theorem** (Q1786292). No Schur partition/Ramsey statement; only Schur lemma-like items.
+- **Schwenk's theorem** (Q12524). No candidate states it.
+- **Scott core theorem** (Q7437564). No candidate states it; hits only share words.
+- **Sela's theorem** (Q207244). 
+- **Shannon's expansion theorem** (Q2277040). Boolean Shannon expansion not found; only coding/capacity theorems.
+- **Shannon–Hartley theorem** (Q1756194). No candidate states it; hits only share words.
+- **Shell theorem** (Q2222575). 
+- **Shirshov–Cohn theorem** (Q649977). No candidate states it.
+- **Shirshov–Witt theorem** (Q5499906). 
+- **Silverman–Toeplitz theorem** (Q7516736). Candidates only share Siegel-like words.
+- **Siu's semicontinuity theorem** (Q7532192). 
+- **Six circles theorem** (Q3527247). No candidate states it.
+- **Skoda–El Mir theorem** (Q7536097). Candidates unrelated.
+- **Sokhotski–Plemelj theorem** (Q1543149). 
+- **Solèr's theorem** (Q48996535). No candidate states it.
+- **Sonnenschein–Mantel–Debreu Theorem** (Q925224). No candidate states it.
+- **Sophie Germain's theorem** (Q3527162). 
+- **Soul theorem** (Q4171386). No Cheeger-Gromoll soul statement.
+- **Specht's theorem** (Q7574438). Specht modules only; no unitary equivalence trace criterion.
+- **Sphere theorem** (Q2309682). No candidate states it.
+- **Stahl's theorem** (Q97359729). No BMV/Stahl trace statement.
+- **Stallings theorem about ends of groups** (Q7597316). Candidates unrelated.
+- **Stallings–Zeeman theorem** (Q7597317). 
+- **Star of David theorem** (Q7601243). Candidates unrelated.
+- **Stark–Heegner theorem** (Q2793600). 
+- **Steiner–Lehmus theorem** (Q1631992). Equal angle bisectors implies isosceles not present.
+- **Steinitz theorem** (Q7606897). Only Steinitz rearrangement lemma and Grunbaum items; not Steinitz's polyhedra characterization.
+- **Stein–Strömberg theorem** (Q7606940). Only Stein square function; not weak (1,1) maximal bound.
+- **Stolper–Samuelson theorem** (Q977912). No trade-theory statement.
+- **Strassmann's theorem** (Q7621715). Candidates unrelated.
+- **Structure theorem for Gaussian measures** (Q7625164). No candidate states it.
+- **Structured program theorem** (Q2635326). 
+- **Sturm–Picone comparison theorem** (Q3983968). 
+- **Supersymmetry nonrenormalization theorems** (Q7644264). No candidate states it.
+- **Sylvester pentahedral theorem** (Q7269559). Only 27 lines on cubic surface; not pentahedral form.
+- **Symmetric hypergraph theorem** (Q7661308). No candidate states it; hits only share words.
+- **Symphonic theorem** (Q339495). No candidate states it.
+- **Synge's theorem** (Q3527171). No candidate states it.
+- **Szegő limit theorems** (Q3458641). Candidates unrelated.
+- **S–cobordism theorem** (Q1946642X). 
+- **Takagi existence theorem** (Q3526993). No candidate states it.
+- **Takens's theorem** (Q11722674). 
+- **Tameness theorem** (Q3893473). No candidate states it; hits only share words.
+- **Tarski's undefinability theorem** (Q574902). No undefinability of truth statement. [formalized elsewhere: https://github.com/FormalizedFormalLogic/Foundation/blob/7c74089c2442ee211abfa1e2dd5a75091800f57b/Foundation/FirstOrder/Incompleteness/Tarski.lean#L18]
+- **Taylor–Proudman theorem** (Q2600653). No candidate states it.
+- **Tennenbaum's theorem** (Q2226803). 
+- **Thabit ibn Qurra's theorem** (Q965294). 
+- **The Four Color Problem** (100:32). Only chromatic number of the plane; no planar-graph four colour theorem.
+- **The Number of Platonic Solids** (100:50). No candidate states it; hits only share words.
+- **Theorem of the cube** (Q7782346). No candidate states it; hits only share words.
+- **Theorem of the gnomon** (Q61163749). No candidate states it.
+- **Theorem of three moments** (Q7782348). 
+- **Theorem on friends and strangers** (Q837506). No R(3,3)=6 statement among candidates. [formalized elsewhere: https://leanprover.zulipchat.com/#narrow/channel/217875-Is-there-code-for-X.3F/topic/Small.20Ramsey.20numbers/near/490303695]
+- **Thompson transitivity theorem** (Q7795825). No candidate states it; hits only share words.
+- **Thompson uniqueness theorem** (Q7795828). 
+- **Thomsen's theorem** (Q19779530). Candidates unrelated.
+- **Thue's theorem** (Q2378270). No candidate states it; hits only share words.
+- **Thébault's theorem** (Q2500408). Candidates unrelated.
+- **Thévenin's theorem** (Q241868). Only Thomson principle and resistance results.
+- **Time hierarchy theorem** (Q5251122). No candidate states it.
+- **Titchmarsh convolution theorem** (Q7809920). No candidate states it.
+- **Titchmarsh theorem** (Q685437). No candidate states it.
+- **Tits alternative** (Q3613173). No candidate states it.
+- **Toda's theorem** (Q719966). 
+- **Tomita's theorem** (Q7818977). No Tomita theorem among candidates.
+- **Toponogov's theorem** (Q7825061). No candidate states it.
+- **Torelli theorem** (Q7825663). Candidates unrelated.
+- **Trichotomy theorem** (Q7841060). Order-trichotomy lemmas only; no named trichotomy theorem.
+- **Trombi–Varadarajan theorem** (Q7845353). 
+- **Trudinger's theorem** (Q7847268). No Trudinger-Moser exponential integrability.
+- **Ugly duckling theorem** (Q2473965). 
+- **Uniformization theorem** (Q2109761). No candidate states it; hits only share words.
+- **Universal coefficient theorem** (Q2495664). No candidate states it; hits only share words.
+- **Vafa–Witten theorem** (Q10859514). 
+- **Valiant–Vazirani theorem** (Q7911648). No candidate states it; hits only share words.
+- **Van Aubel's theorem** (Q594571). Quadrilateral squares theorem not present.
+- **Van Schooten's theorem** (Q15844093). No candidate states it; hits only share words.
+- **Van Vleck's theorem** (Q5166389). Candidates unrelated.
+- **Vantieghem's theorem** (Q2226807). No primality criterion by product of 2^k-1.
+- **Varignon's theorem** (Q1896455). 
+- **Vietoris–Begle mapping theorem** (Q7928688). Candidates unrelated.
+- **Vinogradov's theorem** (Q1694565). 
+- **Vitali–Hahn–Saks theorem** (Q7936914). No candidate states it.
+- **Viviani's theorem** (Q852183). No candidate states it.
+- **Waldhausen's theorem** (Q5697916B). No candidate states it.
+- **Wallace–Bolyai–Gerwien theorem** (Q834211). No candidate states it.
+- **Walter theorem** (Q7966545). 
+- **Weber's theorem (Algebraic curves)** (Q7978735). No candidate states it; hits only share words.
+- **Weierstrass–Casorati theorem** (Q2226962). No candidate states it.
+- **Weinberg–Witten theorem** (Q7980241). No candidate states it.
+- **Whitney extension theorem** (Q7996766). No candidate states it.
+- **Whitney–Graustein Theorem** (Q7309601). Only Whitney embedding; no regular homotopy classification by winding number. [formalized elsewhere: https://github.com/MetalCreator666/WhitneyGraustein/]
+- **Wiener's tauberian theorem** (Q3527279). Wiener–Ikehara and Karamata are different theorems.
+- **Wilkie's theorem** (Q8002487). 
+- **Wold's theorem** (Q2588432). No candidate states it.
+- **Wolstenholme's theorem** (Q1724049). No candidate states it.
+- **Z* theorem** (Q8062800). No candidate states it.
+- **ZJ theorem** (Q8063120). 
+- **Zahorski theorem** (Q8064722). 
+- **Zeilberger–Bressoud theorem** (Q5319505). 
+- **Zsigmondy's theorem** (Q8074796). 
+- **de Branges's theorem** (Q857089). No Bieberbach conjecture statement.
+- **de Bruijn's theorem** (Q5244285). Eponym ambiguous; no candidate states a de Bruijn theorem.
+- **Śleszyński–Pringsheim theorem** (Q8081891). No continued fraction convergence criterion.
+
+## Only partial on prove2.me (149)
+
+- **Abel's curve theorem** (Q4666729X) — best: `ModularCurve.ComplexPlaceDictionaryOf.isPrincipal_of_abelJacobi_mem_periodLatticeOf_gammaH` (Proved). Abel's theorem only for modular curves X_H(M).
+- **Abelian and Tauberian theorems** (Q2376918) — best: `SennottDP.Tauberian.tauberian_theorem` (Proved). Only specific Abel/Cesàro and Karamata Tauberian results; no general Abelian/Tauberian theorem.
+- **Abel–Jacobi theorem** (Q4666729) — best: `ModularCurve.ComplexPlaceDictionary.abelJacobi_mem_periodLattice_of_isPrincipal` (Proved). Only Abel's theorem direction for X0(N)/specific curves; general Abel–Jacobi missing.
+- **Anderson's theorem** (Q4753992) — best: `SmoothBerr.lemma_5_6` (Open). Only a Gaussian-specific Anderson inequality form, not the symmetric unimodal convex-set theorem.
+- **Angle bisector theorem** (Q925854) — best: `FamousTheorems.angle_bisector_equidistance_6c` (Proved). Only equidistance characterisation of bisector; ratio form (bisector divides opposite side in ratio of adjacent sides) missing.
+- **Appell–Humbert theorem** (Q1704878) — best: `GlobalTheory.AppellHumbert.exists_split` (Proved). Only lemma-level pieces; no clear full classification of line bundles on complex tori.
+- **Apéry's theorem** (Q1095330) — best: `FCP.Zeta.irrational_zeta_odd` (Open). Manual check: only inside the Open statement that zeta(2n+1) is irrational for all n >= 1 (n=1 is Apery); no standalone zeta(3). [formalized elsewhere: https://leanprover.zulipchat.com/#narrow/channel/287929-mathlib4/topic/pi.20is.20irrational.3F/near/478674074]
+- **Art gallery theorem** (Q2000090) — best: `ChvatalArtGallery.FanPartition.triangulation_partition_into_fans` (Proved). Only Chvátal's fan-partition lemma; guard-count floor(n/3) for polygons not stated.
+- **Artin approximation theorem** (Q4801169) — best: `AdicCompletion.exists_etale_aeval_eq_zero_of_aeval_eq_zero` (Proved). Only order-one case at rational point over perfect field; full theorem (all orders, general fields) missing
+- **Babuška–Lax–Milgram theorem** (Q4838119) — best: `FamousTheorems.lax_milgram` (Proved). Only coercive Lax–Milgram; Babuška inf-sup generalisation missing
+- **Bang's theorem** (Q7686760) — best: `Planks.bang` (Proved). Only Ball's key lemma on signed sums with symmetric Gram-type condition; the plank covering theorem itself is not stated.
+- **Behrend's theorem** (Q62051012) — best: `mme_behrend_explicit_threeAP_free` (Proved). Explicit 3-AP-free sets only; full density bound N exp(-c sqrt log N) not clearly stated.
+- **Bell's theorem** (Q388525) — best: `FamousTheorems.chsh_inequality_commutative` (Proved). Classical CHSH bound (local models) and Tsirelson bound exist separately; no single no-local-hidden-variable theorem. GHZ variant also present
+- **Belyi's theorem** (Q4884950) — best: `Esquisse.belyi_theorem_polynomial_form` (Proved). Only polynomial form (genus 0 / trees); not Belyi's curve-over-Q-bar criterion.
+- **Bernstein's theorem (approximation theory)** (Q4894565) — best: `ModernConvex.LPDuality.bernshtein_theorem` (Proved). Only Bernstein inequality ||f'|| <= n||f|| for trig polynomials; not approximation-rate/smoothness characterisation.
+- **Burnside's theorem** (Q1996305) — best: `LefebvreVariations.cfsg_burnside_two_primes` (Open). Only simple groups of order p^a q^b are cyclic of prime order; solvability not stated directly.
+- **Bézout's theorem** (Q1542114) — best: `PachDeZeeuw.Algebraic.bezout` (Proved). Weak real plane curve version: existential constant, not d1*d2; Bezout identity candidate is a different result
+- **Bôcher's theorem** (Q5005143) — best: `NoHair.positive_punctured_harmonic_monopole` (Proved). Only nonnegative harmonic on punctured R^3 normalized at infinity; not general Bôcher theorem.
+- **Carathéodory's theorem (conformal mapping)** (Q4378889) — best: `ConformalBoundary.caratheodory_torhorst_exterior` (Proved). Only exterior form for images of curves; general boundary extension for Jordan domains missing.
+- **Cauchy integral theorem** (Q834025) — best: `FamousTheorems.cauchy_integral_theorem_disk_7a` (Proved). Disk version only; general contour/simply connected or homotopy form missing. [formalized elsewhere: https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/CauchyIntegral.html#DiffContOnCl.circleIntegral_eq_zero]
+- **Chevalley's structure theorem** (Q5094298) — best: `GoodReductionJacobian.RelativeGroupLaw.exists_isAffine_isClosedImmersion_abelianSchemePropertyBundle_of_not_isProper` (Proved). Only commutative smooth non-proper case over algebraically closed field.
+- **Church–Rosser theorem** (Q1308502) — best: `FamousTheorems.church_rosser_abstract_7a` (Proved). Abstract relation version and free groups; lambda-calculus beta-reduction confluence missing. [formalized elsewhere: https://github.com/leanprover/cslib/]
+- **Classification of Platonic solids** (Q188745) — best: `FamousTheorems.ade_inequality_classification` (Proved). Only the ADE inequality (numerical step); no Platonic solids classification.
+- **Clausius theorem** (Q2428364) — best: `ClausiusDuhem.dissipation_inequality` (Proved). Clausius–Duhem continuum form only; no cyclic-integral ∮dQ/T ≤ 0.
+- **Convolution theorem** (Q2638931) — best: `EquivarianceConvolution.convolution_theorem` (Proved). Finite groups / Boolean cube / measures on R versions; no general Fourier convolution on R^n.
+- **Cramér–Wold theorem** (Q966837) — best: `DistCov.Hilbert.ext_of_finite_projections` (Proved). Only ell^2 measure-uniqueness version; finite-dimensional R^d statement missing (LeJEPA hyperspherical one is Open).
+- **Crooks fluctuation theorem** (Q5187911) — best: `QAlgorithms.Papers.Independent.Intakethird100.P15.isolated_fluctuation` (Proved). Only time-symmetric cyclic quantum isolated protocol with P(e)=e^{βe}P(-e); general forward/backward Crooks relation missing.
+- **Danskin's theorem** (Q5221089) — best: `DCPenalty.Penalty.eq_1_16` (Proved). Finite max of smooth functions only; compact-index Danskin missing (Clarke max-function version is related)
+- **Deduction theorem** (Q1182249) — best: `FamousTheorems.himp_eq_top_iff` (Proved). Heyting-algebra form (a => b = top iff a <= b), titled deduction theorem; not syntactic proof-system statement.
+- **Doob–Meyer decomposition theorem** (Q5296972) — best: `FamousTheorems.doob_decomposition_6b` (Proved). Only discrete-time Doob decomposition; no continuous-time Doob–Meyer.
+- **Edgeworth's limit theorem** (Q5337931) — best: `EdgeworthCore.theorem_3_2` (Open). Only non-asymptotic approximate-Walrasian core convergence under strong concavity assumptions.
+- **Eilenberg–Zilber theorem** (Q1349282) — best: `GlobalTheory.T.eilenberg_zilber_homotopy_equivalence` (Proved). Hypothesis assumes the diagonal/total equivalence exists; not unconditional Eilenberg–Zilber.
+- **Equidistribution theorem** (Q3984052) — best: `KroneckerWeyl.tendsto_average_torusFlow` (Proved). Continuous-time Kronecker-Weyl flow on torus; Weyl sequence equidistribution of n*alpha not stated.
+- **Equipartition theorem** (Q255996) — best: `BoltzmannConstant.equipartition_per_degree_of_freedom` (Proved). Only algebraic isotropy consequence for velocity; not statistical-mechanics theorem
+- **Erdős–Kac theorem** (Q846840) — best: `ProbabilisticNT.turan_kubilius` (Proved). Only Turán–Kubilius inequality; Erdős–Kac CLT not stated.
+- **Erdős–Rado theorem** (Q1366581) — best: `Erdos1219.erdosRado_unbalanced` (Proved). Only unbalanced partition-calculus variant; sunflower bound present too, but standard (2^k)^+ -> (k^+)^2_k form not seen.
+- **Euler's polyhedron theorem** (Q852973) — best: `WilliamsonShmoys.connected_planar_euler_characteristic` (Proved). Planar-graph V-E+F=2 form only; no convex polyhedron statement
+- **Euler's theorem on homogeneous functions** (Q1132952) — best: `FamousTheorems.euler_homogeneous_function_theorem` (Proved). Polynomial (MvPolynomial) version only; not differentiable homogeneous functions
+- **Fenchel's duality theorem** (Q5443003) — best: `DiscreteConvex.ConjugacyDualityB.fenchel_duality_theorem` (Open). Only discrete M/L-convex version; classical Fenchel duality in R^n missing
+- **Feuerbach's theorem** (Q2190744) — best: `FamousTheorems.nine_point_circle_theorem` (Proved). Nine-point circle only; tangency to incircle and excircles missing.
+- **Fisher–Tippett–Gnedenko theorem** (Q5454965) — best: `BalkemaDeHaan.ExpDomain.gnedenko_criterion` (Proved). Only Gumbel-domain tail criterion; extreme value trichotomy missing.
+- **Fixed-point theorems in infinite-dimensional spaces** (Q17089994) — best: `FanGlicksberg.kakutani_fan_glicksberg` (Proved). Family entry; Schauder and Kakutani–Fan–Glicksberg present, Tychonoff/others not found.
+- **Folk theorem (game theory)** (Q650738) — best: `TimeDepFolk.Asymptotic.theorem_3_1` (Proved). Folk theorem only for time-dependent patient evaluations, not the classical discounted folk theorem.
+- **Four color theorem** (Q184410) — best: `DiestelGraphTheory.five_colour_theorem` (Proved). Only five colour theorem, not four.
+- **Fraňková–Helly selection theorem** (Q5494134) — best: `ReflectedRWLDP.SamplePath.monotone_M1_subseq` (Proved). Only Helly-type selection for bounded monotone paths/planar maps; regulated/BV functions version not stated.
+- **Frobenius theorem (differential topology)** (Q837551) — best: `OAI.UniversalCoverSplitting.holomorphic_frobenius_theorem` (Proved). Only holomorphic Frobenius for a field of projections, not the real smooth distribution integrability theorem.
+- **Fundamental theorems of welfare economics** (Q467205) — best: `TradingNetFlow.ChainStable.theorem_4_3` (Proved). Second welfare theorem in a specific trading-network model only.
+- **Gelfand–Naimark theorem** (Q2226682) — best: `FamousTheorems.gelfand_transform_bijective` (Proved). Commutative case only (Gelfand duality); noncommutative embedding into B(H) missing.
+- **Girsanov's theorem** (Q830124) — best: `AppliedSDE.SarkkaSolin.girsanov_shifted_brownian_core` (Proved). Brownian-motion case with unit-mean exponential density assumed; not general Girsanov for Itô processes/local martingales.
+- **Glivenko's theorem** (Q5299605) — best: `RobustSAA.Univariate.levy_empirical_tendsto` (Proved). Only a.s. Lévy-distance convergence of empirical cdf for atomless F, weaker than uniform Glivenko-Cantelli.
+- **Goldstone's theorem** (Q1153441) — best: `BookProof.SmHiggsVacuum.higgs_goldstone` (Proved). Only a specific Higgs-potential Goldstone-mode computation; no general continuous symmetry breaking theorem.
+- **Great orthogonality theorem** (Q7433034) — best: `GlobalTheory.SchurOrth.schur_orthogonality` (Proved). Schur orthogonality for square-integrable irreps with Haar measure; constant d only existential, no finite-group normalisation
+- **Green's theorem** (Q321237) — best: `Rudin.ch10_stokes` (Proved). General Stokes for k-chains and box divergence theorem; no plane Green's theorem stated.
+- **Green’s Theorem** (100:21) — best: `Rudin.ch10_stokes` (Proved). Stokes for chains and divergence theorem on boxes only; planar Green for general regions not stated.
+- **Gross–Zagier theorem** (Q5697927) — best: `ZInQ.Literature.grossZagier` (Open). Only corollary: analytic rank one implies a rational point of infinite order; no height formula
+- **Grothendieck–Hirzebruch–Riemann–Roch theorem** (Q1899432) — best: `CondC.hrr` (Disproved). Only abstract-world HRR for compact complex manifolds (Disproved status); no Grothendieck–Riemann–Roch for morphisms.
+- **Gödel's incompleteness theorem** (Q200787) — best: `PalomarZF207.godel2_from_hbl` (Proved). Second theorem from HBL conditions only; first incompleteness theorem not stated [formalized elsewhere: https://formalizedformallogic.github.io/Catalogue/]
+- **Gödel’s Incompleteness Theorem** (100:6) — best: `PalomarZF207.godel2_from_hbl` (Proved). Only second theorem, conditional on HBL derivability conditions and a given fixed point; no full first/second incompleteness statement.
+- **H-theorem** (Q899853) — best: `BoltzmannBGK.bgk_H_theorem` (Proved). Only BGK collision model (and quantum/microcanonical variants), not Boltzmann equation H-theorem.
+- **Hahn–Mazurkiewicz theorem** (Q567843) — best: `locallyConnectedSpace_image_Icc_of_continuousOn__p2m_430e83e9_913b_40ed_87cc_0e4a575c7435_a1` (Proved). Only one direction: continuous image of interval is locally connected; converse (Peano continuum is an interval image) missing.
+- **Hardy–Ramanujan theorem** (Q5656674) — best: `ProbabilisticNT.turan_kubilius` (Proved). Turán–Kubilius variance bound for omega(n) implies normal order loglog n, but the normal-order statement itself is not stated.
+- **Harnack's theorem** (Q1135706) — best: `DeGiorgi.harnack` (Proved). Harnack inequality for weak elliptic solutions only; classical harmonic-function Harnack theorems not seen.
+- **Hartogs's extension theorem** (Q383238) — best: `LeblSCV.Levi.hartogs_figure_extension` (Proved). Hartogs figure extension only, not the compact-complement extension theorem.
+- **Helly's selection theorem** (Q3984017) — best: `OAI.PlanarHalving.RankLimit.monotone_grid_subsequence` (Proved). Only planar monotone-map selection / M1 compactness, not Helly's selection theorem for BV functions.
+- **Hilbert's irreducibility theorem** (Q5761142) — best: `InverseGalois.hilbert_descent_multivariate` (Open). Only a Galois descent consequence; no irreducible specialization statement (fts find).
+- **Hilbert–Waring theorem** (Q657903) — best: `waring_g_two_eq_four` (Proved). Only specific exponents (k=2 proved; 3,4,5 open); general existence of g(k) for all k missing.
+- **Hopf–Rinow theorem** (Q2094241) — best: `OAI.WeakMTWGlobalSupport.WeakMTW.exists_minimizing_vector` (Proved). Only compact Riemannian case, existence of minimizing geodesics; no completeness equivalences.
+- **Identity theorem for Riemann surfaces** (Q5988409) — best: `FamousTheorems.eqon_of_preconnected_of_frequently_eq` (Proved). Identity theorem for analytic functions on subsets of a field, not on Riemann surfaces
+- **Independence of the axiom of choice** (Q179692) — best: `ContinuumHypothesis.goedel_consistency_AC_GCH` (Proved). Only Con(ZF)=>Con(ZFC+GCH); independence (Cohen, non-provability of AC) missing
+- **Jackson's theorem (queueing theory)** (Q2524990) — best: `QueueingFundamentals.Networks.closed_product_form` (Proved). Closed Jackson product form and pieces of Jackson 1963 jobshop proof; single statement of open-network product-form theorem not seen.
+- **Jordan–Schönflies theorem** (Q495412) — best: `JordanCurve.circle_embedding_is_schoenflies_jordan` (Proved). Only parametrization of embedded circle; no extension to plane homeomorphism.
+- **Karp–Lipton theorem** (Q6373327) — best: `KarpLiptonOM.lemma_A_3_8` (Open). Only NP⊆P/poly implies PH⊆P/poly; not collapse of PH to second level.
+- **Kirby–Paris theorem** (Q1149185X) — best: `FamousTheorems.hydra_cut_expand_well_founded_7a` (Proved). Hydra termination only; unprovability in Peano arithmetic missing.
+- **Kodaira embedding theorem** (Q6425088) — best: `OAI.MaximalSeshadri.Geometry.LineBundle.projective_embedding` (Open). Algebraic ample => closed embedding into P^N; not Kodaira positive-curvature form on complex manifolds.
+- **Kraft–McMillan theorem** (Q371685) — best: `UnderstandingML.kraft_inequality` (Proved). Kraft for prefix-free sets only; McMillan (uniquely decodable) and converse missing.
+- **Kurosh subgroup theorem** (Q6446396) — best: `Monoid.CoprodI.nonempty_freeGroupBasis_fin_kuroshRank` (Proved). Only Kurosh-type results for free products of two finite groups / SL2(Z) subgroups, not the general Kurosh theorem.
+- **Kövari–Sós–Turán theorem** (Q8066611) — best: `zarankiewicz_ks_t_problem` (Proved). Stated with an ε loss in the exponent n^(2-1/s+ε), weaker than KST.
+- **Künneth theorem** (Q1307676) — best: `QAlgorithms.Papers.Independent.Independent1.P06.tensor_homology_kunneth` (Proved). Only finite based F2 chain complexes (plus injective Künneth map for bounded cochain complexes over a field).
+- **Kōmura's theorem** (Q6455211) — best: `InfHorizonVP.lemma_B_3` (Open). Only weak* a.e. differentiability of AC functions into a dual space.
+- **Laurent expansion theorem** (Q425432) — best: `Arxiv2111_09089.laurent_series_on_annulus` (Open). Laurent series on a specific annulus around unit circle only; not general annulus theorem.
+- **Lefschetz fixed-point theorem** (Q657469) — best: `WeilConjectures.Etale.finiteDimensional_and_pointCount_eq_sum_trace_frob` (Open). Only etale/Frobenius trace formula for varieties over finite fields; topological Lefschetz fixed-point theorem missing.
+- **Leray–Hirsch theorem** (Q6528751) — best: `UpperTheory.leray_hirsch_of_two_element_cover` (Proved). Bespoke abstract cohomology lemmas in a private framework; no standard fibre bundle statement
+- **Lions–Lax–Milgram theorem** (Q1103054) — best: `FamousTheorems.lax_milgram` (Proved). Only classical Lax–Milgram (coercive on whole Hilbert space); Lions version with two spaces/weaker coercivity missing.
+- **Lyapunov's central limit theorem** (Q190391X) — best: `FamousTheorems.tendstoInDistribution_clt` (Proved). Only iid CLT; Lyapunov condition for non-identical independent summands not stated.
+- **Löb's theorem** (Q204884) — best: `PalomarZF207.provC_hbl_box_exists` (Proved). Only existence of an HBL provability predicate for ZF (and Gödel II from HBL); Löb's theorem itself not stated. [formalized elsewhere: https://github.com/FormalizedFormalLogic/Foundation/blob/3c1ddf8af9d2ac715114fe83da0cb2f1c762e02b/Foundation/FirstOrder/Incompleteness/L%C3%B6b.lean#L16]
+- **Manin–Drinfeld theorem** (Q6749789) — best: `CohCarrier.exists_isCompl_parabolicHoms_mem_invtSubmodule_heckeTL` (Proved). Hecke-stable complement of parabolic part only; cuspidal divisor class finiteness not stated.
+- **Mergelyan's theorem** (Q1964537) — best: `SmoothJordanDomain.ball_hasMergelyanPolynomialApproximation` (Proved). Only disks / smooth convex Jordan domains; not general compact sets with connected complement.
+- **Mertens's theorems** (Q1196729) — best: `TaoFivePrimes.reciprocal_prime_mertens_limit` (Proved). Second theorem and log-factorial bounds appear; first (sum log p/p) and third (product) not clearly stated; Redheffer ones are different.
+- **Mordell–Weil theorem** (Q284960) — best: `SelmerGroup.weak_mordell_weil` (Open). Weak MW for number fields, and fg only over Q given finite index; full MW over number fields missing.
+- **Moreau's theorem** (Q6911202) — best: `MoreauProx.Decomposition.moreau_decomposition` (Proved). Moreau decomposition z=prox+prox of conjugate; not the Moreau envelope differentiability theorem.
+- **Nagata's compactification theorem** (Q11883897) — best: `AlgebraicGeometry.exists_integral_proper_compactification_of_isSeparated` (Proved). Only integral separated finite-type schemes over a field; general base (Noetherian/qcqs) and non-integral case missing.
+- **Noether's second theorem** (Q10369454) — best: `NoetherIVP.dependency_relations` (Proved). Only first-order case (sigma=1) of Noether's Theorem II dependencies among Lagrange expressions.
+- **Noether's theorem** (Q578555) — best: `WardTakahashi.noether_current_conservation` (Proved). Only lattice U(1) case; general Noether (symmetry-conservation) missing; others are algebraic Noether results.
+- **Non-squeezing theorem** (Q3527214) — best: `OAI.CylinderNonsqueezing.radius_le_of_map` (Proved). Non-squeezing only for bounded smooth embeddings of a pushed ball in complex vector space, not general theorem.
+- **Nyquist–Shannon sampling theorem** (Q679800) — best: `BookProof.ChapterShannonSampling.bandSignal_sample` (Proved). Only lemmas about band-limited signals; no main sampling reconstruction theorem seen.
+- **Optical theorem** (Q1136262) — best: `QAlgorithms.Papers.Independent.Support21.P04.optical_theorem` (Proved). Only a two-channel Landauer–Büttiker scattering version, not the general optical theorem.
+- **Paley's theorem** (Q7127466) — best: `Hadamard_Conjecture_paley_primepower_case` (Proved). Eponym ambiguous; if Paley Hadamard-matrix theorem, only the combined Paley-times-2^t form, not stated alone.
+- **Pasch's theorem** (Q951327) — best: `ParallelPostulate.HyperbolicPlane.pasch` (Proved). Pasch's axiom only in a specific hyperbolic-plane model, not general ordered geometry.
+- **Perron–Frobenius theorem** (Q1564541) — best: `SaturatedNet.Uniqueness.proposition_2_i_ii` (Proved). Only existence of nonnegative eigenvector for spectral radius; no irreducible/positive uniqueness, simplicity
+- **Peter–Weyl theorem** (Q1529941) — best: `LCAGroup.isHilbertSum_isotypicSubspace_of_unitary` (Proved). Only compact abelian case / truncation; no general compact-group Peter–Weyl.
+- **Pickands–Balkema–de Haan theorem** (Q7190748) — best: `BalkemaDeHaan.ExpDomain.theorem_3` (Proved). Only Gumbel/exponential case D_r(Pi)=D(Lambda) cap D0; general generalized Pareto excess theorem missing.
+- **Planar separator theorem** (Q7200963) — best: `OAI.TorsionFreeZeroDivisors.BoundaryRotation.split` (Proved). Lipton–Tarjan-type separator only in a genus-zero boundary-pairing lemma; no general planar separator theorem.
+- **Plancherel theorem for spherical functions** (Q11573495) — best: `BookProof.ChapterSphericalPlancherel.spherical_plancherel` (Proved). Only radial Plancherel for spherical Bessel transform on R^3, not Harish-Chandra spherical Plancherel.
+- **Poincaré duality theorem** (Q2063099) — best: `WeilConjectures.Etale.exists_isPerfPair_frob_pairing` (Open). Only l-adic duality for varieties over finite fields; no general manifold Poincaré duality.
+- **Post's theorem** (Q3007384) — best: `FamousTheorems.post_computable_iff_re_and_co_re` (Proved). Only computable iff r.e. and co-r.e.; arithmetical hierarchy/Turing jump form missing.
+- **Proper base change theorem** (Q4866385X) — best: `AlgebraicGeometry.Scheme.isIso_etale_restrictionBaseChangeOver_of_isProper` (Proved). Only degree-zero statement: pushforward commutes with base change for proper maps; derived higher-cohomology version missing.
+- **Pseudorandom generator theorem** (Q7255475) — best: `HILL.PRG.prg_implies_owf` (Proved). Only PRG implies OWF direction; HILL's OWF implies PRG (main theorem) not Proved-stated.
+- **Puiseux's theorem** (Q401319) — best: `HahnSeries.hasRamBound_natDegree_factorial_of_isRoot` (Proved). Only ramification bound for roots in Hahn series; not full Puiseux theorem.
+- **Puiseux’s Theorem** (100:41) — best: `HahnSeries.hasRamBound_natDegree_factorial_of_isRoot` (Proved). Only root exponent bound; no full Puiseux algebraic-closure statement.
+- **Radó's theorem (harmonic functions)** (Q973359) — best: `LeblSCV.Pseudoconvex.rado` (Open). Several-complex-variables Radó theorem (holomorphic off zero set); harmonic version not stated.
+- **Residue theorem** (Q830513) — best: `Complex.circleIntegral_eq_sum_residue_of_simplePole` (Proved). Only simple poles on circle/rectangle/star loops; not general residue theorem.
+- **Riemann's existence theorem** (Q4724004B) — best: `InverseGalois.riemann_existence_realizable_complex` (Open). Only punctured plane C minus finite set, and only the Galois-extension-of-C(t) consequence; general compact Riemann surface/covering equivalence missing.
+- **Riemann–Roch theorem** (Q379048) — best: `Propositions.riemann_roch` (Proved). Graph (Baker–Norine) version only; no curve/function-field Riemann–Roch
+- **Riemann–Roch theorem for smooth manifolds** (Q17102744) — best: `CondC.hrr` (Disproved). Only algebraic Hirzebruch–Riemann–Roch (status Disproved) and curve Riemann–Roch; no smooth-manifold index version.
+- **Robin's theorem** (Q915474) — best: `RobinRHParts.robin_RH_log_ge_1100000` (Proved). Only range pieces of Robin's inequality and unconditional-looking inequality; no RH iff Robin equivalence.
+- **Rokhlin's theorem** (Q7359997) — best: `HomologySpheresBoundBalls.hsbb_rokhlin_poincare` (Open). Only corollary: Poincare sphere bounds no homology ball; signature-divisible-by-16 theorem itself missing.
+- **Runge's theorem** (Q1505529) — best: `OAI.CrouzeixHilbert.exists_polynomial_uniform_approx` (Proved). Only compact convex K with polynomial approximation; general Runge (rational, complement components) missing.
+- **Schneider–Lang theorem** (Q2862403) — best: `Transcendence.schneider_lang_cartesian` (Proved). Only Waldschmidt Cor. 4.2 criterion for C^d0 x (C^x)^d1 with d0<=1, not general meromorphic-function form.
+- **Schwarz–Ahlfors–Pick theorem** (Q942046) — best: `FamousTheorems.schwarz_lemma` (Proved). Only Schwarz lemma; no hyperbolic-metric contraction version.
+- **Seifert–van Kampen theorem** (Q372037) — best: `ClassicalSVK.seifert_van_kampen_groupoid` (Proved). Groupoid/categorical pushout form only; no fundamental-group statement for open covers seen.
+- **Shannon's source coding theorem** (Q2411312) — best: `WildeQIT.Compression.theorem_14_4_1_direct` (Proved). Direct coding part and one-shot bounds only; converse of source coding not clearly stated.
+- **Simplicial approximation theorem** (Q3983972) — best: `WaitFreeTasks.Characterization.simplicialization` (Open). Only PL-map lemma in a distributed-computing paper; general theorem not stated
+- **Sinkhorn's theorem** (Q7524563) — best: `SinkhornHall.Supplement.theorem_2_10` (Open). Only convergence of Sinkhorn iteration (generalized marginals); existence/uniqueness of diagonal scaling to doubly stochastic not stated.
+- **Sipser–Lautemann theorem** (Q7525845) — best: `Lautemann.finite_group_shift_cover` (Proved). Only Lautemann's shift-cover counting lemma; BPP in Sigma2 cap Pi2 not stated.
+- **Skolem–Noether theorem** (Q3001796) — best: `Matrix.exists_generalLinearGroup_forall_algHom_apply_eq_conj` (Proved). Only matrix algebras (and quaternion case); not general central simple algebras.
+- **Skorokhod's representation theorem** (Q401905) — best: `RandomRateMSQ.lemma_4` (Open). Only countable-component Polish version; Durrett 8.1.1 is embedding, not a.s. coupling for weak convergence.
+- **Soundness theorem** (Q693083) — best: `MatchingLogic.soundness` (Proved). Soundness for matching logic only; no general logic soundness theorem (other hits are unrelated certificates).
+- **Space hierarchy theorem** (Q7572588) — best: `AvoidPlast.Supplement.theorem_3_13` (Open). Only polynomial-space version SPACE[n^c] vs SPACE[n^C] (all-inputs form); general space-constructible hierarchy missing
+- **Spin–statistics theorem** (Q523876) — best: `SpinStatistics.ehrenfest_oppenheimer` (Proved). Only composite-particle consequence; no spin-statistics theorem itself.
+- **Sprague–Grundy theorem** (Q1687147) — best: `ArcKayles192.PSPACE.lemma_4` (Proved). Only lemmas about Grundy values of disjoint sums inside Arc Kayles; no general impartial-game theorem [formalized elsewhere: https://github.com/vihdzp/combinatorial-games/blob/master/CombinatorialGames/Game/Impartial/Grundy.lean]
+- **Stanley's reciprocity theorem** (Q7599389) — best: `Stanley.reciprocity` (Proved). Stanley's chromatic reciprocity only; no general rational-polytope/Ehrhart reciprocity (Birkhoff case Open).
+- **Stokes's theorem** (Q467756) — best: `P2M_GroundTheory_Heights__Heights_FourB_CompactSupportStokes_stokes_compact_support_38bb40224c06` (Open). Only a compactly supported integral-vanishing form on a specialised atlas setting; no general Stokes.
+- **Stolz–Cesàro theorem** (Q1052752) — best: `FamousTheorems.cesaro_mean_theorem` (Proved). Only Cesàro mean special case, not Stolz–Cesàro quotient form.
+- **Sylvester's theorem** (Q632546X) — best: `GlobalTheory.SylvesterInertia.hasSignature_fst_unique` (Proved). Only uniqueness of signature part of inertia law; ambiguous eponym, full law not stated.
+- **The Impossibility of Trisecting the Angle and Doubling the Cube** (100:8) — best: `FamousTheorems.tower_law_field_degrees_7b` (Proved). Only the tower law lemma; impossibility of trisection/doubling not stated.
+- **Theorem of de Moivre–Laplace** (Q1855610) — best: `FamousTheorems.tendstoInDistribution_clt` (Proved). Only general CLT; binomial de Moivre–Laplace form not stated.
+- **Thue–Siegel–Roth theorem** (Q751120) — best: `SubspaceTheorem.p_adic_subspace_theorem` (Open). Only p-adic subspace theorem and Thue–Siegel lemmas; Roth's approximation theorem not stated directly.
+- **Tijdeman's theorem** (Q777924) — best: `SZ.mem_MahlerZ_of_three_le` (Proved). Tijdeman's result that every real alpha>=3 lies in Mahler Z-set; not Tijdeman's other theorems (e.g. Catalan, perfect powers).
+- **Tikhonov fixed-point theorem** (Q17089994X) — best: `FanGlicksberg.kakutani_fan_glicksberg` (Proved). Set-valued generalisation on locally convex spaces implies Tikhonov (single-valued case); Tikhonov statement itself not given.
+- **Tunnell's theorem** (Q7853325) — best: `Congruent_Number_Tunnell_Odd_Converse` (Open). Only converse direction (BSD-conditional) for odd n; even case separate Open statement; forward direction not stated.
+- **Turán–Kubilius theorem** (Q7856599) — best: `ProbabilisticNT.turan_kubilius` (Proved). Only the inequality for number of distinct prime factors; general additive functions not seen.
+- **Universal approximation theorem** (Q7894110) — best: `DeepONetUniversal.universal_approximation_operator` (Proved). Only operator/functional versions; classical neural network approximation of continuous functions not seen.
+- **Unmixedness theorem** (Q2893695) — best: `DiazModulus.unmixedHeight_mvPolynomial` (Proved). Unmixedness only for polynomial rings / local lemmas, not the Cohen–Macaulay theorem.
+- **Virial theorem** (Q620602) — best: `VirialTheorem.virial_power_law` (Proved). Virial identities for forces; no time-average form.
+- **Von Neumann bicommutant theorem** (Q528987) — best: `QAlgorithms.Papers.Independent.Next46.P23.finite_bicommutant` (Proved). Only finite-dimensional case; no von Neumann algebra / strong-closure statement
+- **Weierstrass factorization theorem** (Q1330788) — best: `Hadamard.General.tprod_pow_weierstrass_E_split_generic` (Proved). Only Weierstrass elementary-factor product lemmas; no factorization theorem for entire functions.
+- **Whitehead theorem** (Q3527185) — best: `SP4Mission.whitehead_contractible` (Open). Only weakly contractible case and homological version for simply connected CW; general weak equivalence implies homotopy equivalence missing.
+- **Whitney immersion theorem** (Q7996769) — best: `WhitneyEmbedding.finite_injective_immersion` (Proved). Only immersion/embedding into some finite dimension; no 2n-1 / 2n dimension bound.
+- **Wigner–Eckart theorem** (Q195133) — best: `NonAbelianDMNRG.Recursion.eq_43` (Open). Only scalar operators or U(d) specialisation; no general tensor-operator version.
+
+## Unclear (13)
+
+- **ATS theorem** (Q4054114). Acronym ambiguous; hits are matches on 'atS' identifiers
+- **Addition theorem** (Q282331). Title too generic (addition theorem); no matching statement among candidates.
+- **Blondel's theorem** (Q4927458). Electrical engineering wattmeter theorem, not a mathematical statement; candidates unrelated.
+- **C-theorem** (Q5005965). Physics c-theorem of QFT; no mathematical statement among candidates.
+- **Conley–Zehnder theorem** (Q5161245) — best: `arnold_conjecture_torus` (Proved). Found by fts (Arnold conjecture on torus, Wikipedia source), but statement file not available to read; candidates only CZ-index lemmas.
+- **Lebesgue covering dimension** (Q164262). Entry is a definition/concept (covering dimension), not a theorem statement; candidates unrelated
+- **Multiplication theorem** (Q98831). Ambiguous name; candidates unrelated.
+- **Peetre theorem** (Q7160489) — best: `GroundTheory.Automorphic.Sobolev.peetre` (Proved). Candidate is Peetre's inequality; unclear if entry means the local-operator theorem.
+- **Pomeranchuk's theorem** (Q4455003). Physics theorem (cross sections); no mathematical statement; candidates unrelated.
+- **Shift theorem** (Q7496252). Ambiguous name (Fourier shift?); candidates unrelated shift lemmas.
+- **Swan's theorem** (Q7455422). Ambiguous eponym (Serre-Swan vs Swan conductor); candidates are conductor lemmas.
+- **The duality theorem** (Q7619060). Title too generic; candidates are assorted duality lemmas, none identifiably the named theorem.
+- **Von Neumann's theorem** (Q7941491) — best: `vonNeumann_inequality` (Proved). Eponym ambiguous; von Neumann inequality is present but may not be the intended theorem.
+
+## Already on prove2.me (240)
+
+- **2-factor theorem** (Q17001601) — best: `SimpleGraph.petersen_two_factor` (Proved). Petersen: every finite 2k-regular graph decomposes into k 2-factors
+- **Absolute convergence theorem** (Q332465) — best: `Rudin.ch03_absolute_convergence` (Proved). Absolute convergence implies convergence.
+- **Adiabatic theorem** (Q356895) — best: `QAlgorithms.Childs.adiabatic_theorem` (Proved). Quantitative adiabatic theorem, finite-dimensional
+- **Aronszajn–Smith theorem** (Q6059532) — best: `InvariantSubspaceProblem.aronszajn_smith` (Proved). Compact operators have closed invariant subspaces
+- **Arrow's impossibility theorem** (Q33481) — best: `StrategyProofArrow.WeakArrow.theorem_3_prime` (Proved). Arrow with indifference allowed, n>=2, m>=3, CS+NNR+IIA implies dictatorial [formalized elsewhere: https://github.com/asouther4/lean-social-choice/blob/master/src/arrows_theorem.lean]
+- **Atkinson's theorem** (Q4815899) — best: `FredholmBanach.isFredholm_iff_exists_compact_quasiInverse` (Proved). Fredholm iff invertible modulo compacts, for Banach spaces.
+- **Baker's theorem** (Q3527009) — best: `Schanuel.baker_linear_forms_in_logarithms` (Proved). Linear forms in logarithms
+- **Balinski's theorem** (Q32182) — best: `Balinski61.Connectivity.graph_n_tuply_connected` (Proved). Polytope graph n-connected.
+- **Banach–Tarski theorem** (Q737851) — best: `Garrido.isParadoxical_closedBall_and_isParadoxical_univ` (Proved). Closed balls in R^3 paradoxical under isometries.
+- **Berge's theorem** (Q552367) — best: `BergeMatching.isMaximum_iff_not_exists_augmenting` (Proved). Maximum matching iff no augmenting path
+- **Berry–Esseen theorem** (Q1785872) — best: `BerryEsseenFeller.berry_esseen` (Proved). Uniform CLT bound with 3rho/(sigma^3 sqrt n) for iid
+- **Birkhoff's ergodic theorem** (Q5498822) — best: `Birkhoff1931.tendsto_birkhoffAverage_condExp` (Proved). Birkhoff pointwise ergodic theorem.
+- **Birkhoff's theorem (relativity)** (Q865665) — best: `CarrollGR.birkhoff` (Proved). Spherically symmetric vacuum metric is Schwarzschild up to time rescaling.
+- **Bohr–Mollerup theorem** (Q2734084) — best: `FamousTheorems.bohr_mollerup_theorem` (Proved). Gamma characterised by log-convexity; also Rudin.ch08_bohr_mollerup.
+- **Bolzano's theorem** (Q245098X) — best: `FamousTheorems.intermediate_value_Icc` (Proved). IVT on closed interval; Bolzano-Weierstrass also present.
+- **Bondareva–Shapley theorem** (Q4941364) — best: `BondarevaShapley.core_nonempty_iff_balanced` (Proved). Core nonempty iff balanced.
+- **Bondy–Chvátal theorem** (Q273037) — best: `Hamiltonicity.isHamiltonian_sup_edge_iff` (Proved). Closure step: adding edge with degree sum ≥ n preserves Hamiltonicity.
+- **Boolean prime ideal theorem** (Q872088) — best: `FamousTheorems.prime_ideal_theorem_distributive_lattice` (Proved). Prime ideal theorem for distributive lattices, generalises Boolean case; ultrafilter lemma also present
+- **Borsuk–Ulam theorem** (Q848092) — best: `BorsukUlam.exists_eq_neg` (Proved). Every continuous S^d to R^d map identifies antipodal points.
+- **Brauer's theorem on induced characters** (Q4958218) — best: `BrauerInduction.exists_trace_eq_sum_zsmul_induced_linearCharacter` (Proved). Brauer's induction theorem in character form.
+- **Brauer–Nesbitt theorem** (Q4958227) — best: `Formalism.IrreducibleCountingLemmas.Z.brauer_nesbitt` (Proved). Semisimple representations with equal characteristic polynomials are isomorphic; opaque Prop def, several variants exist.
+- **Brooks's theorem** (Q512897) — best: `BrooksTheorem.brooks` (Proved). Standard statement
+- **Brouwer Fixed Point Theorem** (100:36) — best: `Brouwer.exists_fixedPoint_closedBall` (Proved). Brouwer for closed unit ball in R^d.
+- **Brouwer fixed-point theorem** (Q1144897) — best: `AGT.brouwer_fixed_point` (Proved). Compact convex subsets of finite-dimensional spaces; also closed ball version. [formalized elsewhere: https://github.com/Shamrock-Frost/BrouwerFixedPoint/blob/master/src/brouwer_fixed_point.lean]
+- **Brun's theorem** (Q844612) — best: `brun_theorem` (Proved). Twin prime reciprocals converge
+- **Brunn–Minkowski theorem** (Q3915398) — best: `brunn_minkowski` (Proved). Brunn–Minkowski for measurable sets in R^(d+1), volume^(1/n) superadditive.
+- **Brun–Titchmarsh theorem** (Q4979609) — best: `GlobalTheory.T.brunTitchmarsh_exists_const` (Proved). Brun–Titchmarsh in arithmetic progressions with absolute constant C.
+- **Buckingham π theorem** (Q999783) — best: `VaryingConstants.buckingham_pi` (Proved). General dimension-matrix form with k=n-rank D independent dimensionless combinations.
+- **Cameron–Martin theorem** (Q5026435) — best: `HairerSPDE.cameron_martin` (Proved). Translation quasi-invariance iff h in Cameron–Martin space
+- **Carnot's theorem (thermodynamics)** (Q2347139) — best: `SecondLawThermo.carnot_theorem_efficiency_le` (Proved). Carnot efficiency bound plus reversible equality and irreversible strictness.
+- **Cartan–Dieudonné theorem** (Q2540738) — best: `FamousTheorems.cartan_dieudonne` (Proved). Real inner product spaces, orthogonal maps as at most n reflections.
+- **Cayley–Salmon theorem** (Q3505260) — best: `CubicSurface27.twenty_seven_lines` (Proved). Smooth complex cubic surface has exactly 27 lines.
+- **Cesàro's theorem** (Q1051404) — best: `FamousTheorems.cesaro_mean_theorem` (Proved). Convergent sequence implies Cesaro means converge to same limit.
+- **Chebotarev's density theorem** (Q1425529) — best: `NumberField.Chebotarev.hasNaturalDensity_frobeniusPrimeSet` (Proved). Chebotarev for finite Galois extensions of number fields, natural density.
+- **Chen's theorem** (Q1317350) — best: `Goldbach.chen_theorem` (Open). Large even n = p + P2.
+- **Choi's theorem on completely positive maps** (Q5103861) — best: `EquivPosMaps.TwoPositive.theorem_1_4` (Open). Completely positive iff Choi matrix PSD, for complex matrix maps.
+- **Clairaut's theorem** (Q1068385) — best: `FamousTheorems.second_derivative_symmetric` (Proved). Symmetry of second derivatives (Clairaut-Schwarz).
+- **Clark–Ocone theorem** (Q5127710) — best: `PalomarClarkOcone.generated_clark_ocone` (Proved). Textbook Clark–Ocone on generated space.
+- **Classification of finite simple groups** (Q1340623) — best: `Prove2meCFSG.classification` (Open). Every finite simple group is in the TauCeti catalog.
+- **Clifford's theorem on special divisors** (Q5132840) — best: `clifford_theorem` (Proved). r(D)<=deg D/2 for special divisors, matches Clifford
+- **Coleman–Mandula theorem** (Q671663) — best: `ColemanMandula.coleman_mandula_corrected` (Open). Infinitesimal form, massive particles; the theorem in a mild specialisation.
+- **Cook's theorem** (Q377276) — best: `PNPMission.cook_levin_hardness` (Proved). Every NP language reduces to CNF-SAT.
+- **Courcelle's theorem** (Q5178114) — best: `MetricMSO.theorem_2_8` (Proved). Courcelle for treewidth (FPT MSO model checking); cliquewidth version Open.
+- **Cramér's theorem (large deviations)** (Q55647729) — best: `LargeDeviations.cramer_theorem_real` (Open). Half-line form for i.i.d. real sums; exponential decay rate via rate function.
+- **Critical line theorem** (Q205966) — best: `HilbertPolya.hardy_critical_line` (Open). Hardy: infinitely many zeros on critical line.
+- **Crystallographic restriction theorem** (Q3527223) — best: `LeanEval.Geometry.SpaceGroupsProblem.crystallographic_restriction_dim_three` (Proved). Dimension three only (orders 1,2,3,4,6); general dimension absent.
+- **Curtis–Hedlund–Lyndon theorem** (Q5195996) — best: `GottschalkSurjunctivity.curtis_hedlund_lyndon` (Proved). Full statement for group shifts.
+- **Darboux's theorem** (Q1058662) — best: `Rudin.ch05_darboux` (Proved). Analysis version (derivatives have intermediate value property); symplectic Darboux not found.
+- **De Bruijn–Erdős theorem (graph theory)** (Q3527054) — best: `deBruijn_erdos` (Proved). Graph k-colourable if all finite subgraphs are
+- **De Bruijn–Erdős theorem (incidence geometry)** (Q3527056) — best: `FamousTheorems.de_bruijn_erdos_inequality_7a` (Proved). Finite linear space has at least as many lines as points.
+- **De Finetti's theorem** (Q4408070) — best: `PhyloCSP.deFinetti_contractable` (Proved). de Finetti–Ryll-Nardzewski with directing measure.
+- **Dilworth's theorem** (Q1134776) — best: `DilworthTheorem.dilworth_theorem` (Proved). Dilworth's theorem plus dual form. [formalized elsewhere: https://github.com/vlad902/misc-lean-proofs/blob/main/MiscLeanProofs/Dilworth.lean]
+- **Dirac's theorem on chordal graphs** (Q1322892) — best: `GavrilSubtree.Chordal.exists_isSimplicial` (Proved). Every nonempty finite chordal graph has a simplicial vertex; second non-adjacent vertex clause not checked.
+- **Disintegration theorem** (Q5282247) — best: `FamousTheorems.disintegration_theorem_6b` (Proved). Existence of conditional kernels
+- **Donsker's theorem** (Q3527064) — best: `DurrettProbability.donsker` (Proved). Donsker's theorem (Theorem 8.1.4).
+- **Doob decomposition theorem** (Q1242398) — best: `FamousTheorems.doob_decomposition_6b` (Proved). Adapted integrable sequence decomposes into martingale plus predictable part.
+- **Doob's martingale convergence theorems** (Q1765521) — best: `FamousTheorems.martingale_convergence_theorem` (Proved). Doob almost-sure submartingale convergence.
+- **Dudley's theorem** (Q5311783) — best: `dudley` (Proved). Dudley entropy integral bound for sub-Gaussian processes, with constants.
+- **Erdős–Gallai theorem** (Q5385323) — best: `OAI.ErdosGallai.erdos_gallai` (Proved). Erdős–Gallai graphic sequence criterion (isGraphic_iff_erdos_gallai).
+- **Erdős–Pósa theorem** (Q5385325) — best: `ErdosPosa.erdos_posa` (Proved). Erdos-Posa property of cycles (feedback vertex set vs disjoint cycles).
+- **Erdős–Stone theorem** (Q5385326) — best: `FamousTheorems.erdos_stone_min_degree` (Proved). Minimum-degree form of Erdős–Stone.
+- **Euler's theorem** (Q3526990) — best: `FamousTheorems.pow_totient` (Proved). Euler's totient theorem x^phi(n)=1 mod n; entry title ambiguous, this is the standard reading
+- **Excision theorem** (Q3526998) — best: `Hatcher.Singular.excision` (Proved). Excision for singular homology with ring coefficients.
+- **Faltings's theorem** (Q240950) — best: `LeanEval.AlgebraicGeometry.Faltings.faltings` (Open). Faltings' theorem stated.
+- **Feit–Thompson theorem** (Q909517) — best: `CayleyErdosGyarfas.feit_thompson` (Proved). Every finite group of odd order is solvable.
+- **Fenchel–Moreau theorem** (Q5443005) — best: `ConvexOptimization.fenchel_biconjugate_eq_self` (Proved). Fenchel–Moreau biconjugation theorem.
+- **Fermat's Last Theorem** (Q132469) — best: `fermat_last_theorem` (Proved). Full FLT for n>=3. [Mathlib states it: `FermatLastTheorem`]
+- **Fermat’s Last Theorem** (100:33) — best: `fermat_last_theorem` (Proved). Full FLT stated for all n>=3. [Mathlib states it: `FermatLastTheorem`]
+- **Five color theorem** (Q105222412) — best: `DiestelGraphTheory.five_colour_theorem` (Proved). Planar finite simple graphs are 5-colourable
+- **Floquet's theorem** (Q902618) — best: `TeschlODE.Linear.floquet` (Proved). Periodic linear systems: P(t)exp(tQ) factorisation.
+- **Foster's theorem** (Q5473576) — best: `QueueingFundamentals.Foundations.foster_criterion` (Proved). Foster's criterion for positive recurrence; eponym ambiguous
+- **Four-vertex theorem** (Q994401) — best: `DoCarmoDG.four_vertex_theorem` (Proved). Simple closed convex curve has at least four vertices.
+- **Fredholm's theorem** (Q3984069) — best: `FamousTheorems.fredholm_alternative` (Proved). Fredholm alternative for compact operators.
+- **Freyd's adjoint functor theorem** (Q357858) — best: `FamousTheorems.general_adjoint_functor_theorem` (Proved). General adjoint functor theorem (and special one) stated.
+- **Friedberg–Muchnik theorem** (Q111982312) — best: `Computability.friedberg_muchnik` (Proved). Two Turing-incomparable c.e. sets
+- **Frobenius reciprocity theorem** (Q48998319) — best: `FamousTheorems.frobenius_reciprocity` (Proved). Frobenius reciprocity for induced representations
+- **Fuchs's theorem** (Q5506929) — best: `TeschlODE.Frobenius.fuchs` (Proved). Fuchs: Frobenius fundamental system at regular singular point; eponym ambiguous
+- **Fuglede's theorem** (Q5507285) — best: `FamousTheorems.fuglede_putnam_theorem` (Proved). Fuglede–Putnam in C*-algebras, which contains Fuglede's case a=b.
+- **Fundamental theorem of arbitrage-free pricing** (Q5508973) — best: `BauerleRiederMDP.NoArbitrage.theorem_C_1_2` (Open). FTAP in N-period finite-state market; also Proved discrete binomial variants.
+- **Fáry's theorem** (Q4455031) — best: `WilliamsonShmoys.fary_straight_line_drawing__p2m_31b80458_edea_4a06_ad98_a555b209930b_a4` (Open). Planar graph with crossing-free drawing has straight-line drawing.
+- **Galvin's theorem** (Q5278348) — best: `Galvin.galvin` (Proved). List edge colouring of bipartite graphs with lists of size at least max degree.
+- **Gauss's Theorema Egregium** (Q1048874) — best: `DoCarmoDG.theorema_egregium` (Proved). Gaussian curvature invariant under local isometries of regular patches.
+- **Gauss–Markov theorem** (Q428134) — best: `VectorSpaceOpt.gauss_markov` (Proved). BLUE minimal-variance statement for linear regression with W of full column rank.
+- **Gelfond–Schneider theorem** (Q976033) — best: `Schanuel.gelfond_schneider` (Proved). Logarithmic form, equivalent to alpha^beta transcendental
+- **Gibbard–Satterthwaite theorem** (Q612021) — best: `MechanismDesign.SocialChoice.gibbard_satterthwaite` (Open). Strategy-proof surjective mechanism with >=3 alternatives is dictatorial; also Proved in StrategyProofArrow.
+- **Gleason's theorem** (Q5567394) — best: `Gleason.ProjectionPackage.gleason_representation` (Proved). Gleason for C^N, N≥3, density matrix representation.
+- **Glivenko's theorem (probability theory)** (Q28458131) — best: `GlivenkoCantelli.glivenko_cantelli` (Proved). Uniform a.s. convergence of empirical CDF.
+- **Glivenko–Cantelli theorem** (Q544369) — best: `GlivenkoCantelli.glivenko_cantelli` (Proved). Uniform a.s. convergence of empirical cdf.
+- **Gottesman–Knill theorem** (Q5588002) — best: `QAlgorithms.DeWolf.gottesmanKnill` (Proved). Gottesman-Knill: Clifford circuits efficiently classically simulable.
+- **Gradient theorem** (Q287347) — best: `VectorCalculus.lineIntegral_grad` (Proved). Line integral of gradient of C^1 field along C^1 curve in R^n equals endpoint difference.
+- **Green–Tao theorem** (Q922012) — best: `Erdos3.green_tao` (Proved). Primes contain arbitrarily long arithmetic progressions.
+- **Grushko theorem** (Q17019684) — best: `GrushkoNeumann.rank_freeProduct_eq_add` (Proved). rank(G*H)=rank G + rank H for finitely generated groups (found via fts; candidates shown were only auxiliary lemmas).
+- **Gödel's completeness theorem** (Q902052) — best: `Flypitch.godel_completeness_theorem` (Proved). T ⊢ ψ iff semantically satisfied.
+- **Hadamard three-circle theorem** (Q729359) — best: `BrickworkPorterThomas.Convergence.three_circle` (Proved). Hadamard three-circle theorem on closed annulus.
+- **Hajnal–Szemerédi theorem** (Q2984415) — best: `HajnalSzemeredi.hajnal_szemeredi` (Proved). Equitable colouring with Δ+1 colours.
+- **Ham sandwich theorem** (Q730222) — best: `SepMeasures.lemma_2_3` (Open). Signed ham-sandwich in R^d, n<=d, abs. continuous compactly supported measures; covers standard case.
+- **Hammersley–Clifford theorem** (Q5645731) — best: `KellyReversibility.MarkovFields.markov_field_iff_simplex_product` (Proved). Finite Markov field iff clique-factorised distribution; general-graph version HighDimStat thm11_8 is Disproved.
+- **Hardy's theorem** (Q4455037) — best: `HilbertPolya.hardy_critical_line` (Open). Hardy 1914: infinitely many zeros on critical line; eponym ambiguous
+- **Hardy–Littlewood maximal theorem** (Q3075250) — best: `HardyLittlewoodMaximal.strongType_euclidean` (Proved). Maximal theorem on R^d, strong type (p,p), plus weak (1,1) variants.
+- **Harish–Chandra's regularity theorem** (Q5657833) — best: `GroundTheory.Automorphic.harishChandra_regularity_GL_real` (Open). Harish-Chandra regularity stated for several groups (GL real/complex, indefinite unitary).
+- **Hartman–Grobman theorem** (Q211981) — best: `TeschlODE.LocalBehavior.hartman_grobman` (Proved). C¹ flow locally conjugate to linearisation at hyperbolic fixed point.
+- **Hartogs's theorem** (Q1050932) — best: `LeblSCV.Hartogs.hartogs_phenomenon` (Proved). Hartogs extension phenomenon present; separate-analyticity theorem not seen (ambiguous eponym). [formalized elsewhere: https://github.com/girving/ray/blob/main/Ray/Hartogs/Hartogs.lean]
+- **Hasse norm theorem** (Q3527209) — best: `GlobalTheory.T.hasseNormPrinciple_of_isCyclic` (Proved). Hasse norm principle for cyclic extensions; statement not fully read.
+- **Hasse's theorem on elliptic curves** (Q3502015) — best: `WeilConjectures.hasse_elliptic_curve` (Proved). Point-count bound over finite fields; also ECDLP.hasse_bound.
+- **Hasse–Arf theorem** (Q5680041) — best: `IsDiscreteValuationRing.hasseArfChain_lowerRamificationGroup_of_isMulCommutative` (Proved). Hasse–Arf for abelian groups acting on a DVR, a mild generalisation of local-field case.
+- **Hasse–Minkowski theorem** (Q1938251) — best: `Gelbart.hasse_minkowski` (Proved). Local-global principle for quadratic forms over Q.
+- **Herbrand's theorem** (Q1930577) — best: `ApproxCountRwPHP.Unprovability.theorem_2_1` (Open). Herbrand finite-instance theorem for universal theories, full generality
+- **Herbrand–Ribet theorem** (Q384142) — best: `IwasawaMainConjecture.herbrand_ribet` (Open). Stated as the theorem.
+- **Higman's embedding theorem** (Q17029787) — best: `OAI.Higman.NormalWords.embeds_presentation` (Proved). Higman embedding theorem (recursively presented group embeds in f.p. group).
+- **Hilbert's syzygy theorem** (Q779220) — best: `DetSupportRank.DeterminantSupport.theorem_5_9` (Open). Multigraded Hilbert syzygy for any Z^d grading, covers standard case.
+- **Hilbert's theorem 90** (Q1420905) — best: `FamousTheorems.hilbert_theorem_90` (Proved). Full multiplicative form for finite extensions.
+- **Hille–Yosida theorem** (Q974405) — best: `EthierKurtz.hille_yosida` (Proved). Generation of contraction semigroups characterised.
+- **Hirzebruch–Riemann–Roch theorem** (Q4663326) — best: `CondC.hrr` (Disproved). Hirzebruch-Riemann-Roch for compact complex manifolds; status Disproved, possibly formalisation issue.
+- **Hohenberg–Kohn theorems** (Q1048589) — best: `DFT.hohenberg_kohn` (Proved). Both HK theorems stated
+- **Holmström's theorem** (Q3984020) — best: `MechanismDesign.VCG.efficient_dsic_is_vcg` (Proved). DSIC mechanism with efficient decision rule is VCG (Green–Laffont/Holmström), convex type sets.
+- **Hurewicz theorem** (Q2394548) — best: `SP4Mission.hurewicz` (Open). pi_n(X) ≅ H_n(X) for (n-1)-connected X, n≥2.
+- **Hurwitz's theorem (complex analysis)** (Q1136043) — best: `AhlforsComplexAnalysis.hurwitz` (Proved). Hurwitz's theorem on limits of nonvanishing analytic functions.
+- **Hurwitz's theorem (normed division algebras)** (Q1139430) — best: `CompositionAlgebra.hurwitz_classification` (Proved). Euclidean composition algebras are R, C, H, or O.
+- **Independence of the continuum hypothesis** (Q208416) — best: `ContinuumHypothesis.ch_independent_of_ZFC` (Proved). Con(ZFC) implies ZFC proves neither CH nor its negation. [formalized elsewhere: https://github.com/flypitch/flypitch/blob/d72904c17fbb874f01ffe168667ba12663a7b853/src/summary.lean#L90]
+- **Independence of the parallel postulate** (Q207014) — best: `ParallelPostulate.Hilbert.playfair_independent_continuous` (Proved). Playfair independent of Hilbert's axioms.
+- **Intersecting chords theorem** (Q2266397) — best: `FamousTheorems.intersecting_chords` (Proved). Product of chord segments; secants version also present.
+- **Intersecting secants theorem** (Q1727461) — best: `FamousTheorems.intersecting_secants_theorem` (Proved). Power of a point for secants.
+- **Isoperimetric theorem** (Q617417) — best: `isoperimetric_inequality` (Proved). Isoperimetric inequality in Euclidean space via Brunn–Minkowski; also planar version DoCarmoDG.
+- **Jacobi's four-square theorem** (Q3527095) — best: `QEC.Coding.TannerLiftedProduct.integerThetaSeries_pow_four_eq_jacobiFourSquareSeries` (Proved). Theta^4 equals Jacobi divisor-sum series, i.e. r_4(n)=8*sum of divisors not divisible by 4; not stated as sum of four squares.
+- **John ellipsoid** (Q1699024) — best: `KannanLattice.John.john_ellipsoid` (Proved). John's theorem / Löwner–John ellipsoid stated.
+- **Jordan curve theorem** (Q260928) — best: `JordanCurve.jordan_curve_theorem` (Proved). Full theorem for continuous injective images of S^1.
+- **Jung's theorem** (Q1075398) — best: `IsodiamVar.Simplex.Supplement.theorem_1_12` (Proved). Compact diameter-1 set lies in ball of radius sqrt(n/(2n+2)), with extremal simplex.
+- **Kirchhoff's theorem** (Q2226691) — best: `KirchhoffCayley.matrix_tree` (Proved). Kirchhoff's matrix tree theorem.
+- **Kirszbraun theorem** (Q4454954) — best: `SteinerAPX.kirszbraun` (Open). Kirszbraun extension theorem R^D to R^D'.
+- **Kneser's addition theorem (combinatorics)** (Q948664) — best: `Finset.mul_kneser` (Proved). Kneser's theorem for finite subsets of abelian groups [formalized elsewhere: https://github.com/YaelDillies/LeanCamCombi/blob/master/LeanCamCombi/Kneser/Kneser.lean]
+- **Kneser's theorem** (Q6421981) — best: `Finset.mul_kneser` (Proved). Kneser addition theorem; Lovász–Kneser also present; eponym ambiguous
+- **Koebe 1/4 theorem** (Q588218) — best: `OAI.StrictInverseFirstPower.koebe_quarter` (Proved). Koebe one-quarter theorem [formalized elsewhere: https://github.com/girving/ray/blob/main/Ray/Koebe/Koebe.lean]
+- **Kolmogorov extension theorem** (Q3526996) — best: `levy_foundations_kolmogorovExtension_exists` (Proved). Kolmogorov extension for consistent families on Polish spaces. [formalized elsewhere: https://github.com/RemyDegenne/kolmogorov_extension4]
+- **Kolmogorov's three-series theorem** (Q3527233) — best: `DurrettProbability.kolmogorov_three_series` (Proved). Iff criterion for a.s. convergence of independent series via truncated means, variances, tails.
+- **Kronecker's theorem** (Q848810) — best: `FamousTheorems.kronecker_roots_of_unity_theorem` (Proved). Algebraic integers with all conjugates in unit disc are roots of unity
+- **Kronecker–Weber theorem** (Q1369453) — best: `Leopoldt.exists_algHom_cyclotomicField` (Open). Kronecker–Weber: abelian field embeds in cyclotomic field.
+- **Kuhn's theorem** (Q7043732) — best: `AJGames.kuhn` (Open). Behaviour strategies vs mixed strategies equivalence for finite games with perfect recall.
+- **König's theorem** (Q2226774) — best: `GraphMatching.konig` (Proved). Bipartite max matching equals min vertex cover (also edge-colouring form).
+- **Kőnig's theorem (graph theory)** (Q897769) — best: `GraphMatching.konig` (Proved). König: tau=nu for bipartite graphs.
+- **Ladner's theorem** (Q1130846) — best: `PvsNP.exists_NP_intermediate_of_P_ne_NP` (Open). Ladner: P≠NP implies NP-intermediate problem exists.
+- **Lagrange's theorem (number theory)** (Q6403282) — best: `FamousTheorems.sum_four_squares` (Proved). Every natural number is a sum of four squares.
+- **Lindemann–Weierstrass theorem** (Q1572474) — best: `Schanuel.lindemann_weierstrass` (Proved). Full theorem for algebraic exponents and coefficients.
+- **Linnik's theorem** (Q2703389) — best: `UpperTheory.Lit.linnik` (Open). States Published.Linnik predicate (least prime in progression); Xylouris form for residue 1 also proved.
+- **Liouville's theorem** (Q766722) — best: `liouville_const_of_tendsto_cocompact` (Proved). Entire function with limit at infinity is constant; harmonic version also present
+- **Lumer–Phillips theorem** (Q1602819) — best: `HunterPDE.Semigroup.lumer_phillips` (Proved). Theorem 5.38 Lumer–Phillips.
+- **Mahler's compactness theorem** (Q6734194) — best: `GlobalTheory.FlagMahler.mahler_compactness` (Proved). Mahler compactness criterion for lattices (several variants).
+- **Mann's theorem** (Q2482753) — best: `Schnir.mann` (Proved). Mann's theorem on Schnirelmann density of sumsets.
+- **Marcinkiewicz theorem** (Q6757284) — best: `DbarRegularity.marcinkiewicz_interpolation` (Proved). Marcinkiewicz interpolation for sub-additive operators on L^1+L^r(R^d). [formalized elsewhere: https://github.com/fpvandoorn/carleson/blob/master/Carleson/RealInterpolation.lean]
+- **Martingale representation theorem** (Q6777133) — best: `Malliavin.naturalMartingaleRepresentation_of_generated` (Proved). Natural-filtration martingale representation on Brownian-generated Wiener space, no extra hypotheses.
+- **Master theorem (analysis of algorithms)** (Q922367) — best: `CLRS.Chapter4Master.master_theorem` (Proved). Three master-theorem cases for divide-and-conquer recurrences; Akra–Bazzi also present.
+- **Max flow min cut theorem** (Q608294) — best: `AppliedComb.Flows.max_flow_min_cut` (Proved). Full theorem for real-capacity networks.
+- **Maximal ergodic theorem** (Q6795637) — best: `KingmanSubadditive.Ergodic.maximal` (Proved). Maximal ergodic inequality.
+- **Mazur's torsion theorem** (Q7827204) — best: `MazurCampaign.full_mazur_torsion_theorem` (Proved). Finiteness and full classification of rational torsion of elliptic curves.
+- **Mazur–Ulam theorem** (Q1660147) — best: `FamousTheorems.mazur_ulam_theorem` (Proved). Surjective isometries of normed spaces are affine.
+- **Menger's theorem** (Q928813) — best: `Menger.exists_separator_and_paths` (Proved). Vertex form for sets plus edge forms, all proved.
+- **Mercer's theorem** (Q1716166) — best: `HighDimStat.Rkhs.thm12_20_mercer_v2` (Proved). Mercer eigenexpansion of continuous PSD kernel.
+- **Mihăilescu's theorem** (Q174955) — best: `FCP.Diophantine.catalan_conjecture` (Open). Catalan's conjecture stated in full.
+- **Min-max theorem** (Q4454958) — best: `courant_fischer` (Proved). Courant–Fischer for Hermitian matrices; found by fts, not in embedding candidates.
+- **Minimax theorem** (Q913849) — best: `MatousekLP.ZeroSum.minimax_theorem` (Proved). von Neumann minimax for finite zero-sum matrix games with mixed strategies
+- **Minkowski–Hlawka theorem** (Q6867867) — best: `SpherePackingBeyond.minkowski_hlawka` (Proved). Minkowski–Hlawka lower bound zeta(d)/2^(d-1).
+- **Modularity theorem** (Q649469) — best: `NumberFieldModularity.modularity_over_Q` (Disproved). Modularity of elliptic curves over Q, but via abstract ModularitySetup and marked Disproved (likely flawed formalisation).
+- **Monotone class theorem** (Q242045) — best: `MeasureTheory.MonotoneClass.generateFrom_eq` (Proved). Monotone class generated by an algebra equals generated sigma-algebra.
+- **Montel's theorem** (Q535366) — best: `montel` (Proved). Bounded holomorphic families are normal (ultrafilter form); also three-omitted-values version present.
+- **Moore–Aronszajn theorem** (Q3345678) — best: `FamousTheorems.moore_aronszajn_theorem` (Proved). PSD kernel yields a reproducing kernel Hilbert space (operator-valued generality).
+- **Mutual fund separation theorem** (Q17082552) — best: `MDPFinance.MeanVariance.mutual_fund_theorem` (Proved). Two-fund theorem in mean-variance setting.
+- **Mycielski's theorem** (Q504843) — best: `Mycielski.family_chromaticNumber` (Proved). Triangle-free graphs with chromatic number increasing, plus coloring iff.
+- **No free lunch theorem** (Q7045226) — best: `UnderstandingML.no_free_lunch` (Proved). No-free-lunch theorem for learners (ML sense).
+- **No wandering domain theorem** (Q4455025) — best: `MilnorDynamics.sullivan_no_wandering_domains` (Open). Sullivan's nonwandering theorem for rational maps, stated in full.
+- **No-broadcasting theorem** (Q7042768) — best: `FuchsThesis.Broadcast.no_broadcasting` (Open). Broadcastable iff commuting; cloneable iff identical or orthogonal.
+- **No-cloning theorem** (Q1751823) — best: `QAlgorithms.GottesmanIntro.noCloning` (Proved). No quantum operation copies every state.
+- **No-communication theorem** (Q3984056) — best: `PeresTerno.no_communication` (Proved). Commuting Kraus operators give no instantaneous signalling.
+- **No-hair theorem** (Q1376515) — best: `NoHair.no_hair_conjecture` (Disproved). Stationary electrovacuum black holes are Kerr-Newman, as formalised; marked Disproved.
+- **Ore's theorem** (Q225973) — best: `Hamiltonicity.ore` (Proved). Standard Hamiltonian degree-sum statement
+- **Osterwalder–Schrader theorem** (Q7433295) — best: `YangMillsMassGap.os_theorem_E_to_R` (Open). Both directions E→R and R→E stated as Open.
+- **Paley&ndash;Wiener theorem** (Q1119094) — best: `PaleyWiener.paley_wiener_schwartz` (Proved). Paley–Wiener(-Schwartz) characterisation of Fourier transforms of compactly supported smooth functions.
+- **Peano existence theorem** (Q740093) — best: `TeschlODE.IVP.peano_existence` (Proved). Existence of solution for continuous f on a compact cylinder, Teschl Theorem 2.19.
+- **Penrose–Hawking singularity theorems** (Q1452678) — best: `MathematicalRelativity.hawking_singularity_theorem` (Open). Hawking and Penrose theorems both stated (Penrose marked Disproved).
+- **Perfect graph theorem** (Q2800071) — best: `PerfectGraphTheorem.isPerfect_compl_iff` (Proved). Lovász: graph perfect iff complement perfect; strong version also present
+- **Pi is Transcendental** (100:53) — best: `DiazModulus.pi_transcendental` (Proved). Direct statement
+- **Poincaré–Bendixson theorem** (Q248931) — best: `TeschlODE.Planar.poincare_bendixson` (Proved). Compact omega-limit set without fixed points is periodic orbit.
+- **Polyhedron Formula** (100:13) — best: `Grunbaum2003.three_polytope_euler_from_edge_in_two_facets` (Proved). V+F=E+2 for 3-polytopes; extra hypothesis (each edge in two facets) is automatic for polytopes.
+- **Poynting's theorem** (Q1637085) — best: `Larmor.poynting_theorem` (Proved). Poynting's theorem for Maxwell fields.
+- **Prime Number Theorem** (100:5) — best: `prime_number_theorem_gap` (Proved). pi(x) ~ x/log x; duplicate record also Open
+- **Prime number theorem** (Q386292) — best: `prime_number_theorem_gap` (Proved). pi(x) ~ x/log x; Open duplicate in another env. [formalized elsewhere: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd]
+- **Principal ideal theorem** (Q3527196) — best: `FamousTheorems.krull_principal_ideal_theorem` (Proved). Krull's Hauptidealsatz; class-field-theory principal ideal theorem not found, if that is meant.
+- **Proth's theorem** (Q3771212) — best: `Erdos287.proth_prime_certificate` (Proved). n=k·2^(e+1)+1, k<2^(e+1), g^(k2^e)≡-1 mod n implies n prime.
+- **Pólya enumeration theorem** (Q1037559) — best: `AppliedComb.Polya.polya_enumeration` (Proved). Pólya's enumeration theorem, Theorem 15.11.
+- **Quantum threshold theorem** (Q7269106) — best: `ThresholdTheorem.quantum_threshold_theorem` (Open). Fault-tolerance threshold theorem stated.
+- **Ramanujan–Skolem's theorem** (Q1914905) — best: `EvasivePatterns.skolem_mahler_lech` (Open). Assuming Ramanujan–Skolem means Skolem–Mahler–Lech; stated in general.
+- **Ramsey's theorem** (Q918099) — best: `AppliedComb.Ramsey.ramsey_theorem` (Proved). Graph Ramsey theorem for R(m,n); also infinite_ramsey. [formalized elsewhere: https://github.com/b-mehta/combinatorics/blob/extras/src/inf_ramsey.lean]
+- **Ramsey’s Theorem** (100:31) — best: `AppliedComb.Ramsey.ramsey_theorem` (Proved). Graph Ramsey theorem R(m,n) existence stated.
+- **Ribet's theorem** (Q7322366) — best: `ribet_level_lowering` (Proved). Ribet's theorem (epsilon conjecture): Frey curve of coprime FLT solution is not modular/level lowers.
+- **Riemann mapping theorem** (Q927051) — best: `riemann_mapping_theorem` (Proved). Riemann mapping theorem stated. [formalized elsewhere: https://github.com/vbeffara/RMT4]
+- **Riemann's theorem on removable singularities** (Q1974087) — best: `VectorValuedHolomorphy.exists_differentiableOn_extension` (Proved). Vector-valued generalisation covering complex case
+- **Riesz–Fischer theorem** (Q643513) — best: `Rudin.ch11_riesz_fischer` (Proved). Riesz–Fischer stated (also riesz_fischer for l2).
+- **Riesz–Thorin theorem** (Q245902) — best: `Auto.riesz_thorin` (Proved). Riesz–Thorin interpolation.
+- **Robbins theorem** (Q7341043) — best: `Robbins.robbins` (Proved). Finite connected graph has strong orientation iff bridgeless.
+- **Robertson–Seymour theorem** (Q3527155) — best: `TenChallenges.challenge_06_r1` (Open). Graph Minor Theorem as wqo statement; stated Open; excluded-grid theorem also present
+- **Rouché's theorem** (Q1191862) — best: `QubitFreqSensing.theorem_5_4` (Open). Rouché on a disc, |g|<|f| on boundary circle; disc specialisation of the standard theorem.
+- **Schauder fixed-point theorem** (Q656176) — best: `Schauder.exists_fixedPoint_of_isCompact_closure_image` (Proved). Continuous self-map of closed convex set with precompact image
+- **Schwartz kernel theorem** (Q1276318) — best: `MasulloGRH.schwartz_kernel_theorem` (Proved). General form for continuous bilinear forms on nuclear locally convex spaces; Euclidean-space version also present (Disproved variant).
+- **Separating axis theorem** (Q6795830) — best: `ConvexOptimization.separating_hyperplane_disjoint_convex` (Proved). Separating hyperplane theorem for disjoint convex sets in R^n, the general form of SAT
+- **Shannon's theorem** (Q2345282) — best: `ShannonColouring.shannon` (Proved). Shannon's edge-colouring theorem (multigraph, max degree Δ); entry ambiguous, channel coding also partly present.
+- **Sharkovskii's theorem** (Q2226855) — best: `Devaney.sarkovskii_of_precedes` (Proved). Full Sarkovskii theorem for continuous maps of the real line.
+- **Siegel–Walfisz theorem** (Q7510574) — best: `SWPort.Davenport.siegel_walfisz_ap` (Proved). Primes in arithmetic progressions, uniform in small moduli.
+- **Sion's minimax theorem** (Q7525341) — best: `FamousTheorems.sion_minimax_theorem` (Proved). Sion's minimax theorem stated directly.
+- **Six exponentials theorem** (Q3527245) — best: `Schanuel.six_exponentials` (Proved). Six exponentials theorem stated.
+- **Sklar's theorem** (Q1131601) — best: `ProbabilityTheory.Copula.existsUnique_sklarCopula_of_continuous` (Proved). Existence of Sklar copula in general, uniqueness for continuous marginals.
+- **Skolem–Mahler–Lech theorem** (Q2374733) — best: `EvasivePatterns.skolem_mahler_lech` (Open). General linear recurrence over characteristic zero field; zero set is finite union of progressions plus finite set.
+- **Skorokhod's embedding theorem** (Q7536350) — best: `DurrettProbability.skorokhod_embedding_walk` (Open). Random walk embedded in Brownian motion; mean zero variance one normalisation.
+- **Sobolev embedding theorem** (Q3711848) — best: `HunterPDE.Sobolev.sobolev_embedding_Lq` (Proved). W^{1,p}(R^n) embeds in L^q for p<=q<=p*, 1<=p<n; Morrey case also present as increment estimate.
+- **Spectral theorem** (Q1425077) — best: `spectral_theorem_existence` (Proved). Spectral theorem with existence and uniqueness statements.
+- **Stinespring factorization theorem** (Q7617407) — best: `QuantumChannel.cp_iff_stinespring` (Proved). CP iff Stinespring form, finite-dimensional channels only
+- **Stone's representation theorem for Boolean algebras** (Q1166774) — best: `QAlgorithms.Papers.Independent.Renew46.P02.stoneRepresentation` (Proved). Stone representation theorem stated.
+- **Stone's theorem on one-parameter unitary groups** (Q4455030) — best: `stone_theorem_intrinsic` (Proved). Both directions between strongly continuous unitary groups and self-adjoint generators.
+- **Stone–von Neumann theorem** (Q7619449) — best: `PositivityTheory.Stage1.PM.stoneVonNeumann` (Proved). Stone–von Neumann stated via GlobalTheory.Published.StoneVonNeumann (definition not inspected).
+- **Strong perfect graph theorem** (Q16680059) — best: `StrongPerfectGraph.Main.perfect_iff_berge` (Proved). Perfect iff Berge for finite simple graphs.
+- **Sturm's theorem** (Q1632301) — best: `Grunbaum2003.sturm_tarski_and_signed_remainder_cauchy_index` (Proved). Sturm–Tarski for real polynomials; Tarski query with q=1 gives Sturm root counting (found by fts).
+- **Subspace theorem** (Q7632041) — best: `SubspaceTheorem.p_adic_subspace_theorem` (Open). Schlickewei p-adic Subspace Theorem (generalises Schmidt); not in candidate list, found via earlier entry.
+- **Supporting hyperplane theorem** (Q1134296) — best: `ConvexOptimization.supporting_hyperplane` (Proved). Every boundary point of a convex set in R^n has a supporting hyperplane.
+- **Sylvester–Gallai theorem** (Q748233) — best: `complex_lines_problem` (Proved). Kelly's complex Sylvester-Gallai in C^n, which contains the real plane case. [formalized elsewhere: https://github.com/YaelDillies/LeanCamCombi/blob/6a6a670f324b2af82ae17f21f9d51ac0bc859f6f/LeanCamCombi/SylvesterChvatal.lean#L610]
+- **Sz.-Nagy's dilation theorem** (Q7664013) — best: `exists_unitary_power_dilation` (Proved). Every contraction has unitary power dilation
+- **Szemerédi's theorem** (Q1046232) — best: `Erdos3.szemeredi_positive_upper_density` (Proved). Positive upper density sets contain arbitrarily long APs.
+- **Szemerédi–Trotter theorem** (Q721695) — best: `SzemerediTrotter.Incidence.theorem_1` (Proved). Original-paper Theorem 1, O(n^{2/3}t^{2/3}) bound in the nontrivial range.
+- **The Hermite-Lindemann Transcendence Theorem** (100:56) — best: `Schanuel.hermite_lindemann` (Proved). Exact statement for nonzero algebraic a.
+- **The Independence of the Continuum Hypothesis** (100:24) — best: `ContinuumHypothesis.ch_independent_of_ZFC` (Proved). ZFC neither proves nor refutes CH, given consistency.
+- **The Independence of the Parallel Postulate** (100:12) — best: `ParallelPostulate.Hilbert.playfair_independent_continuous` (Proved). Playfair independent of Hilbert's axioms, models with Playfair holding and failing.
+- **The Isoperimetric Theorem** (100:43) — best: `DoCarmoDG.isoperimetric_inequality` (Proved). Plane isoperimetric inequality l^2-4πA≥0 for simple closed curves.
+- **Tonelli's theorem (functional analysis)** (Q7820874) — best: `FamousTheorems.tonelli_theorem` (Proved). Iterated integrals of nonnegative measurable functions on product of measure and s-finite measure.
+- **Topkis's theorem** (Q7824894) — best: `Supermodularity.Monotonicity.argmax_increasing_of_joint_supermodularity` (Proved). Topkis monotonicity theorem for parameterized optimization over lattices, stated explicitly.
+- **Tsen's theorem** (Q7849521) — best: `GlobalTheory.tsen_algebraic_extension_ratFunc` (Proved). Algebraic extensions of k(t), k algebraically closed, are C1: homogeneous forms of degree d<n have nontrivial zero.
+- **Tverberg's theorem** (Q7857350) — best: `tverberg_partition_conjecture` (Proved). Description states Tverberg's theorem for N=(r-1)(d+1)+1 points; Lean text not shown in one env.
+- **Vitali theorem** (Q257387) — best: `Vitali_set.not_exists_vitali_measure` (Proved). Non-existence of Vitali-type measure on all sets; Vitali set non-measurability. [formalized elsewhere: https://github.com/ctchou/my_lean/blob/main/MyLean/NonMeasurable.lean]
+- **Wagner's theorem** (Q7959587) — best: `TenChallenges.wagner_isPlanar` (Proved). Wagner's theorem: no K5/K3,3 minor implies planar.
+- **Wick's theorem** (Q850495) — best: `FeynmanWick.wick_theorem_gaussian` (Proved). Gaussian moments as sum over pairings; also LesHouchesWidth.wick_theorem.
+- **Wiener–Ikehara theorem** (Q7999144) — best: `TauCeti.LSeries.wienerIkehara` (Proved). Tauberian theorem; smooth/interval variants also present [formalized elsewhere: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd]
+- **Witt's theorem** (Q8028529) — best: `GlobalTheory.HermWitt.witt_theorem` (Proved). Witt extension/cancellation for nondegenerate Hermitian/symmetric forms over fields with 2≠0; found via fts check of statement.
+- **Zariski's connectedness theorem** (Q17080564) — best: `AlgebraicGeometry.geometricallyConnected_of_isProper_of_bijective_appTop` (Proved). Proper morphism with bijective structure-sheaf map has connected geometric fibres.
+- **Zariski's main theorem** (Q8066795) — best: `FamousTheorems.zariski_main_theorem` (Proved). Zariski's main theorem; birational form also present
+- **e is Transcendental** (100:67) — best: `Schanuel.hermite_lindemann` (Proved). e transcendental follows from Hermite–Lindemann (alpha=1); no standalone statement seen.

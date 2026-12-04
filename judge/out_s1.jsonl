@@ -1,0 +1,165 @@
+{"qid": "Q33481", "title": "Arrow's impossibility theorem", "verdict": "present", "best": "StrategyProofArrow.WeakArrow.theorem_3_prime", "status": "Proved", "note": "Arrow with indifference allowed, n>=2, m>=3, CS+NNR+IIA implies dictatorial"}
+{"qid": "Q737892", "title": "Bendixson–Dulac theorem", "verdict": "absent", "best": null, "status": null, "note": "no Dulac criterion statement"}
+{"qid": "Q1056283", "title": "May's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1188504", "title": "Pitman&ndash;Koopman&ndash;Darmois theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1423818", "title": "Euler's theorem in geometry", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1896455", "title": "Varignon's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2226803", "title": "Tennenbaum's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2518048", "title": "Kodaira vanishing theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3526976", "title": "Ax–Kochen theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4454919", "title": "Aumann's agreement theorem", "verdict": "absent", "best": null, "status": null, "note": "Aumann1987 is correlated equilibrium, not agreement theorem"}
+{"qid": "Q4880958", "title": "Behnke–Stein theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5047052", "title": "Cartan–Kähler theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5576268", "title": "Goddard–Thorn theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6481192", "title": "Lambek–Moser theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6935007", "title": "Multiplicity-one theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7269437", "title": "Denjoy–Carleman theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7512855", "title": "Hirzebruch signature theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q11722674", "title": "Takens's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q18205730", "title": "Byers–Yang theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q230848", "title": "Lamé’s theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q523832", "title": "Carathéodory–Jacobi–Lie theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q856032", "title": "CAP theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1424481", "title": "Frucht's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1694565", "title": "Vinogradov's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2222575", "title": "Shell theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2635326", "title": "Structured program theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3527162", "title": "Sophie Germain's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4455015", "title": "Routh–Hurwitz theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4801183", "title": "Artin–Verdier duality theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4949984", "title": "Bounded inverse theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5132840", "title": "Clifford's theorem on special divisors", "verdict": "present", "best": "clifford_theorem", "status": "Proved", "note": "r(D)<=deg D/2 for special divisors, matches Clifford"}
+{"qid": "Q5384150", "title": "Equal incircles theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5709171", "title": "Helly–Bray theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6484331", "title": "Landau prime ideal theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6935403", "title": "Mumford vanishing theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7432918", "title": "Schröder–Bernstein theorems for operator algebras", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q8074796", "title": "Zsigmondy's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q104841721", "title": "Jacobson–Morozov theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q283690", "title": "Arrival theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q719966", "title": "Toda's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q913447", "title": "Morley's trisector theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1059151", "title": "FWL theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1568612", "title": "Marden's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2068227", "title": "Artin–Schreier theorem", "verdict": "absent", "best": null, "status": null, "note": "finite-field Artin-Schreier only, not real-closed-field theorem"}
+{"qid": "Q2473965", "title": "Ugly duckling theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3526990", "title": "Euler's theorem", "verdict": "present", "best": "FamousTheorems.pow_totient", "status": "Proved", "note": "Euler's totient theorem x^phi(n)=1 mod n; entry title ambiguous, this is the standard reading"}
+{"qid": "Q3757563", "title": "Intercept theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4712316", "title": "Albert–Brauer–Hasse–Noether theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4956438", "title": "Branching theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5172143", "title": "Corona theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5612131", "title": "Grunsky's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6436753", "title": "Krener's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7130794", "title": "Pandya theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7433034", "title": "Great orthogonality theorem", "verdict": "partial", "best": "GlobalTheory.SchurOrth.schur_orthogonality", "status": "Proved", "note": "Schur orthogonality for square-integrable irreps with Haar measure; constant d only existential, no finite-group normalisation"}
+{"qid": "Q8002487", "title": "Wilkie's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q17101806", "title": "Intersection theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q104871594", "title": "Joubert's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q190026", "title": "Ford's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q744440", "title": "Immerman–Szelepcsényi theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q913849", "title": "Minimax theorem", "verdict": "present", "best": "MatousekLP.ZeroSum.minimax_theorem", "status": "Proved", "note": "von Neumann minimax for finite zero-sum matrix games with mixed strategies"}
+{"qid": "Q1177508", "title": "Rédei's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1530275", "title": "Dunford–Pettis theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1930577", "title": "Herbrand's theorem", "verdict": "present", "best": "ApproxCountRwPHP.Unprovability.theorem_2_1", "status": "Open", "note": "Herbrand finite-instance theorem for universal theories, full generality"}
+{"qid": "Q2226868", "title": "Geometric mean theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2916568", "title": "Gomory's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3527017", "title": "Beurling–Lax theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4272300", "title": "Initial value theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4713046", "title": "Alchian–Allen theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4891633", "title": "Berger–Kazdan comparison theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5139948", "title": "Codd's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5499906", "title": "Shirshov–Witt theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5659675", "title": "Harnack's curve theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6442276", "title": "Kuiper's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6795830", "title": "Separating axis theorem", "verdict": "present", "best": "ConvexOptimization.separating_hyperplane_disjoint_convex", "status": "Proved", "note": "Separating hyperplane theorem for disjoint convex sets in R^n, the general form of SAT"}
+{"qid": "Q7137494", "title": "Paris–Harrington theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7597317", "title": "Stallings–Zeeman theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7966545", "title": "Walter theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q17001601", "title": "2-factor theorem", "verdict": "present", "best": "SimpleGraph.petersen_two_factor", "status": "Proved", "note": "Petersen: every finite 2k-regular graph decomposes into k 2-factors"}
+{"qid": "Q105222412", "title": "Five color theorem", "verdict": "present", "best": "DiestelGraphTheory.five_colour_theorem", "status": "Proved", "note": "Planar finite simple graphs are 5-colourable"}
+{"qid": "Q207244", "title": "Sela's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q528987", "title": "Von Neumann bicommutant theorem", "verdict": "partial", "best": "QAlgorithms.Papers.Independent.Next46.P23.finite_bicommutant", "status": "Proved", "note": "Only finite-dimensional case; no von Neumann algebra / strong-closure statement"}
+{"qid": "Q848810", "title": "Kronecker's theorem", "verdict": "present", "best": "FamousTheorems.kronecker_roots_of_unity_theorem", "status": "Proved", "note": "Algebraic integers with all conjugates in unit disc are roots of unity"}
+{"qid": "Q965294", "title": "Thabit ibn Qurra's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1179446", "title": "De Rham's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1542114", "title": "Bézout's theorem", "verdict": "partial", "best": "PachDeZeeuw.Algebraic.bezout", "status": "Proved", "note": "Weak real plane curve version: existential constant, not d1*d2; Bezout identity candidate is a different result"}
+{"qid": "Q2008549", "title": "Hilbert's theorem (differential geometry)", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2310718", "title": "Pitot theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2981012", "title": "Monge's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3527113", "title": "Lie–Kolchin theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4272645", "title": "Final value theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4944906", "title": "Borel determinacy theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5094305", "title": "Chevalley–Shephard–Todd theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5447238", "title": "Fieller's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5874979", "title": "Hobby–Rice theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6544508", "title": "Lie–Palais theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7098850", "title": "Optical equivalence theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7312009", "title": "Remmert–Stein theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7782348", "title": "Theorem of three moments", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q10859514", "title": "Vafa–Witten theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q17103352", "title": "Maximum power theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q107535899", "title": "Bochner's tube theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q193882", "title": "Menelaus's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q388525", "title": "Bell's theorem", "verdict": "partial", "best": "FamousTheorems.chsh_inequality_commutative", "status": "Proved", "note": "Classical CHSH bound (local models) and Tsirelson bound exist separately; no single no-local-hidden-variable theorem. GHZ variant also present"}
+{"qid": "Q676413", "title": "Dandelin's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q931001X", "title": "Constant rank theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1209546", "title": "Kaplansky density theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1543149", "title": "Sokhotski–Plemelj theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1946642X", "title": "S–cobordism theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2226709", "title": "Krull–Schmidt theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3077634", "title": "Sahlqvist correspondence theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3527125", "title": "Monsky's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4724004A", "title": "Chow's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4914101", "title": "Bing's recognition theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5155090", "title": "Commutation theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5503689", "title": "Bombieri–Friedlander–Iwaniec theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5876058", "title": "Hodge index theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6799039", "title": "Mazur's control theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7140218", "title": "Parthasarathy's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7532192", "title": "Siu's semicontinuity theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q8063120", "title": "ZJ theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q17104025", "title": "Riemann singularity theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q164262", "title": "Lebesgue covering dimension", "verdict": "unclear", "best": null, "status": null, "note": "Entry is a definition/concept (covering dimension), not a theorem statement; candidates unrelated"}
+{"qid": "Q377047", "title": "Butterfly theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q755986", "title": "Atiyah–Bott fixed-point theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q867141", "title": "Ehresmann's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1186134", "title": "Poncelet–Steiner theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1547975", "title": "Mermin–Wagner theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1946642", "title": "H-cobordism theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2226750", "title": "Malgrange–Ehrenpreis theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2793600", "title": "Stark–Heegner theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3527040", "title": "Chomsky–Schützenberger representation theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3984063", "title": "Mostow rigidity theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4827308", "title": "Auxiliary polynomial theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5047048", "title": "Cartan–Hadamard theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5319505", "title": "Zeilberger–Bressoud theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5552370", "title": "Geroch's splitting theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5988409", "title": "Identity theorem for Riemann surfaces", "verdict": "partial", "best": "FamousTheorems.eqon_of_preconnected_of_frequently_eq", "status": "Proved", "note": "Identity theorem for analytic functions on subsets of a field, not on Riemann surfaces"}
+{"qid": "Q6707093", "title": "Lyapunov&ndash;Malkin theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7100033B", "title": "Rashevsky–Chow theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7431298", "title": "Schilder's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7795828", "title": "Thompson uniqueness theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q8064722", "title": "Zahorski theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q17104863", "title": "Nielsen–Ninomiya theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q107709489", "title": "Büchi-Elgot-Trakhtenbrot theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q587081", "title": "Kolmogorov–Arnold–Moser theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q755991", "title": "Atiyah–Singer index theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q867839", "title": "Rosser's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1139524", "title": "Rationality theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1422083", "title": "Ryll-Nardzewski fixed-point theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q1785610", "title": "Poncelet's closure theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2270905", "title": "Poincaré–Birkhoff–Witt theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q2993308", "title": "Cameron–Erdős theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3527044", "title": "Pappus's area theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q3983968", "title": "Sturm–Picone comparison theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4667501", "title": "Abhyankar–Moh theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q4877965", "title": "Beauville–Laszlo theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5047051", "title": "Cartan–Kuranishi prolongation theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q5456213", "title": "Five circles theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6015420", "title": "Increment theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6528747", "title": "Leray's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q6927135", "title": "Moving equilibrium theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7431925", "title": "Schnyder's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q7845353", "title": "Trombi–Varadarajan theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q17017973", "title": "Godunov's theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
+{"qid": "Q96377355", "title": "Erdős–Dushnik–Miller theorem", "verdict": "absent", "best": null, "status": null, "note": ""}
