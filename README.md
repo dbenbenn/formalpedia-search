@@ -156,27 +156,37 @@ python3 build_index.py
 
 At this point `./fp` works for full-text search. For semantic search, serve
 [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF) (`Q8_0`, 640 MB) and embed
-everything once:
+everything once. For reranking (optional, recommended), also serve
+[Qwen3-Reranker-0.6B](https://huggingface.co/ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF):
 
 ```sh
 llama-server -m Qwen3-Embedding-0.6B-Q8_0.gguf -ngl 999 --embedding --pooling last \
   -ub 4096 -b 4096 -c 65536 --parallel 64 -fa on --host 127.0.0.1 --port 8091
+llama-server -m qwen3-reranker-0.6b-q8_0.gguf -ngl 999 --reranking \
+  -ub 4096 -b 4096 -c 65536 --parallel 16 --host 127.0.0.1 --port 8092
 python3 embed.py      # resumable; writes emb.npy (1.2 GB)
 ```
 
 `embed.py` embeds a short text per item: title, name words, the start of the description and the Lean
 signature, about 200 tokens. That ran at 30 items/s on an AMD Radeon 8060S (Vulkan), so about 10.5 hours
-for all 1.15M items. Searching afterwards needs the server running, but only to embed each query.
+for all 1.15M items. Later runs embed only items they have not seen (vectors are keyed by item id).
+Searching needs the servers running, but only to embed each query and rerank its top 40.
 
 Paths and the endpoint are set by environment variables (`fpconfig.py`):
 
 - `FP_MIRROR`: the Formalpedia clone (default `./formalpedia`)
 - `FP_DATA`: where `fp.db` and the embeddings live (default: here)
 - `FP_EMBED_URL`: the embedding endpoint (default `http://127.0.0.1:8091/v1/embeddings`)
+- `FP_RERANK_URL`: the reranking endpoint (default `http://127.0.0.1:8092/v1/rerank`; `fp` skips
+  reranking with a note if it is down)
 - `FP_MATHLIB_DOCS`: Mathlib's `docs/` directory, for `classical_gaps.py`
 
-To refresh: `git -C formalpedia pull && ./fetch_statements.sh && python3 build_index.py && rm -rf
-emb_parts && python3 embed.py`.
+**Refresh:** `./refresh.sh`, daily from a timer or cron job. The export publishes a new snapshot once
+or twice a day. The script exits early if there is none. Otherwise it brings the clone to the new
+snapshot, fetching the changed blobs in batches, builds a new index beside the live one and embeds only
+the new items. It swaps both in when they are complete, so searches never see a half-built index.
+The update from the 2026-12-03 to the 2026-12-04 snapshot (115,851 changed files, 109,251 new items) took 79 minutes: 13 to fetch, 8 to index, 65 to embed. Set `FP_PROGRESS_CMD` to have it
+report progress to a dashboard.
 
 ### Searching
 
@@ -189,8 +199,10 @@ emb_parts && python3 embed.py`.
 ./fp --json ...                               # for scripts and agents
 ```
 
-Without filters, a hybrid search returns in a few seconds. It fuses the full-text ranking (BM25 with
-names and titles weighted up) with cosine similarity over the embeddings, using reciprocal-rank fusion.
+A search takes a few seconds. It fuses the full-text ranking (BM25 with names and titles weighted up)
+with cosine similarity over the embeddings, by weighted reciprocal-rank fusion. A cross-encoder then
+re-reads the top 40 against the query, using each statement's title, description and Lean signature,
+and reorders them (`--no-rerank` skips this step).
 `[import Mathlib]` marks statements that import all of Mathlib, which makes every proof of them heavier
 to check.
 
@@ -201,12 +213,18 @@ with no names (e.g. "every continuous map from a closed ball to itself leaves so
 "Brouwer"). The queries are in `eval_queries.json`. Counting any statement of the result as a hit (by
 hand, since prove2.me has many duplicates):
 
-| first correct hit | queries |
-|---|---|
-| rank 1 | 10/20: Jordan, five colour, Euler's formula, Hasse, isoperimetric, Banach, Menger, Dilworth, Hurwitz, Ramsey |
-| top 5 | 12/20 |
-| top 6 | 14/20 |
-| not found well | 6/20: Hilbert 90, Arrow (rank 20), CH independence, FLT (rank 44), Vitali, Sklar (rank 29) |
+| first correct hit | semantic only | hybrid + reranker (the default) |
+|---|---|---|
+| rank 1 | 10/20 | 9/20 |
+| top 3 | 11/20 | 14/20 |
+| top 5 | 12/20 | 15/20 |
+| not in the top 5 | 8/20 | 5/20: Hilbert 90, Arrow (rank 16), CH independence, Sklar (rank 17), Vitali |
+
+With the reranker, FLT moves from rank 44 to 3 (a second FLT statement, `flt.fermat_last_theorem`), and
+the PNT from 6 to 1. The reranker sometimes puts a lemma just above the theorem it serves (an arc lemma
+above the Jordan curve theorem, the five-colour extension step above the five colour theorem), so read
+the top five, not only the first. Asked by name instead, the same 20 targets were first for 12/20 with
+the reranker (10/20 without) and in the top 5 for 17/20 (16/20). The reranker adds 2 to 5 s per query.
 
 Full-text search alone, on the same descriptions, put the specific target in the top 5 for only 4/20.
 The misses are of three kinds:
@@ -218,10 +236,9 @@ The misses are of three kinds:
 3. **No description.** Some statements carry no natural-language text at all (Vitali's is an opaque
    `IsVitaliMeasure` predicate), and no search can find those by meaning.
 
-The hybrid fusion weights semantic results 4:1 over full text (`SEM_WEIGHT` in `fp.py`). On these
-queries, that matches semantic-only search on plain-language descriptions (target in top 5: 9/20,
-against 6/20 at equal weights). On the same 20 asked by name, it ranked the target first 10/20 and
-in the top 5 16/20.
+Before reranking, the fusion weights semantic results 4:1 over full text (`SEM_WEIGHT` in `fp.py`).
+For plain-language descriptions that matches semantic-only search (target in top 5: 9/20, against 6/20
+at equal weights) without losing named queries.
 
 ### Files
 
@@ -229,8 +246,9 @@ in the top 5 16/20.
 |---|---|
 | `fp`, `fp.py` | the search command |
 | `build_index.py` | builds `fp.db`: SQLite with an FTS5 index over name, split name words, title, description, Lean statement and source |
-| `embed.py` | builds `emb.npy`: 512-d Matryoshka cut of Qwen3-Embedding-0.6B, fp16, unit rows |
-| `fetch_statements.sh` | fetches the statement blobs in parallel batches and checks them out |
+| `embed.py` | builds `emb.npy`: 512-d Matryoshka cut of Qwen3-Embedding-0.6B, fp16, unit rows, keyed by item id; incremental |
+| `fetch_statements.sh` | brings the clone to a snapshot: fetches missing blobs in parallel batches, then checks out |
+| `refresh.sh` | daily update: new snapshot, new index, new embeddings, swapped in when complete |
 | `reuse.py` | finding 1 |
 | `eval_semantic.py`, `eval_queries.json` | the search-quality evaluation |
 | `classical_gaps.py`, `recheck_fts.py`, `recheck_absent.py`, `judge_show.py`, `judge_brief.md`, `gaps_report.py` | finding 2: candidates, rechecks, the judging brief and slice viewer, the report |

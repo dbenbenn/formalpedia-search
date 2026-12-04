@@ -17,6 +17,8 @@ import fpconfig  # noqa: E402
 HERE = fpconfig.DATA
 DB = fpconfig.DB
 EMB_URL = fpconfig.EMB_URL
+RERANK_URL = fpconfig.RERANK_URL
+RERANK_POOL = 40  # candidates the reranker re-reads
 QUERY_INSTRUCT = 'Instruct: Given a description of a mathematical result, retrieve formal statements of it\nQuery: '
 DIM = 512  # Matryoshka truncation used by embed.py
 
@@ -116,6 +118,28 @@ def fuse(lists, k, weights=None):
     return sorted(score, key=lambda r: -score[r])[:k]
 
 
+def rerank(db, q, rowids):
+    """Reorder candidates with the cross-encoder at RERANK_URL, which reads the query and each statement's
+    title, description and Lean signature together. Returns None if the server is unavailable."""
+    if not rowids:
+        return rowids
+    docs = {}
+    for r, title, descr, lean in db.execute(
+            f"SELECT rowid, title, descr, lean FROM items WHERE rowid IN ({','.join(map(str, rowids))})"):
+        lean = lean or ''
+        i = lean.find(':=')
+        docs[r] = f"{title}\n{(descr or '')[:800]}\n{(lean[:i] if i > 0 else lean)[-400:]}".strip()[:1500]
+    body = {'query': q, 'documents': [docs.get(r, '') for r in rowids]}
+    try:
+        req = urllib.request.Request(RERANK_URL, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'})
+        res = json.load(urllib.request.urlopen(req, timeout=120))['results']
+    except Exception as ex:
+        print(f'(reranker unavailable: {ex}; results are not reranked)', file=sys.stderr)
+        return None
+    order = sorted(res, key=lambda x: -x['relevance_score'])
+    return [rowids[x['index']] for x in order]
+
+
 def fetch(db, rowids):
     if not rowids:
         return []
@@ -150,6 +174,7 @@ def main():
     ap.add_argument('-n', type=int, default=15)
     ap.add_argument('--show', metavar='NAME_OR_ID')
     ap.add_argument('--json', action='store_true')
+    ap.add_argument('--no-rerank', action='store_true', help='skip the cross-encoder reranking step')
     a = ap.parse_args()
     db = sqlite3.connect(f'file:{DB}?mode=ro', uri=True)
     if a.show:
@@ -162,7 +187,9 @@ def main():
         lists.append(search_fts(db, q, a, max(a.n, 50))); weights.append(1.0)
     if not a.fts:
         lists.append(search_sem(db, q, a, max(a.n, 50))); weights.append(SEM_WEIGHT)
-    res = fetch(db, fuse(lists, a.n, weights))
+    fused = fuse(lists, max(a.n, RERANK_POOL), weights)
+    rr = None if a.no_rerank else rerank(db, q, fused[:RERANK_POOL])
+    res = fetch(db, (rr + fused[RERANK_POOL:] if rr is not None else fused)[:a.n])
     if a.json:
         print(json.dumps(res, indent=1))
         return

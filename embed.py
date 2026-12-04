@@ -1,18 +1,22 @@
-"""Embed every item of fp.db with an embedding server (Qwen3-Embedding-0.6B via llama-server, FP_EMBED_URL) into
-emb.npy (float16, N x 512, unit rows; Matryoshka truncation) + emb_rowids.npy. Resumable: parts are kept in
-emb_parts/ keyed by rowid range, so a rerun after an interruption only embeds what is missing.
-After a rebuild of fp.db (rowids change), delete emb_parts/ first."""
-import json, os, sqlite3, subprocess, sys, time, urllib.request
+"""Embed the items of an index for semantic search, incrementally.
+
+    embed.py [--db PATH] [--prev DIR] [--out DIR]
+
+The store is keyed by item id (a theorem's UUID): emb.npy (float16, N x 512, unit rows; a Matryoshka cut of
+Qwen3-Embedding-0.6B) and emb_ids.npy. Items of --db already in the store under --prev are reused; only new
+ones are embedded, through the server at FP_EMBED_URL. emb_rowids.npy maps each row to its rowid in --db, so
+it must be rewritten whenever the index is rebuilt; this script always does. Work is checkpointed in
+OUT/emb_parts/ every CHUNK items, so an interrupted run resumes where it stopped.
+Defaults: --db fp.db, --prev and --out the data directory (FP_DATA)."""
+import argparse, json, os, sqlite3, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
+
 sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))
 import fpconfig  # noqa: E402
 
-HERE = fpconfig.DATA
-DB = fpconfig.DB
-PARTS = os.path.join(HERE, 'emb_parts')
 URL = fpconfig.EMB_URL
-DIM, CHUNK, BATCH, WORKERS, MAXCH = 512, 20000, 64, 8, 700  # ~200 tokens: the GPU does ~9k tokens/s
+DIM, CHUNK, BATCH, WORKERS, MAXCH = 512, 20000, 64, 8, 700  # ~200 tokens per item: the GPU does ~9k tokens/s
 
 
 def text(name, words, title, descr, lean):
@@ -36,38 +40,71 @@ def post(texts):
     raise RuntimeError('embedding server failed')
 
 
-def mon(*a):
-    fpconfig.progress(*a)
+def load_store(d):
+    """(ids, vectors) from directory d; migrates the older rowid-keyed store using the index it was made for."""
+    e, ids, rows = (os.path.join(d, f) for f in ('emb.npy', 'emb_ids.npy', 'emb_rowids.npy'))
+    if os.path.exists(e) and os.path.exists(ids):
+        return np.load(ids), np.load(e)
+    if os.path.exists(e) and os.path.exists(rows) and os.path.exists(os.path.join(d, 'fp.db')):
+        old = sqlite3.connect(f"file:{os.path.join(d, 'fp.db')}?mode=ro", uri=True)
+        r2id = dict(old.execute('SELECT rowid, id FROM items'))
+        return np.array([r2id[int(r)] for r in np.load(rows)]), np.load(e)
+    return np.array([], dtype='<U36'), np.zeros((0, DIM), np.float16)
+
+
+def save(out, ids, E, rowids):
+    for name, arr in (('emb', E), ('emb_ids', ids), ('emb_rowids', rowids)):
+        np.save(os.path.join(out, f'{name}.tmp.npy'), arr)
+    for name in ('emb', 'emb_ids', 'emb_rowids'):
+        os.replace(os.path.join(out, f'{name}.tmp.npy'), os.path.join(out, f'{name}.npy'))
 
 
 def main():
-    os.makedirs(PARTS, exist_ok=True)
-    db = sqlite3.connect(f'file:{DB}?mode=ro', uri=True)
-    maxrow = db.execute('SELECT max(rowid) FROM items').fetchone()[0]
-    starts = list(range(1, maxrow + 1, CHUNK))
-    t0, done = time.time(), 0
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--db', default=fpconfig.DB)
+    ap.add_argument('--prev', default=fpconfig.DATA)
+    ap.add_argument('--out', default=fpconfig.DATA)
+    a = ap.parse_args()
+    parts = os.path.join(a.out, 'emb_parts')
+    os.makedirs(parts, exist_ok=True)
+    db = sqlite3.connect(f'file:{a.db}?mode=ro', uri=True)
+    id2row = dict(db.execute('SELECT id, rowid FROM items'))
+    old_ids, old_E = load_store(a.prev)
+    have = set(old_ids.tolist())
+    for p in sorted(os.listdir(parts)):  # checkpoints of an interrupted run
+        have.update(np.load(os.path.join(parts, p))['ids'].tolist())
+    todo = sorted((r, i) for i, r in id2row.items() if i not in have)
+    print(f'{len(id2row)} items; {len(id2row) - len(todo)} already embedded; {len(todo)} to embed', file=sys.stderr, flush=True)
+    t0 = time.time()
     with ThreadPoolExecutor(WORKERS) as ex:
-        for k, s in enumerate(starts):
-            f = os.path.join(PARTS, f'{s:08d}.npz')
-            if os.path.exists(f):
-                continue
-            rows = db.execute('SELECT rowid,name,words,title,descr,lean FROM items WHERE rowid >= ? AND rowid < ? ORDER BY rowid',
-                              (s, s + CHUNK)).fetchall()
-            texts = [text(*r[1:]) for r in rows]
-            vecs = list(ex.map(post, [texts[i:i + BATCH] for i in range(0, len(texts), BATCH)]))
-            np.savez(f, rowids=np.array([r[0] for r in rows], dtype=np.int64), emb=np.concatenate(vecs))
-            done += len(rows)
+        for k in range(0, len(todo), CHUNK):
+            chunk = todo[k:k + CHUNK]
+            q = ','.join(str(r) for r, _ in chunk)
+            rows = {r[0]: r[1:] for r in db.execute(f'SELECT rowid,name,words,title,descr,lean FROM items WHERE rowid IN ({q})')}
+            texts = [text(*rows[r]) for r, _ in chunk]
+            vecs = np.concatenate(list(ex.map(post, [texts[i:i + BATCH] for i in range(0, len(texts), BATCH)])))
+            np.savez(os.path.join(parts, f'{time.time_ns()}.npz'), ids=np.array([i for _, i in chunk]), emb=vecs)
+            done = k + len(chunk)
             rate = done / (time.time() - t0)
-            print(f'{k+1}/{len(starts)} chunks, {rate:.0f}/s', file=sys.stderr, flush=True)
-            mon('--phase', f'embed={k+1}/{len(starts)}:running:{rate:.0f}/s')
-    parts = sorted(os.listdir(PARTS))
-    R = np.concatenate([np.load(os.path.join(PARTS, p))['rowids'] for p in parts])
-    E = np.concatenate([np.load(os.path.join(PARTS, p))['emb'] for p in parts])
-    np.save(os.path.join(HERE, 'emb.tmp.npy'), E); np.save(os.path.join(HERE, 'emb_rowids.tmp.npy'), R)
-    os.replace(os.path.join(HERE, 'emb.tmp.npy'), os.path.join(HERE, 'emb.npy'))
-    os.replace(os.path.join(HERE, 'emb_rowids.tmp.npy'), os.path.join(HERE, 'emb_rowids.npy'))
-    mon('--phase', f'embed={len(starts)}/{len(starts)}:done')
-    print('done', E.shape, file=sys.stderr)
+            print(f'{done}/{len(todo)} embedded, {rate:.0f}/s', file=sys.stderr, flush=True)
+            fpconfig.progress('--phase', f'embed={done}/{len(todo)}:running:{rate:.0f}/s')
+    # assemble: keep stored vectors of items still in the index, add the new ones
+    keep = np.array([i in id2row for i in old_ids.tolist()], bool)
+    ids, E = [old_ids[keep]], [old_E[keep]]
+    for p in sorted(os.listdir(parts)):
+        z = np.load(os.path.join(parts, p))
+        m = np.array([i in id2row for i in z['ids'].tolist()], bool)
+        ids.append(z['ids'][m]); E.append(z['emb'][m])
+    ids, E = np.concatenate(ids), np.concatenate(E)
+    _, first = np.unique(ids, return_index=True)  # a resumed run can repeat an id; keep one
+    first.sort()
+    ids, E = ids[first], E[first]
+    rowids = np.array([id2row[i] for i in ids.tolist()], np.int64)
+    save(a.out, ids, E, rowids)
+    for p in os.listdir(parts):
+        os.remove(os.path.join(parts, p))
+    print(f'done: {len(ids)} vectors ({len(todo)} new, {int((~keep).sum())} dropped)', file=sys.stderr)
+    fpconfig.progress('--phase', f'embed={len(todo)}/{len(todo)}:done')
 
 
 if __name__ == '__main__':

@@ -28,12 +28,14 @@ def main():
         sem = fp.search_sem(db, q, A, 50)
         fts = fp.search_fts(db, q, A, 50)
         hyb = fp.fuse([fts, sem], 50, [1.0, fp.SEM_WEIGHT])
-        rs, rf, rh = (rank(fp.fetch(db, x), target) for x in (sem, fts, hyb))
-        top = fp.fetch(db, sem[:1])
-        res.append((rs, rf, rh))
+        rr = fp.rerank(db, q, hyb[:fp.RERANK_POOL]) or []
+        rer = rr + hyb[fp.RERANK_POOL:]
+        rs, rf, rh, rk = (rank(fp.fetch(db, x), target) for x in (sem, fts, hyb, rer))
+        top = fp.fetch(db, rer[:3])
+        res.append((rs, rf, rh, rk))
         f = lambda r: f'{r:>3}' if r else '  -'
-        print(f"sem {f(rs)}  fts {f(rf)}  hyb {f(rh)}  {target[:48]:48}  top sem hit: {top[0]['name'][:55] if top else ''}")
-    for k, name in enumerate(('semantic', 'full text', 'hybrid')):
+        print(f"sem {f(rs)}  fts {f(rf)}  hyb {f(rh)}  rerank {f(rk)}  {target[:44]:44}  top reranked: {' | '.join(t['name'][:40] for t in top)}")
+    for k, name in enumerate(('semantic', 'full text', 'hybrid', 'reranked')):
         rr = [r[k] for r in res]
         print(f"{name:9}: top-1 {sum(r == 1 for r in rr if r)}/{len(rr)}, top-5 {sum(r <= 5 for r in rr if r)}, "
               f"top-20 {sum(r <= 20 for r in rr if r)}, top-50 {sum(1 for r in rr if r)}")

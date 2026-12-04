@@ -9,6 +9,8 @@ DATA = os.environ.get('FP_DATA', HERE)
 DB = os.path.join(DATA, 'fp.db')
 # An OpenAI-compatible /v1/embeddings endpoint serving Qwen3-Embedding-0.6B (llama.cpp's llama-server).
 EMB_URL = os.environ.get('FP_EMBED_URL', 'http://127.0.0.1:8091/v1/embeddings')
+# A /v1/rerank endpoint serving Qwen3-Reranker-0.6B (llama-server --reranking). Optional.
+RERANK_URL = os.environ.get('FP_RERANK_URL', 'http://127.0.0.1:8092/v1/rerank')
 # Mathlib's docs/ directory (100.yaml, 1000.yaml), ideally at the Mathlib revision prove2.me uses.
 MATHLIB_DOCS = os.environ.get('FP_MATHLIB_DOCS', os.path.join(HERE, 'mathlib-docs'))
 

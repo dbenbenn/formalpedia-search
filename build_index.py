@@ -51,8 +51,10 @@ def parse_statement(path):
 
 
 def main():
+    """build_index.py [OUT]: write the index to OUT (default fp.db), via OUT.tmp."""
+    out = sys.argv[1] if len(sys.argv) > 1 else DB
     t0 = time.time()
-    tmp = DB + '.tmp'
+    tmp = out + '.tmp'
     if os.path.exists(tmp):
         os.remove(tmp)
     db = sqlite3.connect(tmp)
@@ -100,8 +102,8 @@ def main():
     db.execute("INSERT INTO fts(fts) VALUES('optimize')")
     db.commit()
     db.close()
-    os.replace(tmp, DB)
-    print(f'done: {n} items, {have} with statement text, {time.time()-t0:.0f}s -> {DB}', file=sys.stderr)
+    os.replace(tmp, out)
+    print(f'done: {n} items, {have} with statement text, {time.time()-t0:.0f}s -> {out}', file=sys.stderr)
 
 
 if __name__ == '__main__':
