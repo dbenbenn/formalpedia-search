@@ -103,11 +103,16 @@ def search_sem(db, q, a, k):
     return out[:k]
 
 
-def fuse(lists, k):
+SEM_WEIGHT = 4.0  # eval_semantic.py: best top-1/top-5 on both name-free and named queries
+
+
+def fuse(lists, k, weights=None):
+    """Weighted reciprocal-rank fusion. In main(), lists are [full text, semantic], weighted 1 : SEM_WEIGHT."""
+    weights = weights or [1.0] * len(lists)
     score = {}
-    for lst in lists:
+    for lst, w in zip(lists, weights):
         for rank, r in enumerate(lst):
-            score[r] = score.get(r, 0) + 1 / (60 + rank)
+            score[r] = score.get(r, 0) + w / (60 + rank)
     return sorted(score, key=lambda r: -score[r])[:k]
 
 
@@ -152,12 +157,12 @@ def main():
     q = ' '.join(a.query)
     if not q:
         ap.error('query required')
-    lists = []
+    lists, weights = [], []
     if not a.sem:
-        lists.append(search_fts(db, q, a, max(a.n, 50)))
+        lists.append(search_fts(db, q, a, max(a.n, 50))); weights.append(1.0)
     if not a.fts:
-        lists.append(search_sem(db, q, a, max(a.n, 50)))
-    res = fetch(db, fuse(lists, a.n))
+        lists.append(search_sem(db, q, a, max(a.n, 50))); weights.append(SEM_WEIGHT)
+    res = fetch(db, fuse(lists, a.n, weights))
     if a.json:
         print(json.dumps(res, indent=1))
         return

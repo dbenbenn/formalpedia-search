@@ -1,0 +1,22 @@
+[
+ ["Brouwer.exists_fixedPoint_closedBall", "every continuous map from a closed ball in Euclidean space to itself leaves some point unmoved"],
+ ["JordanCurve.jordan_curve_theorem", "the complement of a simple closed curve in the plane has exactly two connected components, one bounded and one unbounded"],
+ ["DiestelGraphTheory.five_colour_theorem", "the vertices of any planar graph can be properly coloured with five colours"],
+ ["FamousTheorems.hilbert_theorem_90", "in a cyclic Galois extension, every element of norm one is a quotient of an element by its image under a generator of the Galois group"],
+ ["Devaney.sarkovskii_of_precedes", "if a continuous map of the real line has a periodic orbit of some period, it has orbits of every period that comes later in a certain ordering of the natural numbers"],
+ ["StrategyProofArrow.WeakArrow.theorem_3_prime", "any rule that turns individual preference rankings over at least three options into a group ranking, respects unanimity and ignores irrelevant alternatives, must follow a single voter"],
+ ["DiestelGraphTheory.euler_formula", "for a connected plane graph the number of vertices minus the number of edges plus the number of faces equals two"],
+ ["WeilConjectures.hasse_elliptic_curve", "the number of points of an elliptic curve over a finite field with q elements differs from q + 1 by at most twice the square root of q"],
+ ["Schanuel.lindemann_weierstrass", "exponentials of distinct algebraic numbers are linearly independent over the algebraic numbers"],
+ ["DoCarmoDG.isoperimetric_inequality", "for a simple closed plane curve, the square of its length is at least 4 pi times the area it encloses"],
+ ["prime_number_theorem_gap", "the number of primes up to x is asymptotic to x divided by the natural logarithm of x"],
+ ["FamousTheorems.banach_fixed_point", "a contraction mapping of a complete metric space has exactly one fixed point"],
+ ["ContinuumHypothesis.ch_independent_of_ZFC", "the standard axioms of set theory can neither prove nor disprove that there is no cardinality strictly between the integers and the reals"],
+ ["Menger.exists_separator_and_paths", "the smallest number of vertices separating two vertex sets in a graph equals the largest number of disjoint paths between them"],
+ ["DilworthTheorem.dilworth_theorem", "in a finite partially ordered set the minimum number of chains needed to cover it equals the maximum size of an antichain"],
+ ["AhlforsComplexAnalysis.hurwitz", "a locally uniform limit of nowhere-vanishing holomorphic functions on a connected open set is either nowhere zero or identically zero"],
+ ["fermat_last_theorem", "the sum of two n-th powers of positive integers is never an n-th power when n is at least three"],
+ ["AppliedComb.Ramsey.ramsey_theorem", "every sufficiently large graph contains either a clique of a given size or an independent set of a given size"],
+ ["ProbabilityTheory.Copula.exists_sklarCopula", "every joint distribution function can be written as a function of its marginal distribution functions via a copula"],
+ ["Vitali_set.not_exists_vitali_measure", "there is no translation-invariant countably additive measure defined on all subsets of the real line that gives the unit interval measure one"]
+]

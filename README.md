@@ -194,6 +194,35 @@ names and titles weighted up) with cosine similarity over the embeddings, using 
 `[import Mathlib]` marks statements that import all of Mathlib, which makes every proof of them heavier
 to check.
 
+### How good is the semantic search?
+
+`eval_semantic.py` searches for 20 results known to be on prove2.me, each described in plain language
+with no names (e.g. "every continuous map from a closed ball to itself leaves some point unmoved", not
+"Brouwer"). The queries are in `eval_queries.json`. Counting any statement of the result as a hit (by
+hand, since prove2.me has many duplicates):
+
+| first correct hit | queries |
+|---|---|
+| rank 1 | 10/20: Jordan, five colour, Euler's formula, Hasse, isoperimetric, Banach, Menger, Dilworth, Hurwitz, Ramsey |
+| top 5 | 12/20 |
+| top 6 | 14/20 |
+| not found well | 6/20: Hilbert 90, Arrow (rank 20), CH independence, FLT (rank 44), Vitali, Sklar (rank 29) |
+
+Full-text search alone, on the same descriptions, put the specific target in the top 5 for only 4/20.
+The misses are of three kinds:
+
+1. **Formulas.** FLT's text says "$a^n+b^n=c^n$ has no solutions"; the small model does not connect
+   that to "the sum of two n-th powers is never an n-th power".
+2. **Different formulations.** Hilbert 90 is stated cohomologically (1-cocycles are coboundaries), and
+   the query asked about elements of norm one. The CH statement says "CH" but never what it means.
+3. **No description.** Some statements carry no natural-language text at all (Vitali's is an opaque
+   `IsVitaliMeasure` predicate), and no search can find those by meaning.
+
+The hybrid fusion weights semantic results 4:1 over full text (`SEM_WEIGHT` in `fp.py`). On these
+queries, that matches semantic-only search on plain-language descriptions (target in top 5: 9/20,
+against 6/20 at equal weights). On the same 20 asked by name, it ranked the target first 10/20 and
+in the top 5 16/20.
+
 ### Files
 
 | file | what |
@@ -203,6 +232,7 @@ to check.
 | `embed.py` | builds `emb.npy`: 512-d Matryoshka cut of Qwen3-Embedding-0.6B, fp16, unit rows |
 | `fetch_statements.sh` | fetches the statement blobs in parallel batches and checks them out |
 | `reuse.py` | finding 1 |
+| `eval_semantic.py`, `eval_queries.json` | the search-quality evaluation |
 | `classical_gaps.py`, `recheck_fts.py`, `recheck_absent.py`, `judge_show.py`, `judge_brief.md`, `gaps_report.py` | finding 2: candidates, rechecks, the judging brief and slice viewer, the report |
 
 ### Lessons from building it
