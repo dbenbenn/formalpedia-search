@@ -8,6 +8,15 @@ py=${FP_PYTHON:-$( [ -x "$here/pyenv/bin/python3" ] && echo "$here/pyenv/bin/pyt
 mirror=${FP_MIRROR:-$here/formalpedia}
 data=${FP_DATA:-$here}
 mon() { [ -n "${FP_PROGRESS_CMD:-}" ] && $FP_PROGRESS_CMD "$@" >/dev/null 2>&1 || true; }
+# "up to date" says nothing about age: the export stopped on 2026-12-19 and this looked healthy for 12 days.
+max_age=${FP_MAX_SNAPSHOT_AGE_DAYS:-2}
+check_age() {
+  local t age
+  t=$(git -C "$mirror" log -1 --format=%ct origin/main); age=$(( ($(date +%s) - t) / 86400 ))
+  [ $(( $(date +%s) - t )) -le $((max_age * 86400)) ] && return 0
+  echo "WARNING: newest export is $age days old ($snap)"
+  mon --alert "newest Formalpedia export is $age days old ($snap); fp misses statements published since"
+}
 fail() { mon --state failed --note "failed at: $1 (journalctl --user -u fp-refresh)"; exit 1; }
 
 mon --title "Formalpedia nightly refresh (fp search index)" --state running --note "checking for a new snapshot" --clear-alerts
@@ -15,7 +24,7 @@ git -C "$mirror" fetch -q --depth 1 --filter=blob:none origin main || fail "git 
 cur=$(git -C "$mirror" rev-parse HEAD); new=$(git -C "$mirror" rev-parse origin/main)
 snap=$(git -C "$mirror" log -1 --format=%s origin/main)
 if [ "$cur" = "$new" ] && [ -z "${FORCE:-}" ] && [ -f "$data/fp.db" ]; then
-  mon --state done --note "up to date: $snap"; exit 0
+  mon --state done --note "up to date: $snap"; check_age; exit 0
 fi
 mon --note "updating to $snap"
 ./fetch_statements.sh origin/main || fail "fetching blobs"
@@ -37,4 +46,5 @@ if [ "$(date +%u)" = 7 ]; then
 fi
 items=$("$py" -I -c "import sqlite3,sys; print(sqlite3.connect(sys.argv[1]).execute('select count(*) from items').fetchone()[0])" "$data/fp.db")
 mon --state done --note "$snap: $items items indexed"
+check_age
 echo "refreshed to $snap: $items items"

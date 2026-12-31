@@ -186,7 +186,8 @@ or twice a day. The script exits early if there is none. Otherwise it brings the
 snapshot, fetching the changed blobs in batches, builds a new index beside the live one and embeds only
 the new items. It swaps both in when they are complete, so searches never see a half-built index.
 The update from the 2026-12-03 to the 2026-12-04 snapshot (115,851 changed files, 109,251 new items) took 79 minutes: 13 to fetch, 8 to index, 65 to embed. Set `FP_PROGRESS_CMD` to have it
-report progress to a dashboard.
+report progress to a dashboard. It warns when the newest export is more than `FP_MAX_SNAPSHOT_AGE_DAYS`
+(default 2) days old: a stalled export otherwise looks the same as an up-to-date index.
 
 ### Searching
 
